@@ -1,0 +1,182 @@
+{
+  "status": "PPO_QN_RETRAIN_LOGGED_POSTHOC",
+  "seed": 44,
+  "plan_sha": "3836bc490b9d9115a9a6993c25cb57f95e3ec9050751320763b65a809a474e1d",
+  "steps": 57600,
+  "route_events": [
+    {
+      "episode": 0,
+      "demand_seed": 51004,
+      "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "sumo_seed": 4400001
+    },
+    {
+      "episode": 1,
+      "demand_seed": 51001,
+      "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "sumo_seed": 4400002
+    },
+    {
+      "episode": 2,
+      "demand_seed": 51003,
+      "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "sumo_seed": 4400003
+    },
+    {
+      "episode": 3,
+      "demand_seed": 51006,
+      "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "sumo_seed": 4400004
+    },
+    {
+      "episode": 4,
+      "demand_seed": 51005,
+      "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "sumo_seed": 4400005
+    },
+    {
+      "episode": 5,
+      "demand_seed": 51002,
+      "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "sumo_seed": 4400006
+    },
+    {
+      "episode": 6,
+      "demand_seed": 51004,
+      "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "sumo_seed": 4400007
+    },
+    {
+      "episode": 7,
+      "demand_seed": 51001,
+      "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "sumo_seed": 4400008
+    },
+    {
+      "episode": 8,
+      "demand_seed": 51003,
+      "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "sumo_seed": 4400009
+    },
+    {
+      "episode": 9,
+      "demand_seed": 51006,
+      "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "sumo_seed": 4400010
+    },
+    {
+      "episode": 10,
+      "demand_seed": 51005,
+      "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "sumo_seed": 4400011
+    },
+    {
+      "episode": 11,
+      "demand_seed": 51002,
+      "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "sumo_seed": 4400012
+    },
+    {
+      "episode": 12,
+      "demand_seed": 51004,
+      "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "sumo_seed": 4400013
+    },
+    {
+      "episode": 13,
+      "demand_seed": 51001,
+      "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "sumo_seed": 4400014
+    },
+    {
+      "episode": 14,
+      "demand_seed": 51003,
+      "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "sumo_seed": 4400015
+    },
+    {
+      "episode": 15,
+      "demand_seed": 51006,
+      "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "sumo_seed": 4400016
+    },
+    {
+      "episode": 16,
+      "demand_seed": 51005,
+      "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "sumo_seed": 4400017
+    },
+    {
+      "episode": 17,
+      "demand_seed": 51002,
+      "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "sumo_seed": 4400018
+    },
+    {
+      "episode": 18,
+      "demand_seed": 51004,
+      "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "sumo_seed": 4400019
+    },
+    {
+      "episode": 19,
+      "demand_seed": 51001,
+      "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "sumo_seed": 4400020
+    },
+    {
+      "episode": 20,
+      "demand_seed": 51003,
+      "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "sumo_seed": 4400021
+    },
+    {
+      "episode": 21,
+      "demand_seed": 51006,
+      "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "sumo_seed": 4400022
+    },
+    {
+      "episode": 22,
+      "demand_seed": 51005,
+      "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "sumo_seed": 4400023
+    },
+    {
+      "episode": 23,
+      "demand_seed": 51002,
+      "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "sumo_seed": 4400024
+    },
+    {
+      "episode": 24,
+      "demand_seed": 51004,
+      "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "sumo_seed": 4400025
+    },
+    {
+      "episode": 25,
+      "demand_seed": 51001,
+      "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "sumo_seed": 4400026
+    },
+    {
+      "episode": 26,
+      "demand_seed": 51003,
+      "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "sumo_seed": 4400027
+    }
+  ],
+  "completed_episodes": 26,
+  "training_seconds_including_logging": 411.35200030000124,
+  "training_sha": "69b708be35cd8f6299cd4503f76ebddfd9e9f2fdea38c9daf5f3346eacd14c53",
+  "updates_sha": "f0b7ac57b4ec0a6dac04993ee63850baf661e12eed90d5bfc2d3d4d86a7d1ccd",
+  "checkpoints": {
+    "0": "7ddebe286effdfebbaf5c41341e2251542187c9f4cea94615ede79e98f848f63",
+    "11520": "a388c5ee30878d02db8ab62b9571b989e462d4a4f9d9f918fd7377bca37424e2",
+    "23040": "15471bc03c78a6f5f1de963be3cff5db286cdb3a73146a4a1531b55c53fef5a7",
+    "34560": "0d731a3cf55c7c7b12d4f953769b1997a7b2c79ebc98d7bc47332a496bbab271",
+    "46080": "e3e3b885a2877a70cda04712d2ebe19a67e2e77fec38180730562f681ff616b7",
+    "57600": "16f249a0847e978bb15c7e32f1d5e796b46ebe688a8175c747608a2cd227af74"
+  }
+}

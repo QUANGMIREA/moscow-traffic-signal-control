@@ -5,3 +5,4 @@ results/** -text
 *.gz binary
 weights/** -text
 *.npz binary
+history/** -text

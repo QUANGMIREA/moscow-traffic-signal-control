@@ -1,0 +1,86 @@
+{
+  "status": "SUPPLEMENTARY_POSTHOC_NOT_INDEPENDENT_CONFIRMATION",
+  "methods": [
+    "Q-learning-QN",
+    "DQN-QN"
+  ],
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "test_demands": [
+    73001,
+    73002,
+    73003,
+    73004,
+    73005
+  ],
+  "reference": "PPO-QN (retrospectively chosen)",
+  "neighbor_obs": true,
+  "beta": 0.0,
+  "agent_transitions": 57600,
+  "training_episode_seconds": 3600,
+  "evaluation_seconds": 4200,
+  "sumo_evaluation_seed": 2028,
+  "hyperparameters": {
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_transitions": 23040,
+    "tabular_alpha": 0.1,
+    "queue_bins": [
+      0.05,
+      0.2,
+      0.5
+    ],
+    "elapsed_bins": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "dqn_lr": 0.0003,
+    "dqn_batch": 64,
+    "dqn_replay": 50000,
+    "dqn_warmup": 1024,
+    "dqn_update_every_decision_ticks": 4,
+    "dqn_target_every_updates": 250,
+    "dqn_arch": [
+      36,
+      64,
+      64,
+      2
+    ],
+    "dqn_grad_clip": 10.0,
+    "dqn_loss": "Huber",
+    "bootstrap_on_time_limit": true,
+    "evaluation_tie_break": "lowest valid action index"
+  },
+  "source_sha": "8721ecea4751feeef30668577dbafcbd2dbf8728e1ada829ebe45a9e498757eb",
+  "original_test_plan_sha": "af4ddfc610708369dd1b82b4a59ee4dc5fcb2fc4cce69f704446f622cde22dea",
+  "network_sha": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+  "additional_sha": "71421db37917c20a3f71ba3205f2370d08b2e305e5155be60cd0093a67c4565c",
+  "movement_sha": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+  "train_routes": {
+    "51001": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+    "51002": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+    "51003": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+    "51004": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+    "51005": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+    "51006": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225"
+  },
+  "runtime": {
+    "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+    "sumo": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later\n",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.10.0",
+      "gymnasium": "1.4.0",
+      "pettingzoo": "1.27.0",
+      "traci": "1.28.0",
+      "stable-baselines3": "2.9.2",
+      "sb3-contrib": "2.9.2"
+    }
+  }
+}

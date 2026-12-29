@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "plan_sha": "792ceb25a65b19b55f7399025d3513e71b45947305c2c4ca07b182c3f3188168",
+  "timed_runs": 300,
+  "timed_cycles": 248400,
+  "repetitions_per_method_case": 3,
+  "outputs": {
+    "environment.json": "8000283a0cebaf3718bdc73d33a39f40a0ed29c2ec1d8064e97c6c00ccea436a",
+    "timing_breakdown_RU.png": "cf03b5e96096634143d77c07f353c9c08d5f51d6f83d1479c616abc794ca8cdf",
+    "timing_breakdown_RU.svg": "660b708c7806850930894a5823c1c6b4f16980ba9eaa3d04d02989a002e71c95",
+    "timing_cycles.csv.gz": "e502c8dbb6d21ba61164e7b0245399664b0338989f3bcaee9a7c1cfdf148f3a7",
+    "timing_p95_RU.png": "ae9bcc2194123f026ae223cfc6ce2f7884ba54025c69ac7f4f0d75f9ef241b89",
+    "timing_p95_RU.svg": "a2ae886931e2c9b4bf2a67ca8f61db45357db72d9bf6585088d20894d6a05619",
+    "timing_runs.csv": "1a0bd2d63a72ee1593bf5aee25a295c3458dd677e650609513f39401b50fb2e9",
+    "timing_summary.csv": "ff771e8dc471346fe9c456e610b9484d6c899cdd582bfe8be9d41e6ec9600bb4",
+    "training_cost_summary.csv": "ac555deb39e9bea580ed0548e7d94f433cb5fadccbcd52a3ad41ce17a793adc2"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "step": 42,
+  "development_only": true,
+  "candidates": [
+    {
+      "family": "signed",
+      "beta": 0.0,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "signed",
+      "beta": 0.03,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "signed",
+      "beta": 0.05,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "signed",
+      "beta": 0.1,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "signed",
+      "beta": 0.2,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "signed",
+      "beta": 0.3,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "ABS",
+      "beta": 0.05,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "ABS",
+      "beta": 0.1,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "ABS",
+      "beta": 0.2,
+      "spillback_weight": 0.0
+    },
+    {
+      "family": "SP",
+      "beta": 0.0,
+      "spillback_weight": 0.1
+    },
+    {
+      "family": "SP",
+      "beta": 0.0,
+      "spillback_weight": 0.3
+    }
+  ],
+  "demand_seeds": [
+    85001,
+    85002,
+    85003,
+    85004,
+    85005,
+    85006,
+    85007,
+    85008,
+    85009,
+    85010
+  ],
+  "training_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "eval_seed": 2028,
+  "scale": 4,
+  "training_steps_per_model": 57600,
+  "expected_models_new": 30,
+  "expected_eval_stage1": 550,
+  "expected_eval_total": 600,
+  "selection_rule": "Find the minimum mean T_LB using all cases. Shortlist candidates no more than 1.0 s above that minimum. Select highest completion, then lowest mean teleports, then fixed grid order.",
+  "combo": "freeze after complete first grid",
+  "route_hashes": {
+    "85001": "78b4b1a7ff2e088a450ce1302a93995261f6ef9e7f76ab2314f297395a745a88",
+    "85002": "3bb2ca56a2a0e86b29f47faa9e34c8e6a346ab21046b801b4ec6d25b96c00062",
+    "85003": "ba19742edfff5b221051477749f06aeb8a7866b20fc2cffae9e1ba66859d15ce",
+    "85004": "12653224815b8c1974d01d166ea9b437c9ff1072b76de277a4054542f6dbd972",
+    "85005": "3adc981d199223a49a7d1c0ff15c3edad4a44d139845fdbccc27950b08d2be80",
+    "85006": "1aa2cebd8c38c9053f0fe54dd78c77b815f1b634b8d9141c459a411b461070d7",
+    "85007": "4b0410f6600b33e3c793ef925dfe36bebd1bb4e3da47945a7853368e59e71041",
+    "85008": "e6168656710f29c0ba71e6c131a8a562c1f94736157bae1e449de28c32f69a5b",
+    "85009": "11613f9b97d97c27af126e07d7bf2112d6353343593dd135873c56ba02157f8a",
+    "85010": "e316e94cecb8e2e3fb65d5ecc482cd2b838c2fc82801aae9564cd10fd4e17e69"
+  },
+  "input_hashes": {
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+    "03_SUMO_Network/validation/moscow_test_routes.rou.xml": "eeacad951495b341f1e451794ab96c3f94b113a80cac2872d2eab58ea1467672",
+    "04_Experiments/multi_agent_design/multi_tls_smoke.add.xml": "71421db37917c20a3f71ba3205f2370d08b2e305e5155be60cd0093a67c4565c",
+    "04_Experiments/multi_agent_design/pressure_audit/green_phase_movements.csv": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed11/model.zip": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed22/model.zip": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed33/model.zip": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed44/model.zip": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed55/model.zip": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qpn_v2_seed11/model.zip": "9c126f7a75a13c23ac77c01c2f75ffe5c86785de9c43656fa822f022c6e2fa18",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qpn_v2_seed22/model.zip": "3c417d09b979522955de9892e875869af9e1694358acd33110d76e03c06dcf23",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qpn_v2_seed33/model.zip": "8e8279d453141e96fcac14995ae73260461261affe05f098eca01f6c6a3da6f7",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qpn_v2_seed44/model.zip": "31ebed6fc1226f83925b9d1b079b345e890d78247981601336a4e2cad70c95e7",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qpn_v2_seed55/model.zip": "24dbe0e43a3cd16064f61fa3570606535fccf702a40d58f4bd40b002ee86d7e6",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta03_seed11/model.zip": "a7503684664d818a37d863628ecee2c50dc7c87cf2196c3ce4f1906cff6f0b10",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta03_seed22/model.zip": "33c265584a33a46ef84d7c2bc0a8071ebb163db1676626a9ad165aa6082f7e04",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta03_seed33/model.zip": "701975224c903b6746016a81e33cb0da702ab2354dcb04eb61e1a360e8b27834",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta03_seed44/model.zip": "9622eed162eb0d4e9d48c3b70d6ea23d18f946cb50be535158238e63afa6856e",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta03_seed55/model.zip": "ddaca579ecde0407c0b82c03ba7810e8ee11a3cee1a4811cfa77464acb9670b7",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta05_seed11/model.zip": "a1b93fb30a6df97799d220d2aed2e5860ae1ae4baee8d0a615c39ac590af5cf5",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta05_seed22/model.zip": "b4c12c893dab12ded96da09ae38a4684c23baab31e7fe1ffba2b911bd0b807ae",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta05_seed33/model.zip": "0657d10a4376210f6b038926d09cbbcc6fab25058b977f2bcb3a3d714c4b9d10",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta05_seed44/model.zip": "92b4827b3cceb217b87670bfee875fb0174a0d185d91a482d45f8e2a17cac759",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta05_seed55/model.zip": "934ad660b3c3c6705fcfe69d26f7915191f75759ce7f82e17127fc36586b85f3",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta20_seed11/model.zip": "f177abf29eeb463dba0872fa7d948ddfd8ff4e50394e39964f3d69acc4751ea8",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta20_seed22/model.zip": "8de5036a683efc1c470366ac618ca2523c654a310e1958244aff8d21929876dc",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta20_seed33/model.zip": "f9a94d336c838cfbd20308dcecf49a9a3afaaa0751fffc387b2c43bfafcc9dc7",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta20_seed44/model.zip": "e6251e93f9ac6f2badaeed502ef61973b3b748aed1127f13d4678f4922cb4a32",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta20_seed55/model.zip": "5c7719e89756d1a7198410b85bd043f7aecdcff4ed1d04422b7b74f638d10ce9",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta30_seed11/model.zip": "7c76f90e988f5bb861bcd652c7ea542ec8d38d9e8ac8c317392847d3cf604dee",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta30_seed22/model.zip": "33353b24bece3642f9dc755c9c9905fc3975736bceb79b037736ffe119263bd8",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta30_seed33/model.zip": "8234dd31f6b2a15c7dc6036f732254c3801476a8fb2cd5034be50ddc7743248a",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta30_seed44/model.zip": "b9424cfa75fe6726d8e61dad490d73f93064f61113cb226340f191b1d6a6a625",
+    "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/models/beta30_seed55/model.zip": "7b6b6d8df49abed57baba66e27a12108b2def29b78cc5e012291a55569e45bb5",
+    "2026-10-28-02-48-30/osm.net.xml.gz": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+    "tests/generate_demand_splits.py": "b9c3a44fa43bf379e14601d6dc24889ef800fd2381f97f0c317dd63cc70d55b6",
+    "tests/step_5_35_sensitivity.py": "1dc452870b9398e1560104fecc017567f9863ed5a369ed0f7d7651948b5dc6d4",
+    "tests/step_5_42_reward_optimization.py": "9c2fbbab701471639fc149e52cfdc060214034bba9365639c253fde2ea416cca",
+    "tests/teacher_revision_reward.py": "dd7bfd6eb07bf5d90a1da9384824299e9aaa854124717d49f64b3750d312eef1",
+    "tests/teacher_revision_reward_selection.py": "36ca8106dc774be6f6bee6ec3341aeb427126d9cafa5dd73130d4cd249791648"
+  },
+  "reused": []
+}

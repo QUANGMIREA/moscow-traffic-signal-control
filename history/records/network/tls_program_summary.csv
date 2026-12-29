@@ -1,0 +1,5 @@
+﻿agent,junction,tls_id,program_id,program_type,phase_count,green_present,yellow_only,mixed_green_yellow,all_red,explicit_next
+A1,J2,cluster_280136385_2845467963_392574209,0,actuated,6,3,2,1,0,0
+A2,J3,267758239,0,actuated,4,2,2,0,0,0
+A3,J3,267758240,0,actuated,4,2,2,0,0,0
+A4,J4,410985382,0,actuated,4,2,0,2,0,0

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><tlLogic id="267758239" type="static" programID="rl_pilot_static" offset="0"><phase duration="1000" state="GGGrrrr" /><phase duration="4.0" state="yyyrrrr" /><phase duration="1000" state="rrrGGGG" /><phase duration="4.0" state="rrryyyy" /></tlLogic></additional>

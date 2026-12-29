@@ -1,0 +1,102 @@
+[
+  {
+    "controller": "FIXED_TIME_20_20",
+    "demand_split": "train",
+    "demand_seed": 51001,
+    "sumo_seed": 2028,
+    "time_seconds": 600,
+    "departed": 212,
+    "arrived": 141,
+    "remaining": 115,
+    "teleports": 0,
+    "per_agent_queue_reward": {
+      "A2": -5.734601817631201,
+      "A3": -3.5757511144669207,
+      "A4": -7.7
+    },
+    "per_agent_masks": {
+      "A2": {
+        "(True, False)": 48,
+        "(True, True)": 72
+      },
+      "A3": {
+        "(True, False)": 48,
+        "(True, True)": 72
+      },
+      "A4": {
+        "(True, False)": 60,
+        "(True, True)": 60
+      }
+    },
+    "per_agent_events": {
+      "A2": {
+        "keep": 480,
+        "accepted_switch": 24,
+        "transition_auto": 96
+      },
+      "A3": {
+        "keep": 480,
+        "accepted_switch": 24,
+        "transition_auto": 96
+      },
+      "A4": {
+        "keep": 480,
+        "accepted_switch": 20,
+        "transition_auto": 100
+      }
+    }
+  },
+  {
+    "controller": "SIGNED_PHASE_MP_0",
+    "demand_split": "train",
+    "demand_seed": 51001,
+    "sumo_seed": 2028,
+    "time_seconds": 600,
+    "departed": 212,
+    "arrived": 148,
+    "remaining": 108,
+    "teleports": 0,
+    "per_agent_queue_reward": {
+      "A2": -2.545690738221619,
+      "A3": -2.590827797323599,
+      "A4": -1.2999999999999998
+    },
+    "per_agent_masks": {
+      "A2": {
+        "(True, False)": 52,
+        "(True, True)": 60,
+        "(False, True)": 8
+      },
+      "A3": {
+        "(True, False)": 50,
+        "(True, True)": 59,
+        "(False, True)": 11
+      },
+      "A4": {
+        "(True, False)": 58,
+        "(True, True)": 48,
+        "(False, True)": 14
+      }
+    },
+    "per_agent_events": {
+      "A2": {
+        "keep": 475,
+        "forced_max_green": 8,
+        "transition_auto": 100,
+        "accepted_switch": 17
+      },
+      "A3": {
+        "keep": 475,
+        "forced_max_green": 11,
+        "transition_auto": 100,
+        "accepted_switch": 14
+      },
+      "A4": {
+        "keep": 486,
+        "forced_max_green": 1,
+        "transition_auto": 95,
+        "accepted_switch": 18
+      }
+    }
+  }
+]

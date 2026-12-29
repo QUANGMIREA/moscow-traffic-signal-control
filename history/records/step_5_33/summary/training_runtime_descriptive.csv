@@ -1,0 +1,16 @@
+﻿method,seed,training_seconds,scope
+Q-learning-QN,11,353.4100122,different instrumentation; descriptive only
+Q-learning-QN,22,294.2105956999999,different instrumentation; descriptive only
+Q-learning-QN,33,320.2291889999997,different instrumentation; descriptive only
+Q-learning-QN,44,351.0894761999998,different instrumentation; descriptive only
+Q-learning-QN,55,347.3381578999997,different instrumentation; descriptive only
+DQN-QN,11,347.7383748000002,different instrumentation; descriptive only
+DQN-QN,22,738.0683455999997,different instrumentation; descriptive only
+DQN-QN,33,342.36339229999976,different instrumentation; descriptive only
+DQN-QN,44,341.89603590000024,different instrumentation; descriptive only
+DQN-QN,55,341.4955110000001,different instrumentation; descriptive only
+PPO-QN,11,325.010400399995,different instrumentation; descriptive only
+PPO-QN,22,358.88054560000455,different instrumentation; descriptive only
+PPO-QN,33,424.1080968000024,different instrumentation; descriptive only
+PPO-QN,44,411.35200030000124,different instrumentation; descriptive only
+PPO-QN,55,388.74344009999913,different instrumentation; descriptive only

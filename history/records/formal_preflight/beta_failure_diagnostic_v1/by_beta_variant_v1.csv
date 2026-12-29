@@ -1,0 +1,7 @@
+﻿beta,variant,valid_runs,invalid_runs,runs,sum_teleports,sum_unfinished_all_demand,mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE,completed_trip_waiting_rankable
+0.03,PPO-QP,9,0,9,0,0,199.5075,True
+0.03,PPO-QPN,6,3,9,262,1009,414.0168,False
+0.10,PPO-QP,7,2,9,133,571,321.1351,False
+0.10,PPO-QPN,8,1,9,67,240,258.8375,False
+0.30,PPO-QP,7,2,9,26,12,225.424,False
+0.30,PPO-QPN,7,2,9,250,1092,388.6941,False

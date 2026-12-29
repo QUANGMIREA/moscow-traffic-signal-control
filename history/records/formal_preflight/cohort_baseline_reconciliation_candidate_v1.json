@@ -1,0 +1,179 @@
+{
+  "status": "COHORT_METRIC_CANDIDATE_RECONCILED__NOT_FULL_PROTOCOL_FREEZE",
+  "validation_only": true,
+  "rechecked_candidate_count": 14,
+  "fully_completed_zero_teleport_candidates": [
+    "FT_10_10",
+    "MP_H0p20"
+  ],
+  "baseline_selected_ids": {
+    "FIXED_TIME": "FT_10_10",
+    "SIGNED_PHASE_MP": "MP_H0p20"
+  },
+  "baseline_selection_stable_under_candidate_cohort": true,
+  "selection_stability_reason": "Only one eligible configuration in each baseline family. No claim about other configurations under a cohort metric where completion differs.",
+  "common_seed_cohort_rule": "300 <= planned departure (tripinfo.depart - tripinfo.departDelay) < 3600",
+  "warmup_seconds": 300,
+  "scheduled_departure_cohort_seconds": 3300,
+  "measurement_cutoff_seconds": 3600,
+  "clearing_end_seconds": 4200,
+  "primary_outcome_candidate": "Mean SUMO tripinfo.waitingTime (seconds) among COMPLETED vehicles belonging to fixed planned-departure cohort; only rank when completion eligibility is satisfied",
+  "validation_selection_eligibility": "All 1312 vehicles departed & arrived by 4200 and zero pending/remaining and zero teleports on every validation realization",
+  "noncompletion_reporting_policy_candidate": "Never treat missing tripinfo as zero waiting. In any incomplete run, flag selection bias, report demanded/departed/arrived/unfinished/uninserted/teleported and provide an explicitly defined censored/demand-level sensitivity analysis before final testing. No arbitrary penalty is computed here.",
+  "per_seed": [
+    {
+      "demand_seed": 62001,
+      "cohort_vehicles": 1200,
+      "ft_waiting_s": 26.460833333333333,
+      "mp_waiting_s": 23.378333333333334,
+      "mp_minus_ft_waiting_s": -3.0824999999999996
+    },
+    {
+      "demand_seed": 62002,
+      "cohort_vehicles": 1200,
+      "ft_waiting_s": 33.888333333333335,
+      "mp_waiting_s": 28.781666666666666,
+      "mp_minus_ft_waiting_s": -5.106666666666669
+    },
+    {
+      "demand_seed": 62003,
+      "cohort_vehicles": 1196,
+      "ft_waiting_s": 25.54933110367893,
+      "mp_waiting_s": 23.82190635451505,
+      "mp_minus_ft_waiting_s": -1.7274247491638803
+    }
+  ],
+  "selected_metrics_by_family": {
+    "FIXED_TIME": {
+      "config_id": "FT_10_10",
+      "eligible_on_all_validation_runs": true,
+      "mean_per_seed_cohort_waiting_s": 28.6328325901152,
+      "mean_per_seed_cohort_travel_s": 194.1873690078038,
+      "mean_per_seed_cohort_time_loss_s": 74.18449386845039,
+      "mean_per_seed_cohort_depart_delay_s": 6.324698216276477,
+      "mean_per_seed_cohort_p95_waiting_s": 75.66666666666667,
+      "seed_cohort_sizes": [
+        1200,
+        1200,
+        1196
+      ]
+    },
+    "SIGNED_PHASE_MP": {
+      "config_id": "MP_H0p20",
+      "eligible_on_all_validation_runs": true,
+      "mean_per_seed_cohort_waiting_s": 25.327302118171684,
+      "mean_per_seed_cohort_travel_s": 189.03561408398366,
+      "mean_per_seed_cohort_time_loss_s": 69.0402306763285,
+      "mean_per_seed_cohort_depart_delay_s": 6.031483797844667,
+      "mean_per_seed_cohort_p95_waiting_s": 69.33333333333333,
+      "seed_cohort_sizes": [
+        1200,
+        1200,
+        1196
+      ]
+    }
+  },
+  "mp_minus_ft_mean_waiting_s": -3.3055304719435163,
+  "all_candidates_eligibility": {
+    "FT_10_10": {
+      "family": "FIXED_TIME",
+      "eligible": true,
+      "min_arrived_4200": 1312,
+      "total_teleports": 0
+    },
+    "FT_10_15": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 949,
+      "total_teleports": 85
+    },
+    "FT_10_20": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 740,
+      "total_teleports": 131
+    },
+    "FT_15_10": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 919,
+      "total_teleports": 111
+    },
+    "FT_15_15": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 832,
+      "total_teleports": 111
+    },
+    "FT_15_25": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 899,
+      "total_teleports": 209
+    },
+    "FT_20_10": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 684,
+      "total_teleports": 143
+    },
+    "FT_20_20": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 943,
+      "total_teleports": 97
+    },
+    "FT_25_15": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 677,
+      "total_teleports": 138
+    },
+    "FT_25_25": {
+      "family": "FIXED_TIME",
+      "eligible": false,
+      "min_arrived_4200": 673,
+      "total_teleports": 147
+    },
+    "MP_H0p00": {
+      "family": "SIGNED_PHASE_MP",
+      "eligible": false,
+      "min_arrived_4200": 1176,
+      "total_teleports": 34
+    },
+    "MP_H0p05": {
+      "family": "SIGNED_PHASE_MP",
+      "eligible": false,
+      "min_arrived_4200": 1312,
+      "total_teleports": 6
+    },
+    "MP_H0p10": {
+      "family": "SIGNED_PHASE_MP",
+      "eligible": false,
+      "min_arrived_4200": 1013,
+      "total_teleports": 84
+    },
+    "MP_H0p20": {
+      "family": "SIGNED_PHASE_MP",
+      "eligible": true,
+      "min_arrived_4200": 1312,
+      "total_teleports": 0
+    }
+  },
+  "input_sha256": {
+    "selection": "d5db081e2017204ebf4d8051e874c6bab2709e27f6c30cada1759f25e576684e",
+    "cohort_csv": "909ebd45e03e13edfc10280f16f20f5d580f5b0b21417ece93df0d0ed4d53be6",
+    "cohort_json": "7fb98326806924de4e7c0b3a58b13c08b759adf7b9646c5f08cbd20631eebdb3",
+    "original_validation": "f26bb3ff7e393516e0df90ba894c48dc0b3ab5640a1d92a10fc53256139f6d01",
+    "supplementary_validation": "12cbc85970b5dba14351caf46151c5fec7e7eb821a4b18d9287b374f032e8586"
+  },
+  "remaining_pre_formal_decisions": [
+    "Choose and implement a precise unfinished/uninserted vehicle outcome and sensitivity analysis; completed-trip means alone cannot rank incomplete controllers.",
+    "Implement identical observation and logging windows for all variants; time-averaged halted lane count is not recoverable from tripinfo alone.",
+    "Reconcile local vs neighbor observation and model-capacity confound.",
+    "Validate and select one shared positive beta for QP and QPN using training/validation only.",
+    "Document scope: A2/A3/A4 are three TLS at two physical intersections, not three intersections.",
+    "Freeze training-seed schedule, common budget, and final evaluation statistical method.",
+    "Do not use held-out test routes until all decisions are frozen."
+  ]
+}

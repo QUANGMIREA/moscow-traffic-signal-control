@@ -1,0 +1,50 @@
+{
+  "variant": "PPO-QN",
+  "model_path": ".\\04_Experiments\\multi_agent_design\\shared_ppo_qn_pilot\\shared_ppo_qn_smoke.zip",
+  "train_seed": 42,
+  "total_timesteps": 6144,
+  "episode_seconds": 3600,
+  "decision_interval": 5,
+  "demand_scale": 4.0,
+  "agents": [
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "observation_dim": 32,
+  "include_neighbor_obs": true,
+  "upstream_neighbors": {
+    "A2": [
+      "A3",
+      "A4"
+    ],
+    "A3": [
+      "A2"
+    ],
+    "A4": [
+      "A3"
+    ]
+  },
+  "reward": "per-agent -mean(halting_count / max(1, lane_length/7.5))",
+  "policy_parameters": 12739,
+  "policy_kwargs": {
+    "net_arch": {
+      "pi": [
+        64,
+        64
+      ],
+      "vf": [
+        64,
+        64
+      ]
+    },
+    "activation_fn": "Tanh"
+  },
+  "learning_rate": 0.0003,
+  "n_steps": 256,
+  "batch_size": 64,
+  "n_epochs": 10,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2
+}

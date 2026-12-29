@@ -1,0 +1,70 @@
+{
+  "plan_sha": "24e8f76341e7203f7c35a8bf0add9ef1167a40cd4961dc7f99f40a04ac858060",
+  "groups": [
+    {
+      "footprint": 7,
+      "method": "FT",
+      "runs": 2,
+      "eligible": 2,
+      "teleports_per_run": 0,
+      "unfinished_per_run": 0,
+      "completion_pct": 100.0,
+      "lower_bound_mean_s": 202.24069666666668,
+      "lower_bound_sd_s": 5.456856167501582,
+      "mean_normalized_queue": 0.039740543393704225,
+      "arrived_3600_mean": 1245,
+      "decision_ms_per_tick": 0.8272432740427792
+    },
+    {
+      "footprint": 7,
+      "method": "MP",
+      "runs": 2,
+      "eligible": 2,
+      "teleports_per_run": 0,
+      "unfinished_per_run": 0,
+      "completion_pct": 100.0,
+      "lower_bound_mean_s": 191.66278,
+      "lower_bound_sd_s": 3.5694703173844973,
+      "mean_normalized_queue": 0.024262266740751014,
+      "arrived_3600_mean": 1254.5,
+      "decision_ms_per_tick": 2.722596547755529
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "runs": 10,
+      "eligible": 9,
+      "teleports_per_run": 0.7,
+      "unfinished_per_run": 0,
+      "completion_pct": 100.0,
+      "lower_bound_mean_s": 205.11769666666666,
+      "lower_bound_sd_s": 18.036932338398085,
+      "mean_normalized_queue": 0.034072976367067354,
+      "arrived_3600_mean": 1250.1,
+      "decision_ms_per_tick": 0.9189293570324524
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "runs": 10,
+      "eligible": 10,
+      "teleports_per_run": 0,
+      "unfinished_per_run": 0,
+      "completion_pct": 100.0,
+      "lower_bound_mean_s": 199.00086333333334,
+      "lower_bound_sd_s": 3.8242762569965016,
+      "mean_normalized_queue": 0.030932874620942692,
+      "arrived_3600_mean": 1248.5,
+      "decision_ms_per_tick": 0.842232631073871
+    }
+  ],
+  "hashes": {
+    "all_runs.csv": "a6d9768d5b31aafcb80ddaf8f415fd5a0a1c184c0604c5d40bbf918f16272adf",
+    "lower_bound_mean_s_RU.png": "279cceed1dec9f80661120f2d7b4fdfd61a54f4b2bbda7c1d2020dcc0bc2ae5e",
+    "lower_bound_mean_s_RU.svg": "101ab49aeb7e096b6d8fd05ba6485d8ab785c020255c012e5927391ccbaeeeef",
+    "method_summary.csv": "1dafec08e7bb7879341bcbfc4bec503ab4a348bac224b9f2fef9794128872fde",
+    "teleports_per_run_RU.png": "90d072a0a3cad2089379edcc8630055b440521874d93c81fec41437645c82283",
+    "teleports_per_run_RU.svg": "c581c0e79821c6887833a8236666b023df195321383933ee3572f0bc29f3e8b4",
+    "training_runtime.csv": "ff321060b2345d54565cfbbd30e6bc2dc8d4065560cea7f0608bd57fe071553a"
+  }
+}

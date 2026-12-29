@@ -1,0 +1,75 @@
+{
+  "status": "VALIDATION_ONLY_PROVISIONAL_NOT_FORMAL_TEST",
+  "route_split": "validation",
+  "validation_demand_seeds": [
+    62001,
+    62002,
+    62003
+  ],
+  "sumo_seed": 2028,
+  "demand_scale": 4.0,
+  "episode_seconds": 4200,
+  "measurement_end_seconds": 3600,
+  "measurement_cohort": "ALL_COMPLETED_TRIPS_0_TO_4200_PROVISIONAL",
+  "eligibility_rule": "All 1312 trips complete, no remaining vehicles, zero teleport for each validation route",
+  "selection_rule": "Within each family: min mean waitingTime, ties mean travelTime then config_id",
+  "fixed_time_grid": [
+    [
+      15,
+      15
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      15,
+      25
+    ],
+    [
+      25,
+      15
+    ]
+  ],
+  "signed_phase_mp_hysteresis_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "selected": {
+    "FIXED_TIME": null,
+    "SIGNED_PHASE_MP": {
+      "config_id": "MP_H0p20",
+      "family": "SIGNED_PHASE_MP",
+      "green0": null,
+      "green2": null,
+      "hysteresis": 0.2,
+      "mean_waiting_s": 24.551829268292682,
+      "mean_travel_s": 187.37169715447155,
+      "mean_time_loss_s": 67.70635162601626,
+      "mean_arrived_3600": 1243.3333333333333,
+      "min_arrived_4200": 1312,
+      "max_remaining_4200": 0,
+      "total_teleports": 0,
+      "complete_all_runs": true
+    }
+  },
+  "caveats": [
+    "Synthesized bootstrap demand splits, not independently observed OD demand",
+    "Signed-phase pressure is unit-weight lane-density proxy, not calibrated theoretical Max-Pressure",
+    "Final warm-up/cohort protocol is not yet frozen: this selection is provisional",
+    "Only one SUMO seed (2028) per validation realization",
+    "No held-out test routes were opened or scored"
+  ],
+  "sha256": {
+    "manifest": "31f938f6f299bc09fa9f2d900594557056b6099aff2eb59840e7c7af93835c45",
+    "baseline_controllers_py": "a0e863d232cf745492fd2fa6c023e041dfd5789f30b28044ab0cf48dc7278e10",
+    "multi_tls_parallel_env_py": "584f0ed2815b62904a61016d122e07af2eeb791f2b247e8af0de83195cad8a3c",
+    "pressure_movement_csv": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea"
+  }
+}

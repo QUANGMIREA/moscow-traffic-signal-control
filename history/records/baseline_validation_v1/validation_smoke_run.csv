@@ -1,0 +1,2 @@
+﻿config_id,family,green0,green2,hysteresis,demand_split,demand_seed,route_sha256,sumo_seed,departed_4200,arrived_3600,arrived_4200,remaining_3600,remaining_4200,teleports_4200,switch_requests_A2,switch_requests_A3,switch_requests_A4,completed_trips,mean_travel_s,mean_waiting_s,mean_time_loss_s,mean_depart_delay_s
+FT_20_20,FIXED_TIME,20,20,,validation,62001,9e27438edfc9c494496f3fc8b1f031f7088621840462f5e0cdf6f76fc5256b5c,2028,1312,1240,1312,72,0,0,168,168,140,1312,189.67759146341464,26.055640243902438,69.88160823170732,6.291920731707317

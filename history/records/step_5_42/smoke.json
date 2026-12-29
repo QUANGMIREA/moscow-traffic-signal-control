@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "plan_cases": 0,
+  "training_transitions": 768,
+  "stage": "staging/smoke_PPO_reward_dzkp7w6q",
+  "model_sha": "f778880d0e0b78c44d5378838bd88d1b8f789a0869e8b01aab09e3cc81ecd5bb"
+}

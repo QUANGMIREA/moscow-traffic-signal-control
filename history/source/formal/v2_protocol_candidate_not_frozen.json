@@ -1,0 +1,29 @@
+{
+  "status": "CANDIDATE_NOT_FROZEN",
+  "revision": "v2-downstream-obs-candidate-1",
+  "research_scope": "3 TLS (A2/A3/A4), 2 physical intersections",
+  "source_context": "V1 beta selection failed all-run eligibility; V2 post-hoc redesign using immediate downstream observations",
+  "factorial_arms": ["PPO-Q", "PPO-QN", "PPO-QP", "PPO-QPN"],
+  "new_common_observation": {
+    "dim": 36,
+    "prefix_legacy_local": 18,
+    "common_downstream_features": ["mean_occupancy_fraction", "max_occupancy_fraction", "mean_halting_over_capacity", "fraction_occupancy_ge_0_80"],
+    "neighbor_or_zero_padding": 14,
+    "max_pressure_reward_change": "none",
+    "signal_phase_manager_change": "none"
+  },
+  "training_exploratory": {
+    "demand_seeds": [51001,51002,51003,51004,51005,51006],
+    "reserved_internal_development_seeds": [51007,51008],
+    "seed_candidates": [11,22,33,44,55],
+    "agent_transitions_per_model_exploratory": 57600,
+    "pressure_beta_exploratory_only": 0.1
+  },
+  "validation_integrity": {
+    "previously_inspected_v1_validation_seeds": [62001,62002,62003],
+    "held_out_test_seeds_never_to_be_opened_for_tuning": [73001,73002,73003,73004,73005],
+    "formal_v2_beta_selection": "NOT SPECIFIED OR FROZEN",
+    "formal_v2_training_budget": "NOT FROZEN",
+    "formal_v2_hypothesis": "Does common one-hop outgoing-lane occupancy info change robustness to demand-specific congestion, keeping the 2x2 factors intact?"
+  }
+}

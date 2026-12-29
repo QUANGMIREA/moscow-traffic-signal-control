@@ -1,0 +1,89 @@
+{
+  "status": "POSTHOC_TEMPORAL_ONSET_DESCRIPTIVE",
+  "source_pair": "beta0.03_seed11 validation62002 PPO-QP vs PPO-QPN",
+  "source_files_sha256": {
+    "temporal_pair_summary.json": "24539a5b5ad2e3eb707188a845f910ff42198777513d8295572219b28872ffad",
+    "PPO-QP\\focus_edges_5sec.csv": "056919ff799032e586087f0259d54d6609c4d69cc63b0b11b2ad05720efda777",
+    "PPO-QP\\lanes_5sec.csv": "de5863271c2c866c061f0bea563dba397fe264e1d61c5837367b71dfdbf33f18",
+    "PPO-QP\\tls_5sec.csv": "29dc4be46e86b4c975d5996c8bfa021090e9c4f0e3cc9f94861e9e1b8b9a9f4b",
+    "PPO-QPN\\focus_edges_5sec.csv": "520771407f519deb71d6e36a427074056af5262a968e06326731e00ef5e28c07",
+    "PPO-QPN\\lanes_5sec.csv": "83acdb3023fdf64077b1ae364b9508f90f28ab35ad55b75e407623eb5b0709ea",
+    "PPO-QPN\\tls_5sec.csv": "d428953dc75b5271bf7a55f22ee6ad607701969573c9d4b37e4cb5419131e0ac",
+    "paired_focus_edges_300s_differences.csv": "f6c71f5badc1eb6266cda426d84a3703060c679b731731a5fb5d26f751dc15c2"
+  },
+  "frozen_selection_status": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT",
+  "first_two_consecutive_window_thresholds_HALTING_GAP_EXPLORATORY": [
+    5,
+    10,
+    20
+  ],
+  "focus_edge_onsets": [
+    {
+      "edge_id": "426769023",
+      "first_two_windows_delta_ge5_s": null,
+      "first_two_windows_delta_ge10_s": null,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 5.93333,
+      "largest_delta_window_s": 3900
+    },
+    {
+      "edge_id": "426769025",
+      "first_two_windows_delta_ge5_s": 3000,
+      "first_two_windows_delta_ge10_s": null,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 5.91667,
+      "largest_delta_window_s": 3000
+    },
+    {
+      "edge_id": "1052523128#0",
+      "first_two_windows_delta_ge5_s": 1200,
+      "first_two_windows_delta_ge10_s": 1200,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 19.73333,
+      "largest_delta_window_s": 3300
+    },
+    {
+      "edge_id": "201451452#0",
+      "first_two_windows_delta_ge5_s": 1500,
+      "first_two_windows_delta_ge10_s": 1500,
+      "first_two_windows_delta_ge20_s": 1800,
+      "largest_delta": 35.35,
+      "largest_delta_window_s": 2700
+    },
+    {
+      "edge_id": "101925153",
+      "first_two_windows_delta_ge5_s": 2100,
+      "first_two_windows_delta_ge10_s": null,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 6.85,
+      "largest_delta_window_s": 3300
+    },
+    {
+      "edge_id": "1409118624#0",
+      "first_two_windows_delta_ge5_s": 2700,
+      "first_two_windows_delta_ge10_s": null,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 10.2,
+      "largest_delta_window_s": 2700
+    },
+    {
+      "edge_id": "1409118626#0",
+      "first_two_windows_delta_ge5_s": null,
+      "first_two_windows_delta_ge10_s": null,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 3.08333,
+      "largest_delta_window_s": 3300
+    },
+    {
+      "edge_id": "1409118685",
+      "first_two_windows_delta_ge5_s": 1800,
+      "first_two_windows_delta_ge10_s": 2100,
+      "first_two_windows_delta_ge20_s": null,
+      "largest_delta": 18.73333,
+      "largest_delta_window_s": 3300
+    }
+  ],
+  "not_causal": "Only 26 lanes, 8 edges and A2-A4 observed; no causal attribution from correlations. Thresholds are arbitrary diagnostic descriptors, not statistical tests.",
+  "five_second_tls_phase_warning": "Phase changes are between snapshots, not all internal phase transitions.",
+  "held_out_test_accessed": false
+}

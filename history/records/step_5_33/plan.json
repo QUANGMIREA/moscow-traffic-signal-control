@@ -1,0 +1,108 @@
+{
+  "status": "SUPPLEMENTARY_POSTHOC_TRAINING_DIAGNOSTICS",
+  "source_sha": "197baf4c29ff0eda8518b2064c494e3948027a3e3a03b7f70214cdf6ff5a8679",
+  "original_training_plan_sha": "8290e8126bb80625460c0904666526159a9d74ddc1cb8b451d25843e99b1241b",
+  "step_5_34_plan_sha": "1db27abc034444ff89d14335cff7b97e0ad2b8183a4eca3923e3da01c0020be6",
+  "original_rl_logs": {
+    "Q-learning-QN_seed11": {
+      "training_sha": "6cbf4a8cf3e2d6cc414be2b8e0a9804f5bf9e357354a9c23f08c371cc8829a8a",
+      "metadata_sha": "9c55fcf58286c4147728b6872c9144cd398b134ac3e8f7c1288e10d0751fc339"
+    },
+    "Q-learning-QN_seed22": {
+      "training_sha": "15a0799c88d2f6215ba61608f8db772fdeadf5ea6865eb31858b8f6f62aaa9fc",
+      "metadata_sha": "967d56648be5f460ec265bce9df137e2ddac1d821efd4a6350bfa9ea682bbf20"
+    },
+    "Q-learning-QN_seed33": {
+      "training_sha": "9bb750db8a89e627da79403ec5997025650ba0bb72e4decb66b6c403179bbc61",
+      "metadata_sha": "639a3d6b9affbde48c6413ee08686213d53b4bc7baef1ccc2e9a85902b3f5c02"
+    },
+    "Q-learning-QN_seed44": {
+      "training_sha": "59a6e5a56d4b9d48208cb47ea7770625c3b631607d8bdde3ceae7c80380dde9e",
+      "metadata_sha": "aee629f15c896cf039a9dc6e297d316d28960157b868889583fd57dcd86ae196"
+    },
+    "Q-learning-QN_seed55": {
+      "training_sha": "3b6f8a34c5cb9a3619550ced7c9f21492b610a336da22c13b4fbaba2fd9d2fa5",
+      "metadata_sha": "1361f6ba52ed3d1587468225596061ae77c0a519a384a065f1081698aca77d4e"
+    },
+    "DQN-QN_seed11": {
+      "training_sha": "188b32d0222825eb11c48764971245a71674ec5b6c85d8f04eba0655741eaf68",
+      "metadata_sha": "c2d3277afbb0488d1be4a0c7b54e6ef7f7a2e86e9f9f65797cece08dcc666f95"
+    },
+    "DQN-QN_seed22": {
+      "training_sha": "a49d390cd08cb35c70efdb715b0205557ad3e2c6c87b64cb03cc8e2469ba0230",
+      "metadata_sha": "f3928513a1429634ae8fd1f9bf0d7934c0a0d2e708b4ecc55010e72a6cb50024"
+    },
+    "DQN-QN_seed33": {
+      "training_sha": "65ba374ededeabc70d9a729dc95ab45f7f5d45058cc72a63dafc00b2f3bc2bdf",
+      "metadata_sha": "cc1c0d10531e0db876769a3b19bfa7b97de928af571198b65117bd5294ca68d5"
+    },
+    "DQN-QN_seed44": {
+      "training_sha": "6690d46244917047a12c9071d5f804528d54f064872548b17f264ae249b1a410",
+      "metadata_sha": "21edac1e89bdc8f3e605a55339dd370cae84ae31dc3aaffa0600086babe6403e"
+    },
+    "DQN-QN_seed55": {
+      "training_sha": "c1f75faaccb85336e2db61ca962e74b85d60e40ff84d8e433eced3ba9acda7ee",
+      "metadata_sha": "620771be17ea2f141045c033fe33bc0d4639603f3057c49baf73f4ce14595edc"
+    }
+  },
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "dev_routes": {
+    "51007": "8813dacc3f9d708065169940ddf5c218cf5c4e276e0cf55730eccdb5af99a0f2",
+    "51008": "f60ae8a179cd15cd931879d54cc27de791a5bb37c9e43dca34d77930450977d5"
+  },
+  "runtime": {
+    "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+    "sumo": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later\n",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.10.0",
+      "gymnasium": "1.4.0",
+      "pettingzoo": "1.27.0",
+      "traci": "1.28.0",
+      "stable-baselines3": "2.9.2",
+      "sb3-contrib": "2.9.2"
+    }
+  },
+  "network_sha": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+  "additional_sha": "71421db37917c20a3f71ba3205f2370d08b2e305e5155be60cd0093a67c4565c",
+  "steps": 57600,
+  "checkpoints": [
+    0,
+    11520,
+    23040,
+    34560,
+    46080,
+    57600
+  ],
+  "policy": "PPO-QN",
+  "training_config": {
+    "lr": 0.0003,
+    "n_steps": 256,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "net_arch": [
+      64,
+      64
+    ],
+    "activation": "Tanh",
+    "cpu_threads": 1
+  },
+  "eval_sumo_seed": 2028,
+  "eval_horizon": 4200,
+  "limitations": [
+    "PPO reruns, not historical V2 trajectories.",
+    "PPO-QN selected retrospectively.",
+    "Development routes were used in V1 history; not independent external validation.",
+    "Only PPO has periodic greedy evaluation; training curves include exploration, not directly comparable convergence rates.",
+    "No held-out route XML opened; no model selection."
+  ]
+}

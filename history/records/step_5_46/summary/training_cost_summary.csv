@@ -1,0 +1,11 @@
+﻿метод,агентов,seed,байтов_модель,переходов,секунд_обучение,источник,сопоставимость
+FT,3,0,,,,,Н/П
+MP,3,0,,,,,Н/П
+A,3,11,186824,57600,,04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed11/training_metadata.json,архивный журнал
+D,3,11,186824,57600,555.8308290999848,04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/D_seed11/artifact/metadata.json,архивный журнал
+Q-learning-QN,3,11,64963,57600,353.4100122,04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed11/metadata.json,архивный журнал
+DQN-QN,3,11,29309,57600,347.7383748000002,04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed11/metadata.json,архивный журнал
+FT,7,0,,,,,Н/П
+MP,7,0,,,,,Н/П
+PPO-Q,7,11,194032,134400,813.6316272000113,04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed11/metadata.json,архивный журнал
+PPO-QN,7,11,194032,134400,895.0967486000009,04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-QN_seed11/metadata.json,архивный журнал

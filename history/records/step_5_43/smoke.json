@@ -1,0 +1,8 @@
+{
+  "excluded": true,
+  "attempts": [
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/staging/smoke_C_bjtvtc5k",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/staging/smoke_D_cltyk5p2",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/staging/smoke_shifted_eval_odet0vca"
+  ]
+}

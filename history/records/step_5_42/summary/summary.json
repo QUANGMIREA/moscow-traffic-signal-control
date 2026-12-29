@@ -1,0 +1,19 @@
+{
+  "статус": "COMPLETE",
+  "новых_оценок": 600,
+  "новых_моделей": 30,
+  "архивных_моделей": 30,
+  "plan_sha": "b8487d36a79e3fe6508917a380dc455ee48777e5ea48927b81be198b390591e9",
+  "outputs": {
+    "all_runs.csv": "1e6f1c19d1dd54c6500ee2c59afaa227d3ac086f27a7f03801612bf43318518f",
+    "cancellation_analysis_RU.png": "a1e10fc9e1541094c27f5f71d1c79c7909dcad077ba8231cc9d15c3b8e8050ce",
+    "cancellation_analysis_RU.svg": "b905143f5431e90fe27dba6fde5a9d5ff062a8e3b461be5487b5e35f0e25eee6",
+    "paired_reward_dev.csv": "49b70499dcc726632cb3ed281cf581daaea9a7708b52c41d91cb1ccfcd35a953",
+    "reward_candidates_frozen.json": "b8487d36a79e3fe6508917a380dc455ee48777e5ea48927b81be198b390591e9",
+    "reward_comparison_RU.png": "606798dca30d408337d56b2e017dd94590d58bd565493107ca62cd1e7f94e2ef",
+    "reward_comparison_RU.svg": "eae5b0791a80a27200eb9ca3a78f59e54927dc2eed5d8b744ee83c7926ba5b61",
+    "reward_components.csv": "80c870d4bece10d50cbda05ad8ffcc24cf2856a9e85fe5dc3c922169bff2e5b0",
+    "reward_dev_summary.csv": "2516e723594f784dfb2e6a3ad926b1847c146493e3be98710e9d9663031811fa",
+    "reward_selection.json": "e9fb014735031c98375dcabe4e57d03f545dbeb62a22c6fb20c72f471e5af0bf"
+  }
+}

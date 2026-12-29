@@ -1,0 +1,331 @@
+{
+  "design": {
+    "action_interval_seconds": 5,
+    "agent_transitions_per_model": 57600,
+    "batch_size": 64,
+    "clip_range": 0.2,
+    "common_immediate_downstream_features": 4,
+    "comparison": "four-arm factorial queue/pressure reward x neighbor observation",
+    "curriculum_train_seeds": [
+      51001,
+      51002,
+      51003,
+      51004,
+      51005,
+      51006
+    ],
+    "device": "cpu",
+    "episode_seconds": 3600,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "local_features": 18,
+    "maskable_ppo": true,
+    "max_green_seconds": 30,
+    "min_green_seconds": 10,
+    "n_epochs": 10,
+    "n_rollouts_per_model": 75,
+    "neighbor_or_zero_padding": 14,
+    "network": "MlpPolicy separate pi/vf heads 64x64 Tanh, parameter sharing",
+    "obs_dim": 36,
+    "parameter_count": 13251,
+    "pressure_beta_choice": "0.10 is a FIXED, POST-HOC V2 DESIGN VALUE, NOT optimal or chosen under V1 all-run eligibility",
+    "reward_and_signal_manager_changes_from_v1": "none",
+    "reward_pressure_beta_by_variant": {
+      "PPO-Q": 0.0,
+      "PPO-QN": 0.0,
+      "PPO-QP": 0.1,
+      "PPO-QPN": 0.1
+    },
+    "rollout_steps_per_agent": 256,
+    "sumo_demand_scale": 4.0,
+    "torch_threads": 1,
+    "total_agent_transitions": 1152000,
+    "total_models": 20,
+    "train_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "variants": [
+      "PPO-Q",
+      "PPO-QN",
+      "PPO-QP",
+      "PPO-QPN"
+    ]
+  },
+  "evaluation_precommitment": {
+    "analysis_unit": "demand seed, replicate training seeds as paired/blocking factor",
+    "cohort_depart_window": "[300,3600)",
+    "eval_horizon_seconds": 4200,
+    "eval_sumo_seed_fixed": 2028,
+    "expected_cohort_vehicles": 1200,
+    "expected_vehicles": 1312,
+    "formal_test_execution_script": "TO_BE_IMPLEMENTED_AND_HASH_FROZEN_BEFORE_TEST",
+    "heldout_test_data": "not opened at freeze; use only after 20 valid checkpoints",
+    "heldout_test_demand_seeds": [
+      73001,
+      73002,
+      73003,
+      73004,
+      73005
+    ],
+    "internal_dev_demand_seeds": [
+      51007,
+      51008
+    ],
+    "internal_dev_limitation": "51007/51008 were used during V1 training, so are not independent from the entire research history",
+    "model_selection_after_freeze": "NO model, seed or beta selection from development/old validation",
+    "policy_inference": "deterministic with pre-step action masks",
+    "primary_eligibility": "all 1312 vehicles arrived, remaining=0, teleport=0; otherwise do not rank ordinary cohort waiting",
+    "prior_validation_seeds_620xx": "already inspected in V1; NOT fresh V2 holdout",
+    "reporting": "all four arms and all five training seeds; paired completion and waiting only for eligible runs; no success claim based on completed-only waiting",
+    "secondary_ineligible_metrics": "cohort completion, teleports, and scheduled-departure to censored end-of-horizon lower bound; not waiting time",
+    "test_runs_planned": 100,
+    "warmup_seconds": 300.0
+  },
+  "frozen_utc": "2026-10-29T19:25:46.708083+00:00",
+  "inputs_integrity": {
+    "demand_manifest_sha256": "31f938f6f299bc09fa9f2d900594557056b6099aff2eb59840e7c7af93835c45",
+    "movement_topology": {
+      "movements_per_agent": {
+        "A2": 7,
+        "A3": 7,
+        "A4": 7
+      },
+      "sha256": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+      "unique_outgoing_lanes_per_agent": {
+        "A2": 5,
+        "A3": 4,
+        "A4": 4
+      }
+    },
+    "pre_freeze_snapshot_sha256": "0c54e8913f744cecf9a4b8d29987c39f75d8d7846b25588d9be0c54f5f0ea795",
+    "runtime_original_preflight": {
+      "cv2_fix_applied": false,
+      "cv2_numpy_abi_warning_seen_in_windows_smoke": true,
+      "executable": ".\\.venv\\Scripts\\python.exe",
+      "packages": {
+        "gymnasium": "1.4.0",
+        "numpy": "2.4.6",
+        "opencv-contrib-python": null,
+        "opencv-python": "4.8.1.78",
+        "opencv-python-headless": null,
+        "pettingzoo": "1.27.0",
+        "sb3-contrib": "2.9.2",
+        "stable-baselines3": "2.9.2",
+        "torch": "2.10.0",
+        "traci": "1.28.0"
+      },
+      "platform": "Windows-10-10.0.26200-SP0",
+      "python": "3.11.5",
+      "python_no_user_site": null,
+      "user_site_visible": true
+    },
+    "source_sha256": {
+      "action_mask_rules.py": "904a9db573cb6f7d5407c51679cfa96f0c3ac8b1007c37502454987180fbce20",
+      "build_policy_independent_cohorts.py": "ca8a1633edd23e5bc423644f102e94617a265e5e5a1683e496e66b39c0d29869",
+      "multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+      "shared_masked_vec_env.py": "f1299431e284e84647228c7ba5ede231afe2fe460948b9163dbe55f4a0731a1d",
+      "test_v2_offline_integration.py": "a08c514f2cb9f575f1feec119e5e824669c47846ff5fb3221f7c9551529c1868",
+      "v2_development_eval.py": "85e758a53ede3c9789112d723b41273a8980d1bf8709135f869e3c75afad7f9a",
+      "v2_downstream_core.py": "8ce986c20e54c360d229712e19942b247bdf54be465bee5b77b75373c8672443",
+      "v2_downstream_env.py": "cc7063b82c20fa820e77143f6996d792bbba7c690ce585bcf9eda846d548d8b5",
+      "v2_formal_freeze.py": "4d08197a2bb408d0d767fa363b155b712548091c1440c4dbdd63d30fee44313f",
+      "v2_formal_train_grid.py": "48ce32726fce8a0c3424f2c380a3175f48b1c13541878b3557dfd78715e22fe2",
+      "v2_integrity_preflight.py": "2fa23f0b428e1e03c0a0eeeec81a5a5bc0fa1fd6c952470d852bd48378fb91f5",
+      "v2_maskable_experiment.py": "16666d298b66eaa589106b1efcb729e41a775ff5210c70dad4155f93e90a245c"
+    },
+    "train_and_internal_dev_demands_sha256": {
+      "51001": {
+        "role": "train",
+        "sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7"
+      },
+      "51002": {
+        "role": "train",
+        "sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44"
+      },
+      "51003": {
+        "role": "train",
+        "sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0"
+      },
+      "51004": {
+        "role": "train",
+        "sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5"
+      },
+      "51005": {
+        "role": "train",
+        "sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b"
+      },
+      "51006": {
+        "role": "train",
+        "sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225"
+      },
+      "51007": {
+        "role": "reserved_dev",
+        "sha256": "8813dacc3f9d708065169940ddf5c218cf5c4e276e0cf55730eccdb5af99a0f2"
+      },
+      "51008": {
+        "role": "reserved_dev",
+        "sha256": "f60ae8a179cd15cd931879d54cc27de791a5bb37c9e43dca34d77930450977d5"
+      }
+    }
+  },
+  "jobs": [
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_q_v2_seed11",
+      "pressure_beta": 0.0,
+      "training_seed": 11,
+      "variant": "PPO-Q"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_q_v2_seed22",
+      "pressure_beta": 0.0,
+      "training_seed": 22,
+      "variant": "PPO-Q"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_q_v2_seed33",
+      "pressure_beta": 0.0,
+      "training_seed": 33,
+      "variant": "PPO-Q"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_q_v2_seed44",
+      "pressure_beta": 0.0,
+      "training_seed": 44,
+      "variant": "PPO-Q"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_q_v2_seed55",
+      "pressure_beta": 0.0,
+      "training_seed": 55,
+      "variant": "PPO-Q"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qn_v2_seed11",
+      "pressure_beta": 0.0,
+      "training_seed": 11,
+      "variant": "PPO-QN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qn_v2_seed22",
+      "pressure_beta": 0.0,
+      "training_seed": 22,
+      "variant": "PPO-QN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qn_v2_seed33",
+      "pressure_beta": 0.0,
+      "training_seed": 33,
+      "variant": "PPO-QN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qn_v2_seed44",
+      "pressure_beta": 0.0,
+      "training_seed": 44,
+      "variant": "PPO-QN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qn_v2_seed55",
+      "pressure_beta": 0.0,
+      "training_seed": 55,
+      "variant": "PPO-QN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qp_v2_seed11",
+      "pressure_beta": 0.1,
+      "training_seed": 11,
+      "variant": "PPO-QP"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qp_v2_seed22",
+      "pressure_beta": 0.1,
+      "training_seed": 22,
+      "variant": "PPO-QP"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qp_v2_seed33",
+      "pressure_beta": 0.1,
+      "training_seed": 33,
+      "variant": "PPO-QP"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qp_v2_seed44",
+      "pressure_beta": 0.1,
+      "training_seed": 44,
+      "variant": "PPO-QP"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qp_v2_seed55",
+      "pressure_beta": 0.1,
+      "training_seed": 55,
+      "variant": "PPO-QP"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qpn_v2_seed11",
+      "pressure_beta": 0.1,
+      "training_seed": 11,
+      "variant": "PPO-QPN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qpn_v2_seed22",
+      "pressure_beta": 0.1,
+      "training_seed": 22,
+      "variant": "PPO-QPN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qpn_v2_seed33",
+      "pressure_beta": 0.1,
+      "training_seed": 33,
+      "variant": "PPO-QPN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qpn_v2_seed44",
+      "pressure_beta": 0.1,
+      "training_seed": 44,
+      "variant": "PPO-QPN"
+    },
+    {
+      "agent_transitions": 57600,
+      "job_id": "ppo_qpn_v2_seed55",
+      "pressure_beta": 0.1,
+      "training_seed": 55,
+      "variant": "PPO-QPN"
+    }
+  ],
+  "no_v1_620xx_or_test_730xx_route_xml_read": true,
+  "notices": [
+    "Formal V2 is a post-hoc design revision based on inspected V1 validation.",
+    "The V1 beta-selection failure remains a standalone reported outcome.",
+    "No inferential claim is pre-authorized by these diagnostics alone.",
+    "Do not use V2 exploratory checkpoints as formal checkpoints."
+  ],
+  "post_hoc_disclosure": "V2 was redesigned after inspecting V1 validation 62001..62003. New common downstream features address an observation hypothesis; no independent V2 validation results are claimed.",
+  "project_scope": "A2/A3/A4 are 3 TLS controllers at 2 physical intersections",
+  "protocol": "V2_DOWNSTREAM_COMMON_OBS_POST_HOC_PRETEST_FIXED_DESIGN",
+  "revision": 1,
+  "status": "FROZEN_BEFORE_FORMAL_V2_TRAINING_AND_TEST",
+  "v1_result_unchanged": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT"
+}

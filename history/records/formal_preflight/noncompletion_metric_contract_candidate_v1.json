@@ -1,0 +1,30 @@
+{
+  "status": "NONCOMPLETION_METRIC_CONTRACT_CANDIDATE_VALIDATION_ONLY",
+  "selected_baselines": {
+    "FIXED_TIME": "FT_10_10",
+    "SIGNED_PHASE_MP": "MP_H0p20"
+  },
+  "warmup_s": 300,
+  "scheduled_departure_cohort": "[300,3600)",
+  "cohort_duration_s": 3300,
+  "horizon_s": 4200,
+  "reference_universe_method_validation_only": "Complete FT_10_10 validation tripinfo IDs, scheduled time=depart-departDelay; matched by seed and route hash",
+  "primary_completed_trip_waiting_s": "Mean waitingTime among cohort trips arrived by horizon. CONDITIONAL on completion; rank only if ALL demanded vehicles arrived and zero teleport.",
+  "ranking_guard": "Noncompletion or teleport -> INELIGIBLE for waiting-time ranking; never use a low completed-trip mean to claim superiority.",
+  "mandatory_demand_accounting": "Report full-demand demanded, departed/inserted, arrived, not-inserted, remaining, teleport; report cohort demanded, completed, missing. Cohort-level inserted counts unavailable from arrival-only tripinfo.",
+  "mandatory_secondary_sensitivity_metric": "Horizon-restricted mean scheduled-to-arrival seconds: for completed (arrival - scheduled departure), for not completed (4200 - scheduled departure). Right-censored lower bound on unrestricted full journey duration, NOT waitingTime, NOT zero-imputation.",
+  "teleport_caution": "Teleports counted as an adverse outcome; restrict arrival-time interpretation if teleport could alter an individual trip. Controller with teleport is waiting-ranking-ineligible.",
+  "simulation_specific_warning": "SUMO 4x scaling creates expanded IDs; a complete validation reference provides them here. For final test, fix a policy-independent expanded-demand vehicle-ID/scheduled-depart manifest BEFORE first held-out test evaluation, not from results of a chosen controller.",
+  "additional_logging_required": "Enable per-depart/per-arrival/teleport tracking and unfinished/uninserted diagnostics to separate cohort non-inserted vs in-network at cutoff. Default arrival-only tripinfo is insufficient.",
+  "eligible_validation_configs": [
+    "FT_10_10",
+    "MP_H0p20"
+  ],
+  "selected_baseline_mean_per_seed_waiting_s": {
+    "FT_10_10": 28.6328325901152,
+    "MP_H0p20": 25.327302118171684
+  },
+  "n_validation_runs_audited": 42,
+  "test_files_accessed": false,
+  "frozen_formal_protocol": false
+}

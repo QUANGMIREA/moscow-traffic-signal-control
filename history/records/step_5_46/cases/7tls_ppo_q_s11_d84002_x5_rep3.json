@@ -1,0 +1,116 @@
+{
+  "method": "PPO-Q",
+  "controller": "PPO-Q",
+  "seed": 11,
+  "demand": 84002,
+  "scale": 5,
+  "footprint": 7,
+  "replicate": 3,
+  "route": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84002.rou.xml",
+  "route_sha": "d9e790218e62d08ba5151dde885bce1c6fcfc1778121458c1018be7c774a3fbe",
+  "model": "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed11/model.zip",
+  "model_sha": "94e1ddb760b15c348664f9ba01161520db5d83a6f9bbece3ed73d2ae76ed179d",
+  "departed": 1640,
+  "arrived": 1640,
+  "teleports": 0,
+  "remaining": 0,
+  "fleet": 1640,
+  "cohort_size": 1500,
+  "cohort_completed": 1500,
+  "cohort_completion_pct": 100.0,
+  "all_completion_pct": 100.0,
+  "unfinished": 0,
+  "uninserted": 0,
+  "eligible": true,
+  "lower_bound_s": 214.84437333333335,
+  "waiting_s_IF_ELIGIBLE": 35.13133333333333,
+  "travel_s_IF_ELIGIBLE": 205.21533333333332,
+  "timeloss_s_IF_ELIGIBLE": 86.54438666666667,
+  "tripinfo_sha": "cdf30ea927a9df7b2db6f82c0a7054f50954b310621d5cfd6adb51a365b2fa03",
+  "plan_sha": "792ceb25a65b19b55f7399025d3513e71b45947305c2c4ca07b182c3f3188168",
+  "arrived_3600": 1550,
+  "mean_normalized_queue": 0.04213336035753981,
+  "decision_ms_per_tick": 0.4778832142857143,
+  "wall_seconds": 22.27054820000194,
+  "trace_hashes": {
+    "timing_cycles.csv.gz": "ccc90ce471f2631f31a08942770c6e5ba4dfa26fccae21b3e48e0454c4abbf4e"
+  },
+  "timed_cycles": 828,
+  "timing": {
+    "query_observation_ns": {
+      "среднее_мс": 4.564816908212561,
+      "p50_мс": 4.42335,
+      "p95_мс": 5.491795,
+      "p99_мс": 5.808463000000001,
+      "максимум_мс": 6.998
+    },
+    "mask_ns": {
+      "среднее_мс": 0.3967834541062802,
+      "p50_мс": 0.38715,
+      "p95_мс": 0.517995,
+      "p99_мс": 0.7047210000000006,
+      "максимум_мс": 0.9081
+    },
+    "action_ns": {
+      "среднее_мс": 0.47611195652173915,
+      "p50_мс": 0.45215,
+      "p95_мс": 0.605745,
+      "p99_мс": 0.8231360000000004,
+      "максимум_мс": 0.9517
+    },
+    "apply_initial_ns": {
+      "среднее_мс": 0.8288119565217391,
+      "p50_мс": 0.8042,
+      "p95_мс": 1.0649199999999999,
+      "p99_мс": 1.2692560000000004,
+      "максимум_мс": 1.4649
+    },
+    "apply_followup_ns": {
+      "среднее_мс": 2.573360507246377,
+      "p50_мс": 2.569,
+      "p95_мс": 3.02154,
+      "p99_мс": 3.4108860000000014,
+      "максимум_мс": 3.9031
+    },
+    "simulation_ns": {
+      "среднее_мс": 2.2424512077294687,
+      "p50_мс": 2.3329,
+      "p95_мс": 3.0885599999999998,
+      "p99_мс": 5.3566230000000035,
+      "максимум_мс": 9.9262
+    },
+    "other_ns": {
+      "среднее_мс": 14.484544927536232,
+      "p50_мс": 14.42135,
+      "p95_мс": 15.511785,
+      "p99_мс": 16.630785,
+      "максимум_мс": 19.5519
+    },
+    "controller_total_ns": {
+      "среднее_мс": 6.739795531400966,
+      "p50_мс": 6.57735,
+      "p95_мс": 7.78145,
+      "p99_мс": 8.295004,
+      "максимум_мс": 9.7271
+    },
+    "full_cycle_ns": {
+      "среднее_мс": 25.566880917874396,
+      "p50_мс": 25.55675,
+      "p95_мс": 27.568099999999998,
+      "p99_мс": 29.785449000000003,
+      "максимум_мс": 34.7301
+    },
+    "controller_residual_ns": {
+      "среднее_мс": 0.47327125603864734,
+      "p50_мс": 0.46235,
+      "p95_мс": 0.6108999999999999,
+      "p99_мс": 0.7665210000000001,
+      "максимум_мс": 1.0639
+    }
+  },
+  "peak_rss_bytes": {
+    "python": 304062464,
+    "sumo": 33173504
+  },
+  "native_controller": false
+}

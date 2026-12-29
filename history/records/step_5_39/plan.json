@@ -1,0 +1,4370 @@
+{
+  "step": 39,
+  "design": "retrospective",
+  "seed": 2028,
+  "horizon": 4200,
+  "bootstrap_seed": 20261207,
+  "bootstrap_replicates": 20000,
+  "new": [
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84001,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84002,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84003,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84004,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84005,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84006,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84007,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84008,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84009,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84010,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84011,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84012,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84013,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84014,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84015,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84016,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84017,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84018,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84019,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84020,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84001,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84002,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84003,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84004,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84005,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84006,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84007,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84008,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84009,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84010,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84011,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84012,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84013,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84014,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84015,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84016,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84017,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84018,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84019,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 84020,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84001,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84002,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84003,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84004,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84005,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84006,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84007,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84008,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84009,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84010,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84011,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84012,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84013,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84014,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84015,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84016,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84017,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84018,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84019,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 84020,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84001,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84002,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84003,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84004,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84005,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84006,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84007,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84008,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84009,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84010,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84011,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84012,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84013,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84014,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84015,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84016,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84017,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84018,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84019,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 84020,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84001,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84002,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84003,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84004,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84005,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84006,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84007,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84008,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84009,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84010,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84011,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84012,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84013,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84014,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84015,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84016,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84017,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84018,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84019,
+      "scale": 4,
+      "footprint": 3
+    },
+    {
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 84020,
+      "scale": 4,
+      "footprint": 3
+    }
+  ],
+  "reused": [
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84001",
+      "result_sha": "00d5b800875f0423d848dc0321cbfcf037ad2295dbe10c8f9b3dd46516566866",
+      "trip_sha": "1970b296e2978319e306a9aadd898f0e7bf82753d0886aacc40c2ab494af5ec5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84002",
+      "result_sha": "164b4f72bf032c05539b0bb8ab9f24eb6d9840da51d7cc1892a6a072ed897df2",
+      "trip_sha": "1505dc815fc3dd00c7869b11b0c964958ff60a54ee0df24808e5df41c94dea79"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84003",
+      "result_sha": "1da701df37192f936e3dc697aa79ee2ab62a90a07576497ac10463e5ef68232f",
+      "trip_sha": "231707058c1b1d53839c4b22d9315c96c0f2270b50c05d5dcff2e77668b177e3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84004",
+      "result_sha": "a0027226408800d7bab0787e5ba2e9f701f994302e55d7394a2832376f84bb2f",
+      "trip_sha": "98cbfa8ffa18b60af124add159f950098c3679e1d8e618f682bedf0923d75cd0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84005",
+      "result_sha": "7a1e9d918a5b409db5a976e364f52028115a70a13372534b19e9a53b2f4aec6a",
+      "trip_sha": "5b625257b12d68a3ac050630e20a03b455b16d5c807b7c77aee1a128837e514e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84006",
+      "result_sha": "6588081f684d483e8f336c3089e79f28fbe0215bb619f385161b39ba69c846aa",
+      "trip_sha": "908eab353a3590e5c0b674f943865e683b2d9f3610b3b08b0e83f7a848b7abaa"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84007",
+      "result_sha": "538ac6f824f8d7475e85886a80f8db868afdbc669edbd60cb5de61fdc2073e54",
+      "trip_sha": "56cb182d27b5eb69fa888d024f89bf71ea42f172db97975e6ee72bd8be3d9402"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84008",
+      "result_sha": "5d89fafd8222a6ba7a3c516f8d19b518fa3146362b1442a132b06269423663d1",
+      "trip_sha": "bf40965eb82803db35c9546ab5bf3402c4d273a0d98e98ab26b63cf89c55bb9e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84009",
+      "result_sha": "542f7cf9b9bac1b076c2f16aa7b16bdabab1b75ac9f8ae11bc7ddfecee0e7433",
+      "trip_sha": "755f60973d69b2e0e5b165d95c83851ecbb37a35d9f247f7e0d7b4391e9d54ec"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84010",
+      "result_sha": "4b5bad7fea7c92081c19603721bf3dec7ae56248b920f852d7281178e055bf53",
+      "trip_sha": "9d9bba38e5457a564d0a94a88be0695aa15fc3033c98bcc45930445363034d83"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84011",
+      "result_sha": "12e838cbfa830010bb6b5e0508d486e68322c0be1b137821095756180dd851dc",
+      "trip_sha": "897613eae3f713a6dd98af5bcc796e96a538999c8b01bc9f77e44cf10cdee891"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84012",
+      "result_sha": "6d825a8d6df3146ba74bd88054dcd3840bd45aaf858fdc6117c40c2047f534b9",
+      "trip_sha": "9b884184300a64755e457b7aa0ed8d9a385713ed1430cffb257931365d0be97a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84013",
+      "result_sha": "e3e7a31a4956d9645e7252911f0851097a8ae74fa6415d20a93bb0c38626ea42",
+      "trip_sha": "a376efddec62004830b1280bb15f40526f6141d264ed10283e6534a4915af481"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84014",
+      "result_sha": "cbb10746f963efb752c5e7e1fde1b8b7b8edeeea709582621f1c2b523809c8e3",
+      "trip_sha": "e325e1830a20eff33c9c09b5e3765fb5ae85697cf3320fa590d6022e4bd50156"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84015",
+      "result_sha": "cb63645e17c309bfa925c3d6dd786d125a2832af6142c5ac3debe01ba96349c4",
+      "trip_sha": "28dfb118263ac05cd0e3e2e6686b5193ef8c7550278ba5667c324dfb54061e6c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84016",
+      "result_sha": "9e9fcd888782b25c2cf319958c4a36de00ae8b9b3912d7d4087ddb204fba65bd",
+      "trip_sha": "bdb6666d1b7bbf23d321d1b855667b3133913022aa76d64dd94c6586d513f7a2"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84017",
+      "result_sha": "916cd1d7fb3e2f2cc9a6d90a8bbaf72b4cc47fc28f130e133d957bbf03f0ba99",
+      "trip_sha": "9c0b60f71cd5f00d31b53bcba25f7c646ec175342badbd82236113fa0589387a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84018",
+      "result_sha": "d84cd69e804111417a2fb3b86710434fd52ff8f292cc4a7e93c4ce97c0524063",
+      "trip_sha": "5fcc859e217b000657c7d95b7d65368e3291a8cd09c8c353c83b6c3c03002ed8"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84019",
+      "result_sha": "8a46db46bb687c97139582ffd645512df47298b943235e4f72dda7a7c21b2887",
+      "trip_sha": "9f34f3475ff01f7f15d67e3680a320120928fadce83b52b6d5448b8bcf673d6f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed11_d84020",
+      "result_sha": "5fe2afbfeb5d274951d333163a7985daf27bc6e8fc2ef4cdf9d968ef56ad89da",
+      "trip_sha": "fbdcb1ed4e6a829e7233901624b0d4f8bd5028607e2a7aa9229ea93e0544c747"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84001",
+      "result_sha": "f4422316c9be00eb9f69949a7a1ac9c49e5bbe25b9e9fb75d892b9fd779894fc",
+      "trip_sha": "b7690571a8d19bf68d8d466c215ad253205a851d14c236918e8acaf293007d40"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84002",
+      "result_sha": "8388b2319f8a7087a12c1b4473250b92a8ebb84558e5f153808d7174b29c7b9a",
+      "trip_sha": "6098c5b093bfe30aa46afd5bcfe1fdf217570df249b179b1572b48bbe244d838"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84003",
+      "result_sha": "b17c415aba26e90a8371eef57667150a1f6528171fe3eac22b8eeabe7be9b8a9",
+      "trip_sha": "95cee108cd2967ce30946f6d69968aeef92d64471812ee9d352c9c350c8a6e6b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84004",
+      "result_sha": "1d8159c0fbbfbf7a413db309064751c6dc2945ee77315a3dda6db0c6d3f2aba1",
+      "trip_sha": "36f58dfc1c7d596aa44ecbb764158065cde770f7f525ba72dd0a533e44d792cf"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84005",
+      "result_sha": "85376db99c1542b10fe6646e31bc8007c897d707f279d8ff5edcdbdd53f6b2bc",
+      "trip_sha": "267c29cfb76401ab08add47c16857c015b0d789d7895febf04f6fba85e0a964c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84006",
+      "result_sha": "94fb1813008932b1afea0e8b2629173283dd9ec6886be24f2746852680a88c76",
+      "trip_sha": "077d67d6827f6fbf46175fe794e2218dd17d6537b5d488cf69b17bbfe48da899"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84007",
+      "result_sha": "73ad6917ce972bfe4c6d3754776d20adebe2901a1530bd70b4457caef93f3527",
+      "trip_sha": "be75e483be06a24cc7ba4e1355671a9b20b16da116e3cff985462bb8b55d4de4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84008",
+      "result_sha": "c7450a309a451060c2749fdc9464aa2619ca60681977c55d85c1360f953f803f",
+      "trip_sha": "d32c9a7f368dad7f80930c40a50a6590dc68afc6b1091d2b280f117d55e668e0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84009",
+      "result_sha": "85f6f60f325adbebb52fa1d7d1e6c42e96600c6e0b8f19030fcb40f243985d6e",
+      "trip_sha": "7856e80d7f504d9f98171250c2533d3644386647093def7b165266d43f6636ab"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84010",
+      "result_sha": "97f62c8a338b6bd5ccc97e0ebb3bb0a72565e5a189decb0fe338003c6355e088",
+      "trip_sha": "c2ba3875e02d6e2d419084ad630f0b81fc4f80dc7d1eaceca56eddec5ea0e446"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84011",
+      "result_sha": "6d8e836d43937425bf790476bb4f08889db239c8c955cd06c6c706570c0c9eaf",
+      "trip_sha": "8fe8c1799a0ecb1ea539e7dfe14f4e48856b84b41eba35d6b2177e7aa17667dd"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84012",
+      "result_sha": "7787c65bece4c98efa73e1167c2919f8a80246f3c0695ee240d69e091ffb7fee",
+      "trip_sha": "77cb73655ee29414269141a8a6ece92707a276ee365b2737e64da9ea76dcf2dd"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84013",
+      "result_sha": "7d8161fff7d81a9cedc481dc7fa2938f71681b9a6cbee09f1325a69f89e36768",
+      "trip_sha": "2f9235476f5a2e87f897a4e5ca86e4e5e867acbf2a7892972c33a6ea3bba35cd"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84014",
+      "result_sha": "16a486c777f2efca674a60523dc78b63ca667af97329fcb3bb5824cef011d4b3",
+      "trip_sha": "63010e973012cf02c1fd25be3aa52740e2f2d77bf578ae16595ec12ad5f14a43"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84015",
+      "result_sha": "26d28f90405cf3559c863a1d7bc9e290ed869f2307e5d442499178aeb53cab69",
+      "trip_sha": "b469398a0aed843b957444b36f2a66c4c3ff40430590a87abb0948fe1ba9e5a3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84016",
+      "result_sha": "1027e748d2ecf40ef48b3d30bb72f5976c0d63115d68dc95d6b99ff53bafac7b",
+      "trip_sha": "f1950f67630158addc15c49a14204e5e13ff2d2f8fecdf50483e895c281ee435"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84017",
+      "result_sha": "a5739ab8f32a21035b6fd8c61c8bfea174c2cc8f54b6511022c85491d36c39fe",
+      "trip_sha": "27b6a7401b105c802e63d554c001358bf28573abfdd39d81b5ac0015e22b5cf2"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84018",
+      "result_sha": "899c8162df6408adff58fa8306f580553a5b996fd2870ba0e9f1fed28ddb4a21",
+      "trip_sha": "765fc97f8de5a86d3227fcc017b606919afd6f125d3045190da7d17ba50b5c4a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84019",
+      "result_sha": "3e0b5dea4c0e7a42589497de6175dd676901d18be40518d7fccd12fe336d7e63",
+      "trip_sha": "eaf7ff7b08c34ba909945d95e96d097d1864210a5c01ad896a19c335e805da92"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed22_d84020",
+      "result_sha": "41f606234a899b7e8ec78688b0b1dbb02134378ad30eb99b673f78339a3c9c07",
+      "trip_sha": "d911428aa157406deb5cbc510c790d40ae53b7b8146b3e4faceda36db776c306"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84001",
+      "result_sha": "46b6d3915f77c9e1048ecb013309c12c0b2e863fa21b773d376e291cef5609d5",
+      "trip_sha": "11efb0b2adb228380315717066c51cadb90bd79d503ec11916c4badbab3f0195"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84002",
+      "result_sha": "807b866478806b57f8fa539f81598060038b512c2b539d974db5468f11907225",
+      "trip_sha": "51ac2e0c3d1b17cab38e64d78f4968f5892beeea966e350bb8bed38ee62a1953"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84003",
+      "result_sha": "c80e5d6c9d44bcedd95df325228d90d90470fb2b360bc882de130d4ed9c4fc50",
+      "trip_sha": "1252056aee94f9551b6fec8148a9010521333d1981533836a296c96854a68954"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84004",
+      "result_sha": "60636b7529c77c0d940208843fe67ec22501c1225055027b9cc17779b498293e",
+      "trip_sha": "31e1021be11327447f1741cf77a04030e0124db433ede1a0a94d96f08987dd7e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84005",
+      "result_sha": "c4412c7ed656e22a9f32ee948935a5b9a5e027849bb18ea9f72a64f79676c5a0",
+      "trip_sha": "8a93f89d7254ddd3cd92c735b8ffe038861d39e29e02c6f6ed3f6b0594f76e80"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84006",
+      "result_sha": "0698a2aee619cd45bd7b67f45a80d3d29364a4087a98bbbdfdcdaaf44ad2ce66",
+      "trip_sha": "dcf8b21b6fc1b485ae71f8966179e559a1190b79914b01bc235d98432d453ff5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84007",
+      "result_sha": "cfa14933271536b37fae75d189c4f3b6a6ae84834223de0292eb40bb36fefd87",
+      "trip_sha": "80d543d8bbf07819f1e8d868d49ef8c25cba569d4b88f5cd5f29f0108e0f13bb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84008",
+      "result_sha": "31da6fb6ec1a79ccc14ce1745e453f214c2e9fe4b98c944dd9402cea1ec58242",
+      "trip_sha": "94842a0a6ffe7f5a1dd843f7b600271cb6b777a25ad4748590e85bce4eea9807"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84009",
+      "result_sha": "660b5ee5071297584368256366f77b26276dcaeaca4b9682703fe72f0a16e4ab",
+      "trip_sha": "09f90a8d7833d16a17d6992b432aed92311ce4d6c609e62f51e03a1da2c56db4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84010",
+      "result_sha": "71684937549439879ed0d7a36162473c202ebc6861f0b2b95cf52ef9f63aec39",
+      "trip_sha": "0b6467c27232697192aeb0821c580ae2ecee030133ad68b24cf5957dc808818d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84011",
+      "result_sha": "060e909df36eb9dc9ca23466f3ef27e80788f836331d186b20f9dcdf46e51de9",
+      "trip_sha": "702cadaeb28e39bb5849920793671e5cfe0cb6805d447fe3c84cb5705b009875"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84012",
+      "result_sha": "152d5b2fb8355ed8687cd8510e0a4354e505d628dfc5743ee5dab282dff31978",
+      "trip_sha": "16117fabc1eac6221a6a737e3bfbe89855a9f25959efca70454ba9d973c505aa"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84013",
+      "result_sha": "de0bd3608436f997b5bb0664e842bae0d1733207b20cd1a68843b05e6a77746b",
+      "trip_sha": "cb32c4aa6fc1458ce649cbad927b3a344a7a61b08f96dfa87e0ee8f6fa66e56d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84014",
+      "result_sha": "736f12c6b58761d837e9e2b9ff3f5ecdeea0d5730caf77e8839ff51e75824e8c",
+      "trip_sha": "76c600220226783b24ab717772cfa2e3a1025f039050abdca911b51844bcc0cf"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84015",
+      "result_sha": "6692fca7afa5c0901196e9af6f9b94a0d4febd4efd38c4ab55f937e959475859",
+      "trip_sha": "fc161acb82794326703e0407895f4ba475bf8e333ff05361dc69418730fa3642"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84016",
+      "result_sha": "041e7b81f8a3fd0de9ee1f55327b3767639f492dc9c05cdba8a1ce29f5774997",
+      "trip_sha": "279399e511bb921b89c62a7a3a30ced83675a29bf6b226d24b27d112d4692711"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84017",
+      "result_sha": "94a3de0054548b88115e3fd9941f3cd9b8e9abca4586cb320b3af76e4d0ee4d4",
+      "trip_sha": "fc5c5f0512c7d609dc8fdbbe7193f2306a4ca5ed9e9265d6cb46e245bbf06b35"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84018",
+      "result_sha": "adecf5a860ddd6c8d08b42ba4c38030b42a37cadcb28c46363fc493493250be4",
+      "trip_sha": "0a60c26e15a6d51e25e0db29876444da824b282f56400afce40e8cc948c83334"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84019",
+      "result_sha": "7ced8aa8daef7dd6d3ce0ff15bf73f18f4098c57831e767aa8d35af9336bb913",
+      "trip_sha": "9bbc198b9d4b93c25267d1fc1a6c501edf8d43a2b7f4bdb09eda6063dfeb8c71"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed33_d84020",
+      "result_sha": "0d5b2f346fc4fb7402f2dde250f2ab5b582a2cc83ca1a2dadd280f2117637f3d",
+      "trip_sha": "704250b00cac14de5397a12907511f8caf0ba3b79e9ed40e7dd61ff602e38788"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84001",
+      "result_sha": "1869aa84e33f2616ab3d3057f3e6f185405b54c8f278120ba83fc426a0556461",
+      "trip_sha": "07beefa4703d10afec1193ce8d3016362b819236a3e9781ae8a1b833e3903bd8"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84002",
+      "result_sha": "f1e85cc5fb9b56f16bf5e8ed3aa605523fe0cf214be36245ce4a56006a528a55",
+      "trip_sha": "cfc83783786d2082ec0b29f2eb8b766765e31e8e368737791bdafd6e85bc36f5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84003",
+      "result_sha": "de58f27a07afea9aa6a9c850b6e8be43624b9aa354d0e40464f704a0bc1f80a4",
+      "trip_sha": "07a24add9a7460dddbadef999df86ce650b69c38edd9efa0345202e603552a0e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84004",
+      "result_sha": "7661647a79334189e27dbf6459a3d5f2cb0a4ed5c81e3aa771f2efafb96b5f59",
+      "trip_sha": "1a0ba30e15fb6db2512e413ca73b765878f1bd1b06f15a68d5a602cd122868ea"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84005",
+      "result_sha": "86d4685b3d8644bd235c270e9df6b27906eb16b0913e33d6878dba181d7d7cc5",
+      "trip_sha": "0bcfd2ad1c95a6e195d1c9305986019ce020a29b96a2ed81090998ee5f3217c0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84006",
+      "result_sha": "2c297e6892be4b67296c2ff520901844dfb039cab9a14bd1f8585f31cebf7154",
+      "trip_sha": "6bb053ffd6d76399f70cf1e77e4c7d30b8e4ae11f2150e90180979e9a0dd5c95"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84007",
+      "result_sha": "db843db98f7f53d66fddd8c333adfeb848557728038933fea21a97ca112cc4e9",
+      "trip_sha": "09491d1f8e26da197cdadce587b983255a954f80e055b9e0c21ed6723085d9ee"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84008",
+      "result_sha": "1f469dd05571fad482e113924b719e525553e882c1ff8585decb8f1b3f076839",
+      "trip_sha": "82899e893de81470a7657999a29b6d62d6069af53a8bd8d1cee8009555998097"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84009",
+      "result_sha": "e486809c36603b3a5d8a3ff0e6657592766b10fe4517377bbb54dcf3de0d85ef",
+      "trip_sha": "e868c789ff3782f0b606bf775dc905dea348750dd334bb414144095d14044b1f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84010",
+      "result_sha": "bdbeac801767b5b413b82c4be7b856c3637bea6f8cb5c21dc1fc2be09ab59d6a",
+      "trip_sha": "c21e4aea476374af9427a6e5fd9f1d9356630fba9098648613174e19ec8ef4f6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84011",
+      "result_sha": "afc54378614071394c2a3c25dc4f66a6629b0a5219c4dd28545ecef878691ee4",
+      "trip_sha": "65523bbbea55df2466446f34a0e8243798cc9a87f4362f940b487712280d9966"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84012",
+      "result_sha": "baa9e67bd9910c5372155763fc07141f3ecbd8acebc5acf32b126e38d122c754",
+      "trip_sha": "27d6269e7091ccfd15eb5ba4d88d2f57733ca96ce8127789a5132684f17394a4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84013",
+      "result_sha": "ab86758509c2afb78b00ff6b54e9bdb2dfe16097b5ce57def1e1779738d1b1d9",
+      "trip_sha": "26b3a690bb2b61a879871691ac9ab2f65c46963a04a89d643c3ce19f731a733a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84014",
+      "result_sha": "ca89ee335aa676532222ab7a6bbbb3e4551d56caae6d5d84272b58fef2eeb750",
+      "trip_sha": "a83bd21db40793dc6c8657c47d81725b9b1ecd7f723d8e80f8196482826b6c8a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84015",
+      "result_sha": "8ec06c4caa508cd0265e8f154207dfee0ab9f4fe4e92a20f26949593dd7bbbe9",
+      "trip_sha": "c555d76d0577b752ce0a876f1fd920f1389e1f7d36be17b72ea0c75fdc28f292"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84016",
+      "result_sha": "b4b35c459ac61f6c5adde817bf9c1cf7eeaac8ab4f5768e83f06cbae827ef93e",
+      "trip_sha": "461a3c6414f31bd6f12f2b985565f5ef79626540787c2b9dab37bd6dcd2cc858"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84017",
+      "result_sha": "344e7695f95d525d1962d9c79438fa08dcb249b94a11f91331b18f1b4fb0af8d",
+      "trip_sha": "a1bc4ec2b9f48559cfd4a5d797ee6ff06ebc44f3c150fa1868cba7cf0b557125"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84018",
+      "result_sha": "8f0f65246377997b9423cf3b15ca1babec0a4839e4bce89f83ef963b4782a475",
+      "trip_sha": "d471b42e2c4592fc77beb582d5890044cbcb4049dbe72b7d1233a6bbd07323c3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84019",
+      "result_sha": "2b9db82c7375b650e4e3c2a4628d7f26918aff5bc182540b6daa8cd2702f4216",
+      "trip_sha": "5c9479bb627ee29cfd76b363dad4c43c4824f16f7cc52fbf0ce148268a263901"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed44_d84020",
+      "result_sha": "4fc60bc6ab3dd1820fb3bd972afff20e5fcc1bf37a4f93761e95eef4ed8c683b",
+      "trip_sha": "ed73968963c6ccc5f3e68e11152c861892fb601b85fb42922d49650e09bf5b33"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84001",
+      "result_sha": "1e5e94265227a0ce131ed9575fa1da02c3654b25356785c8a463f5c3c230baa3",
+      "trip_sha": "9c8c7797caacd659dbcca0910385029081ccc5bc6c97eb67bb8908934b0e6930"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84002",
+      "result_sha": "966f6da7cf1a0a129a12ddb434c245ae80ad7137a3c2147640407178fdfd622c",
+      "trip_sha": "eff670370984ba255df3c564b8bb2e0276eeb60e35368a326e02b7b7676d9c99"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84003",
+      "result_sha": "df07612d08f9e45d8ccaeb5655c79d06ee57646b31b0bf0ea6d016ca8100e02e",
+      "trip_sha": "99a4923caa8354f598fb05fa73284bcb8ee479d0726cec399e1ad1212c525b74"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84004",
+      "result_sha": "b942bf18a65bee76520d5396c4f910f4e9318bdc15f92f95b8c594c2fa7f869d",
+      "trip_sha": "60a5f896d456e5363ce387a039afe1558e97aec58e352eac341320dd0df97578"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84005",
+      "result_sha": "7151bf390f105952c52b2c667b91b77b6a1e801d979b1c7c967b52fddb927eb3",
+      "trip_sha": "beec893e9d32c0039c1d1664e0a0e9348e459b33daa69ae189c0970c80af310e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84006",
+      "result_sha": "d114f5bcff7e40355075b702e77bbd118fc3eea014489a58c9a9eaefe62ad3bf",
+      "trip_sha": "c635bedc951b0d58156a6007b1f0ecd7cd8b3d070da2acc2e37426725d6814c9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84007",
+      "result_sha": "0521c9299d6197bfeff4bb353c0a5b7a92c68b5587057a306da5d8bf24c6eb65",
+      "trip_sha": "b549405142f6564ffcf2ccddb77b72565d430a1cd7b7c04bb7d13349fa5400f3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84008",
+      "result_sha": "933361729c7881104768fbc570298df556275bc9da86ba7216f60bb6e6840b09",
+      "trip_sha": "3ba318fe9cf140a7e4f7a3b823a005c2451d6ccd4423c4f6ecdf25fdb71351a5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84009",
+      "result_sha": "e3c7fcfac3b5a958efb56554a557312e682639e3a2f70b80bd4402a375c8bdbf",
+      "trip_sha": "3097f1e45f400b246d290527cdb67c0cac668b92d70dce29d02c49891571ff46"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84010",
+      "result_sha": "5d58eedb78634245806616cbe79d0547746983546f48eecdd17792ef583ef9f7",
+      "trip_sha": "29a3b0c35e89ee7f46fff923be1f5ab9953581151d60dd9c0cabfdd8fabf5820"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84011",
+      "result_sha": "87f6f253055d3ebba97c9b2c1100eacf0ab6d830319f4417924cbce3acf601e7",
+      "trip_sha": "c8159b2422dd48bee4c00abce166b120255a720d1adfed567e13bdb21e82a654"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84012",
+      "result_sha": "d1102cf94d6a982c6c98b37b358d1017de622a583a55ed318a1f12f4a11c039f",
+      "trip_sha": "93a7dfc59864525b1211548dacd2d3262ecdf46468fa019757f31142565d65ea"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84013",
+      "result_sha": "9746ed439302138ce74a89f8faa3d927afad6468bf53f1f34357e6a2254c7441",
+      "trip_sha": "a41631f9ad36519eb732dfa5afffce80d02c35936cd3f83de2afc93722dddd6b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84014",
+      "result_sha": "76876e273abfe416a65cfbd9f6754df500f847a464c5d0176061ade61636720a",
+      "trip_sha": "f9dc066d7f2acb0dbe7c2dba28bece04a5aa2e6612c9a319ea4a1d3058b9e21f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84015",
+      "result_sha": "b1bafa230118ebfb05aa7d983cb39fb1e9607ad94a19ed741f42296e671c1e65",
+      "trip_sha": "7735d3021126730266da7f06f76bd06a506b11b5895d34a5838d6c434314cc28"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84016",
+      "result_sha": "86d82b12eb964fee0cb37b4df08842e9698272437b8568c346dda4b718f02b50",
+      "trip_sha": "17648d3bd4dc426bfe7bdf291712a5d8ec3ffb00766e7ac20963270b6f9cdf4c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84017",
+      "result_sha": "c050135977910c096d273448ff502ad07003eff1a477752971bf72961d12c8c2",
+      "trip_sha": "ae7527f9f7f274d00900f1b22f3b716a51064e3efaaeee98b950685a680b8477"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84018",
+      "result_sha": "1137dbf63151594f01cbf4f6d428a21a8e7aa95aa71c4dbf51866d2e2eaffad1",
+      "trip_sha": "cc31e22f49c4cd39e2d4efe76fd268f0deea6b7cccd0c12b3649e863ae9b0dcc"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84019",
+      "result_sha": "66c0432c6c3169b7813ba2430e07170f69aeb4bb49254a90ed95bd4ecc7d2936",
+      "trip_sha": "c8420572110032dcc3c2546f21489c90142a985546ad8b12216eaae6e1a46b61"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/3TLS_PPO-QN_seed55_d84020",
+      "result_sha": "fc5e140909eaa2e73f7b481fd943938c8be02248fb6ad3697bceabd5fed13588",
+      "trip_sha": "5a8e484a99da3ab169da2b25435064a390251f2a79cbedb12656be29df0c96d0"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84001",
+      "result_sha": "4a859b3b4d58c79fdc3a771036e0bd116cd28d82d829d3074442096ece2d17b0",
+      "trip_sha": "34362e5c2cf8d4c3e63b7d11f706b85ca3487171820f401ca681205720985bc3"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84002",
+      "result_sha": "cc8ab64cacd2e00d78f455e2a442779a464915033420809640951428f8ee8f88",
+      "trip_sha": "cc071dcba60f4075c17189aff9fc4904a0f99fcac6a9c40e30362db28b12d1df"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84003",
+      "result_sha": "1b9ec52f71c65462ef47673a27b6a3fc4c0a140238e3ed61c508d20ac2aef54b",
+      "trip_sha": "4a64f19038086066ae3850c32cb597a37c2baaaf59d81b07d88bf21a301a4c53"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84004",
+      "result_sha": "cc0abfa116c9e6a073dd4c0bab2d7a54e86fea44d1db18e01d4700524bda57b0",
+      "trip_sha": "051b13c55f2002c0786c0fd18437207ca8544f0f4a62ad6ac3cf691ec507a384"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84005",
+      "result_sha": "76453ecce1da3e5b04134a6d4d109efec135e1a37907492a65e02bdfa1dd7333",
+      "trip_sha": "012f51bcab085d882f5a5da47e2d679ad56e028729eece833ebcc2a4cc907c59"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84006",
+      "result_sha": "d8b29760523565467becc266a74a90d0980ee1a8dcf13ab9f6f8a0e9d7ae9179",
+      "trip_sha": "2a33a083398e6cccfc56debca0d8ca311d85ebf5eef11ddb478c0680e4bd0766"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84007",
+      "result_sha": "4788b64adf91a898ead3dcb2fcd3701ec9cfdf27172e211a238d466f605c5d2b",
+      "trip_sha": "bd48c778b6c1af1d77806f1381f6be456938c581becf9e83c8864c18cf8d0f55"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84008",
+      "result_sha": "886b4647a9e20b35a821cd346efa4ee4017d00477fbc661461ebbef4e57b172b",
+      "trip_sha": "ec452f5e6cde8f4d394091b137c5ca78531471fd081ec5f4c9e0e52ec96cee03"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84009",
+      "result_sha": "dc2c6653c5a8671f5c3f15374fa5f751a79e2137580346a7c01ad837fa94ab3e",
+      "trip_sha": "dcc3362bc8fa59c801df66787f7311ed8a7fa1f2b5cc3243ebb9bff7446e0dd0"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84010",
+      "result_sha": "31196c23cd383cfbc794e71d4428c4a5e804abed49f9de88b8bf2a542ffc4b1a",
+      "trip_sha": "097b880b7a2c4f7a1b1c4fc4de3ece513e59406f3cc9fbf691525624b07fb58b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84011",
+      "result_sha": "de3c9c00fb43d5cb403bc5a65f66e702b1a7486abe4287da0f8424aa47788c80",
+      "trip_sha": "eb08b456aeaa12e0923186e9bb86e1085d39e00d26a18dd5266071a3e27d9fa8"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84012",
+      "result_sha": "f09e20fbbd91663efa10c492faab59ed466b9d43e27f86d91ed149034a115696",
+      "trip_sha": "cdc5a4fbe46cbef144ef266cb880657bf8d72d8970b1e319badd1bcbfeb11b07"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84013",
+      "result_sha": "57b60dfacd37c925959283a3c92e03f0656fcae066393b2e7605288d082ee425",
+      "trip_sha": "00b1ebb1bc459c186544eedfaf7f4c0b842ad006c51f48f8cc8a9101d713e967"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84014",
+      "result_sha": "163d512223a3123ecac046bbce7ab55952eb1d26e103609346ddef4b717f3b25",
+      "trip_sha": "3f02a3b974f6d175fb4f1a96fa144706d6c794e8d2752a30a2dde1f7a87c30c8"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84015",
+      "result_sha": "af54b757c4d1442b1ad2df0b07630c6480aaa2dcbe639494019194d7fe2283c7",
+      "trip_sha": "bb0054a7ef642881a0f076a9d19da62526770e68016aa89d7e820a7f962ace80"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84016",
+      "result_sha": "43734168f082831daf75df1048f6999da0d16a5c2617c88cf97d1f05fca9614d",
+      "trip_sha": "e6913bb3d0e42c77cb2e5cc625242d3c2d5e9650d05b17588f719d2afe2dedd4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84017",
+      "result_sha": "60a2171347eb825623bf9f29e0cca4cbfc78585d9186f010dae73f284339e1be",
+      "trip_sha": "379f1238251a46302e925d5908c5f784fdeaadc13c8e0497b0e36ef7432c22f4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84018",
+      "result_sha": "c30a81868d89c17266eb4af257815f2e0633113d1b5d2713b5b5462882eb7f81",
+      "trip_sha": "1e18aaf38e5d5b80ced4446fe5de0ea340e20bed329f8d03a6f696ed7df4c110"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84019",
+      "result_sha": "8512317f22f60932ef77b23ca1078dc85e7d26550d64b9e866d0a5a85243594d",
+      "trip_sha": "b1046660c4f6b98b47b1d1b156a147abdbef2718cb57b6a19de35a3e2acf4c2e"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 11,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed11_d84020",
+      "result_sha": "baaab2c97069a3a13c5b3a15acca5a73175e0ec35a536757ac0aedfecc90b216",
+      "trip_sha": "61d241b6f7dcf30dea66940d810b7423fdd925e7b7ce93efa315c87ae7c5804e"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84001",
+      "result_sha": "e5520556fc134284331fbe1af6f81dee0ea8e95b21ee7fc28397312f96def40b",
+      "trip_sha": "8d3b107fc860070d6628bd4eada7268f0a4f53a50ee42c32bd27caba34ae5c47"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84002",
+      "result_sha": "cb6727f77553165b50f8fa36c7611c59eb3e157aba582030889337e8531486a0",
+      "trip_sha": "cf10a061ae23034c08af5c677354a2d4afb9f6421a8ca62312132b60196ae9dd"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84003",
+      "result_sha": "3d97b17f0eef6e752777288813d8d6e920d4235845b379361f6ee397264c4d9c",
+      "trip_sha": "ec32fa5e8004c2cab8bfca900deef47423954535399b87372f0d5ccb5cdbe71b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84004",
+      "result_sha": "a7d45145415d80dbf0d021f81b6583244752e9428329ab6823ad597ce424fbcd",
+      "trip_sha": "a89c0a9d888e0ba1154d6eb99a6bcd2f7f9620f5d29c55119c2f5ef448c608bf"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84005",
+      "result_sha": "af2422e31bda9d29782f301b77f4eeedea2c8ce853f4fcf99b203e22a9bb4ca5",
+      "trip_sha": "f17e5ce71aaf14d5f63ab052305fe57f461049d5e91eec93311f5b74c921da62"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84006",
+      "result_sha": "f282c2869c883da9034575d9576f3fb97b164accbe2cfefb59aff5c8d3fb2787",
+      "trip_sha": "5e4c19160814b73c82f396eac50c52885933bcee46ee776a85ec0a05d0764da1"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84007",
+      "result_sha": "1a2bba68b4ee7487b8db67ff66886eb5aae87ede2b29ec8927ad61ff933490e1",
+      "trip_sha": "34118dab0e6fa9612ed12201fe0b37dfa2b723cd69360ce8989b90c0516a2f14"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84008",
+      "result_sha": "1b89646c6871412a35ef781d769a99bd3d9696a0269870f71c6e3666f356aef3",
+      "trip_sha": "3e1e63e5bd74444637b319e22780ba412d8dcae009fadcb86fe381109f7881de"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84009",
+      "result_sha": "245dc6fffec8b95784ee472684874a12045d76f5d95fc7419abb48cf49dd4a5f",
+      "trip_sha": "6b08dbde1c015988944a4dc8a4ce4341b2426720203f019f2715f41454a2d22f"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84010",
+      "result_sha": "7868f47be965b6fae36d78aacfde4df35c1d9b40b0bed4dd09364c8a78d2fc88",
+      "trip_sha": "bf2454a4c0114504a6ca8fc1b9ace336f83c3c1cbfe1b7f7f36a2d7e5ccbe0b5"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84011",
+      "result_sha": "8248c0135c169f668098a5fd0113f6e66bd91613aa5af7937c57ea550ecd658a",
+      "trip_sha": "8b39e89657d72156b928cfc4818e39586ec3702ddb666a4f5e0605379975eca8"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84012",
+      "result_sha": "aa87e9e93a97c50debcc8cd020f312095c50166ed7126e05a740bd2d841416e9",
+      "trip_sha": "de5ce1b8d83e3e956c9c10d863b63558adea4390cfc5bd2c68a91fb5cd8d0890"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84013",
+      "result_sha": "49d91b60c04318351299c4bcdc1907f1237ffcbc4cc12b3ace91d9c5d5704561",
+      "trip_sha": "956e1dbb201e43080951997b93d4788f8ba9587fb5e46000e8dbc35f867237f9"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84014",
+      "result_sha": "cf45ca5fe65b38f11cc9f9decd3b2d8c67e3668e91b3c54911c81e209135e0fe",
+      "trip_sha": "3c24a4b56391e0caba3d70138a41248fe570596b3c8a781d6d280fce3ca73cff"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84015",
+      "result_sha": "98f4e64dfba5e507f30ac4e369889948a1aa42e4131b27086414c02236b9512b",
+      "trip_sha": "fa08a7f053939cf9258863dd7a859f133953869e10ee8095e6db0d02e0b8b640"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84016",
+      "result_sha": "c011cb65adfcb521b4f8dacab87d841931c87179ab7f5d38fd1bc41c36ab8f97",
+      "trip_sha": "76a4e951adf96c56e8eac9bee6bfb1dc69c1b5518701ee00341a03be6a1ff5ce"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84017",
+      "result_sha": "7681058f268b79ff53cee71d4c749a6771035cd3de2af1dcc38dc71921405fd0",
+      "trip_sha": "74ffc0a07cefe6eb54278a98bbb63c72fc00d06c1dd12e2f750362b48aa7e067"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84018",
+      "result_sha": "c296a49b0354a7a33ed8d4fe944773a678409a9b4305664e4e0275700eae2135",
+      "trip_sha": "acdb34cce9d9884094015cc89b5f311fcf813bc6b9a5a05245fa1dcf5125d22a"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84019",
+      "result_sha": "8b5bd80188c091b9bf6c6db13b9274762f8797e199e5a274684786e57b43ac32",
+      "trip_sha": "d2343f0510d1dea33b9ea76c7f602cd971e18aaf1beec0a507090303fb8eb81b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 22,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed22_d84020",
+      "result_sha": "f66aeb3fccb632d172a40e1759ffa87f72ca380db0eff9081482198eab94bb30",
+      "trip_sha": "3015f6e67aa313bb70fb182495d45b30df198630ba7e32510d31f12aaf4042e8"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84001",
+      "result_sha": "146db3b965b01fb50b48cfb7c7dd4d6c6bf3cc6f8a423c890c11f2caaea03cf7",
+      "trip_sha": "829a7873089f6882cd9e60601e1de2ee48b67adb2aff3d5c4fb38585f03d47c6"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84002",
+      "result_sha": "30a224706a3bc7f0f0818bf37aea6b0edd561a5d7f1ecd875dc4681dbf3b47ed",
+      "trip_sha": "e94d8d83c945e23bf651b259241eee5cce9802ea1c69d6c6e652b96f4fec849a"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84003",
+      "result_sha": "92f38fa79f76f49e89a139a565fb88458c4e710b8f757f285e023c8da3e7223d",
+      "trip_sha": "2eef401f97445cae70c9e2084e3ef8f4fdf3da3809afd3ba2842da68b9662cc5"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84004",
+      "result_sha": "9327f0bfb914b92c30e52be9315cc41ae0c5973ad1292f33b5e01f82ad24166e",
+      "trip_sha": "3354b825f17d4b29adb7933e142a7ca8530d311b28de4a90afebda741dd36abb"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84005",
+      "result_sha": "6fce149a00c88fd04ce670c58b606fc4126d5ec657a48539adbc4bf239f8ba38",
+      "trip_sha": "712cbaa26f1d06c4a763ff56cebf9b557793cff447e7eb2852185e67b2a39958"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84006",
+      "result_sha": "35167810af29db30a0dd4bec0d76d718d6076f5955cde681f1c7fc868c4cc351",
+      "trip_sha": "551b0252e13a4abe3d067b73c18ebd94c03ccd7702b3b91b8a6f10b492f1dff9"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84007",
+      "result_sha": "9b4db90d1afd0fc26c951ddda72a903d37dd49b07b82f1a8d6ca8358545b331d",
+      "trip_sha": "e390a4d349f8dad2d7f623058a1aaf44f220b2389a8021c0ea9e3cacfd55076b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84008",
+      "result_sha": "69a176b5f94321092694122171b459a068a5a35e4429b3ded89f9764e5212987",
+      "trip_sha": "aa0027299671e3e15e1bd2c4c50eba20f01f4a15873d0935e8e65cb4a52bcf26"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84009",
+      "result_sha": "87782b38ea7ca87a4d7ea4e2e17742e9aae6f0b4487402cab1787d553596102f",
+      "trip_sha": "f0902bde84849a223f497d90d25f71a7902e4d7e029062776befdeeef012f4e0"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84010",
+      "result_sha": "527fbad104675d946219d0dde3dbad9218e723e651406ad51776cd721d05f938",
+      "trip_sha": "0d1ee310598f58439631c4a8c66f2be03dd5b907d8b2ff62d79804d4214ecd9b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84011",
+      "result_sha": "c5a67f8d2e17e4bd1468b462a35835b23ff8ae86e98a7eb60b2099adfd1eeac7",
+      "trip_sha": "98fc81829af77e7bae26fe3774fb469714108875ee1a7fbd4e0c46d9c786ef83"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84012",
+      "result_sha": "07520ec6389dd8129086d8d317daf5df06c99314e3b25f4a8cb26ce83b6e3567",
+      "trip_sha": "83c9782523e5483e23e8012f95237ee559372fa8b6d0be164a9d783793c42aa8"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84013",
+      "result_sha": "572cf1a519e69acfeae7a1d06e9bbd0b7a7b84439fe01c186d3453e1606c0676",
+      "trip_sha": "ede207d874fc353d4bfa2a52d4a7cfacb9853d6a64941a5d9bd6a46cee0d1978"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84014",
+      "result_sha": "f76bb98d06fab99854eed329772d3055ff7e7788e94e6939f700c40fd049baa6",
+      "trip_sha": "fd3ca5cbe69d1d16e5a009bd4384884ae053f6819efcf5d4805ec588fbfcc5b5"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84015",
+      "result_sha": "aee20b82a84e528d8b89cc1c608b0fdfcbadf3acf9912fc8243320662f519f71",
+      "trip_sha": "bf444f6338a1d64f0d73962b7681229c21e65c1ba672272f8c98ad687ff9d991"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84016",
+      "result_sha": "41c114483542371fe1c934fe5e59438bb563ac9600e1e7e56ccbc7186557b5a6",
+      "trip_sha": "b44e537d02175849ec7f31f036280c1923e6e6637e7d1f0dd620088661c14499"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84017",
+      "result_sha": "bff63a6e842840759d428e96a538704705b2f01bee5cd35ae77d14f7973b2693",
+      "trip_sha": "48afa116f684cdef98a9f0c24f1e52e6130dfc7cfb6ec1ec2bd0be07d30393ad"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84018",
+      "result_sha": "fd4b543c1ee4f10c3900a7d64fec20c83bee12604da3298611db7a29bc888e18",
+      "trip_sha": "e1a205a2cfad5f250ff10e8d52053bba0300d767fcad44f6311ba3bb4dde028f"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84019",
+      "result_sha": "bb193b54b377b140067166d201eea194877d88259c0e80da5e73a779bf636d01",
+      "trip_sha": "f4400c9a0a685f4cbee74b77c55a5b321a314c8b3428026fd0f63fe0705eacbb"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 33,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed33_d84020",
+      "result_sha": "54126fe92cef2eb730f883ac7922b168482044c4e592652021824c579798c338",
+      "trip_sha": "a8e96da1640c9708e09a1354fb7118c46d3b2792b7cd7e0c271f06ed85a5d35b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84001",
+      "result_sha": "2b030fec60352cfdb8b65a608f711e78f4c84fddd4925fbfde1c1265d9d64673",
+      "trip_sha": "c903985caf02c9070fcc9d2e33db0376d067af0e4d4f0b41f11514636239088b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84002",
+      "result_sha": "5fb0b57bc7061fbdde51495294cd0d770152849f4e91f6c01e215791658be13a",
+      "trip_sha": "505c48faa71720dbc352bfc5591616dc9662788301ad6d99c2a29ab63663f3c4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84003",
+      "result_sha": "80021a4b4707e1878a3f87023c8751cb7ec458b17d1466f3cda222f0bfb24339",
+      "trip_sha": "b36c5d08ec450b693e384f8c5e2c07f547b988dee559774653d7d7d403737f20"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84004",
+      "result_sha": "711c0bec763e94079e646fd5c3850bb6d03b1c97874f5c4e4567a55d541b8d00",
+      "trip_sha": "5ffe832c536e65c12528adf04e7855a75594b7ebf5baa108a6bd5c1aede533e4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84005",
+      "result_sha": "32a3273415c89e0a8fcfdc0d169c06b23b45155369ef91f0a8e2f69751168ad4",
+      "trip_sha": "878ebadc106c68a1592f1f49ea7a1a2c19402fdccea47b84468a6092b053b009"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84006",
+      "result_sha": "4d77fce9ccca728f4128e85e5568791e059b7acb34458e7b8cfbd74e61b17244",
+      "trip_sha": "e06caef9e264e46e117fb8b12296e0d530b088fa030bcbdf990320e1215a7332"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84007",
+      "result_sha": "f31c18e0091ef618f4d2286a554b6ff1914a8d451bc0d207416f25326889fa98",
+      "trip_sha": "72a6c268b7920486723b466f3bc7f6e85bf689384759367a63388c1cb351f35e"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84008",
+      "result_sha": "65086020d8ba0072ca00798bc97f59a86fa6dff439617fda8f8662598f7b338b",
+      "trip_sha": "b2037710a0ed7874c07f39ea4306aab4dc3c2908df6d42f746dd9923ad2422f2"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84009",
+      "result_sha": "88e4d9abdb5f7919500b2ae11b6a19ec210b7c512856f0debc965a671dc42177",
+      "trip_sha": "315cc3da72e1766455fb1906b24decd530d944ed0445d24544f814de9d2b2dc4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84010",
+      "result_sha": "8f78d062fef5876166ab5cd8a9f6418a64f42b5c330508675218217c7a30f96d",
+      "trip_sha": "2d9bb8c0e85197bd29c41ec98f538e71d3be9011f301ab8d5e4fa378eafb63f5"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84011",
+      "result_sha": "e8305c26d2f7b351f8f319cbdf5c02dd75fcb09901cdc9a59b249bcbf8ca8640",
+      "trip_sha": "0949b3f16c6744b05cd9bfc2e9d33dad3eb4517e9628f76d981f8638f513888b"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84012",
+      "result_sha": "5e5f8e266c07f15836efd650c0cb71423c33fa9a18c6e7ffd93f8ea0c9acba6c",
+      "trip_sha": "a7bee1a41ad68b98afb0cd7b70f666670d3fc0f1ea795f445e4398bfbc12e009"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84013",
+      "result_sha": "bf7ade4170cf35839858f807d44ac900befbe77e5878a388de2e1b64486fd801",
+      "trip_sha": "c532171535b68ff49233e6de5a8fb118d33530d753109c61efb2083f398e0e52"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84014",
+      "result_sha": "bb8b3dfeeeb238fa2ef41a043083a4d38df89e8d15757903c65d61cd90994135",
+      "trip_sha": "96dfb1ca77ab4c06240cb38f8b3bde95cd9e6deaf6d8e1ef4828457abd8f7e86"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84015",
+      "result_sha": "b25077841033acaa62c8716814417c7ba1dfe7d44eb9ee6410e6501f22d45d50",
+      "trip_sha": "577384dc28206edd7d6ea90189a7a1557a0b84ac4ead4e6fc90d3de183550b03"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84016",
+      "result_sha": "b4fa8ef418e6f77433d922f293ab41726e8750fee624ada90fb9346918f78f21",
+      "trip_sha": "95ecd1e10ea0e0217ed538f597c130038cefaf29a831d88512bfde6782f5ca6f"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84017",
+      "result_sha": "4e22b894562a1ce84023f8f7cc67b6079cb502a0d7defa80236a0a5c2ff5de20",
+      "trip_sha": "5e366b47daca88a83d6750fbe53558a0548cdf40accb5bf4ca1b578dec4e9a54"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84018",
+      "result_sha": "4ff5b33185d07ee99be0ee8caddd4de2c295091dd5c3a3334778f537ba7bfece",
+      "trip_sha": "eb2469ad693d9516e695044cbbd559d341ec27bc7483630aa379415a63ad9610"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84019",
+      "result_sha": "feb49534a9a5d0fb7f693e53d2de10c1cbb841aa0f92fa932aa741e2fb05d0bd",
+      "trip_sha": "683eb541a8684b700bd97e461b1f48b8263b792255b185dcc68a25db8ca949ec"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 44,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed44_d84020",
+      "result_sha": "9d346156a4e905d3d48bf673c8d0719bdf1c8bcc7620e45cc795de7988bac9d9",
+      "trip_sha": "64641c039e814340fe8afaf5a83422136bea9f8006d579e20a3e3a7fa4a6a04a"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84001",
+      "result_sha": "62c5d28735ae8243065083491f4d4a52f1ed93e3281d978ba6595da6c8dcf2da",
+      "trip_sha": "4180a6e0d5bc45f2f9b1dc9379a118b11e5e5c2815f74e53c8d41f21bea60a23"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84002",
+      "result_sha": "9008a6c60d2fb07601eaee6693f59a25e07a181748d4369ed962c8aa8c8966cd",
+      "trip_sha": "7f9a93899971bc8459cef0443ca395ee7af81e653cd3bec738e283e9a188c2c4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84003",
+      "result_sha": "dd375c8de81fb72402f5f56c834bdf08f1202cc11d143ad163366485b87645e8",
+      "trip_sha": "1ee3c3c810e81df3757a095305af0f569d6dc6f2aef33617815f6be91341dd32"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84004",
+      "result_sha": "e25f58caf0805f0f343bf3006ab81ac292ae47c0da557c5399128a54c68a80f1",
+      "trip_sha": "4c54003daf379e9dcf50b8ed83c21eef6835507b0e37a57a59206c55ffb3c73a"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84005",
+      "result_sha": "fc4f50e276b53e438f4001df1b6d618092ae15e16b40dac0a48e7d56cddfe23c",
+      "trip_sha": "0735df4a245254bea069e810f5b9004f8717c34208893c037f32c0c30687c4a2"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84006",
+      "result_sha": "2eb15b884603caee07055399287476ac2eea076f621755f17a1e02d48bf7f548",
+      "trip_sha": "5e928da51c405ebc37391428555428d4b9567f6e0f17297760fcb818fe65e70d"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84007",
+      "result_sha": "684f7cf36b34912e7cc89b73b4f4fc48df529e980c520e43492dbe3f69b76999",
+      "trip_sha": "1f886260576e8f245a30e30824352c99cc0a86323c757bfbc5cc86ed19888882"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84008",
+      "result_sha": "87d5bcfcaea029a43d0b6ebe491db4ac938b58899e03593556d3dc7969542a9f",
+      "trip_sha": "9373fa7dfd99fb5738bfaf4920f38b345da44f609ed18789cf52b5b5b9108a6d"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84009",
+      "result_sha": "76d59018fd11e0631f217f8a6883a3e2de6c438355b8689f4c3bef6e1d1f31d9",
+      "trip_sha": "639bc32436eaca2eee1937a4fc55ab2d7cf445fc5da844b0a78085defb6fbf24"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84010",
+      "result_sha": "8b7307c8cab747c6ed10a85ccaff70f98a62ffeacd9e60f21fa2ebc493392dbc",
+      "trip_sha": "74cbc7274a5c3b2977630b253eb1390b6bc88d0a061ccf17d0cb4a308162d54e"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84011",
+      "result_sha": "1ef26ef3ca603f0752bf9701066da70ddc07323d91582698dc328cf9201e06a4",
+      "trip_sha": "62d9afa378649283d11382cbf442952c9737c6d26afe0f4f3d44089b6bc34bc7"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84012",
+      "result_sha": "bd4c3b3769dca476970a23ac2248ff221e2b062e8ff88374a5bf0db0158cbfc8",
+      "trip_sha": "9ea193a5e6bf1625dff57e03058b8d42b130e2b75d30ed1c4b3442bc4ad56719"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84013",
+      "result_sha": "aa31ed8ce60d2a161ef7b1f373a6ddd28ad51da3f2d06276d3952123f20cb3f1",
+      "trip_sha": "3009699eefc883d3690a0e12946154504fded01438628b403cc44a73f1d31a47"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84014",
+      "result_sha": "32517fb350b3843e5b503dcd704ea385d926e0ca38b9bafbddbfee35a149bc29",
+      "trip_sha": "17170c75632621aad3b43a3db3eaa71b4e84e0ac0e4538f672de475b63a7b981"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84015",
+      "result_sha": "3823477d9f0ab81b13aca437deb2f8904c625304a9ea43ded45d5364cf49414d",
+      "trip_sha": "b142d45d0074eb8f3c7d61a4caa1b9b0b4e26c3d1f29c395042ad97866182bd4"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84016",
+      "result_sha": "c4b0636efc7fc3d52b9fe67cd18e99ed2a1b73f42255e4a4c6ab9997435ef16f",
+      "trip_sha": "ac098217346e5c180847c72ee1acc54145bbce73e2559e430726dfc8638a0f27"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84017",
+      "result_sha": "33af7159cdac407240df93302f88032f1b31377c33f60435d6e101ce2fc73a4e",
+      "trip_sha": "1be4462cc107fa4d935f406fb1d8c2a336dfa481cb5e0375b48817babd7b9d22"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84018",
+      "result_sha": "3d12cc93726db8c9a931828d791276699f58c6d3fd283bacf951faae37412d78",
+      "trip_sha": "c57122ba9ed3338cb0a0a77eda1fc41f69d782b44b162588ffef71bf3f7036e6"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84019",
+      "result_sha": "64199e4aab74cfdf25b56907c50ca8b8fd905507e49be865af34122c1d721fcb",
+      "trip_sha": "f8e912cce005a88e48bea97ae8a3c2f921a8f57f3726234a75b96e05ca6a49ec"
+    },
+    {
+      "case": {
+        "method": "PPO-Q",
+        "seed": 55,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-Q_seed55_d84020",
+      "result_sha": "3dd8ac1a3ba04096080a28863c822ce3ba99fe1e09a0dca0d04c3908bd19caa4",
+      "trip_sha": "2f40f180261a8854c17e2985ca6640a5822d97fb7be5bb626d21ecfd7492afd8"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84001",
+      "result_sha": "44e3865292088dee3c7ceae1e698a12d330cc171cd433f5a6bb76f2298ade3b3",
+      "trip_sha": "5a593547a8fd1669d373dfe6184fad2231a3a9bbd17ce375e4638687ff77e4fe"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84002",
+      "result_sha": "5f41ac32ba1c22d1ef1a39abc6392c97b13a59496037c1a9075ff8535487b89a",
+      "trip_sha": "76bd98789f56d4682550c5b48188b966e0ba00f2602aa7840c9e3bfd29d1f3d1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84003",
+      "result_sha": "184605b39694966a2a76b9e4d772e293f7bf4aa784df39dadd7ffd48290e79ff",
+      "trip_sha": "b4a43d66999c01a1edf3c9abe195c9e819e170a32464c8aa194f83b824758bbc"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84004",
+      "result_sha": "acca6750fc39afcb9e126faca667c7e37350149f0614e9b03aa3b462c3a6e8da",
+      "trip_sha": "74628925a1ec374520b457ac0158f06f095de0ec8bf069002f2f3d1707d1723a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84005",
+      "result_sha": "1a8c25e5e3488b96277266f293f4a9f8c7bb6601b25d5060cd6db6e20c1d6a6e",
+      "trip_sha": "77da6fb75d92461a973235ecc698fd71e3e3960f89d8f115ba592713a62308b0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84006",
+      "result_sha": "480b10d2e1d815f9fdf2aa4ac3c78977c0eda78a644fcf495d9cc8c44539188a",
+      "trip_sha": "e0f9e655831ef99f4f71c7f7a26686e20530ee643ed3cb00ed1a34b9d0a212b9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84007",
+      "result_sha": "2a703e359a83af9c707736ed98b40de66c808939f19651d01b30562ed032fdc4",
+      "trip_sha": "88ea6e208aedfa301e072bc27355fccbad6068fced476d6758b4d26ff1eb1eeb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84008",
+      "result_sha": "67f7998d94aed17783422f4054637a470df5ac49e7bf341fa5528992afa146b8",
+      "trip_sha": "426829d7ed0f33519fdd4b59c66963f23c23976d7bbe4613cb7f58290e7c974a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84009",
+      "result_sha": "d25c38880fbaf34a431b66e416cf598eeb1e408b4e614a1c4cb920ab8f987da5",
+      "trip_sha": "64d0f445879d17c1684e55769a9758798fc44c298b5b16c08ca194f496052b85"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84010",
+      "result_sha": "c8252ed59b571d4f17d67f087e89e6a58dc48e3e9bc3f637c28ac5238ca2dad1",
+      "trip_sha": "e160df2e4af20bc73b3bc36932ebeb30c14e90f71ff3f361b0efdafb69309a09"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84011",
+      "result_sha": "0ff3f883784214615630479e3a377dc5e4ffc1a9c556e2ad99cdf164cbc7b575",
+      "trip_sha": "22511b7ce52c3fb326ac27677be48cd13075e493193fe7ec682b6e151a1c06d7"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84012",
+      "result_sha": "ccc4427975f746dd05b049ce4bf3dfa437a13912b486f76dfba67a754502d45d",
+      "trip_sha": "5920d65bd5302cfc3e8eae82c75a940f1ac436974f97d5789317878eb121d6b2"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84013",
+      "result_sha": "03b89b49f76b7385f5be68d9e2b99d25f4de867a33af0e1e1b33f04c5bb860c3",
+      "trip_sha": "ea6a03e662a00d080ed025874a1c6f8b58016464cfa520966ae6cd7e2b43570a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84014",
+      "result_sha": "575159f037ae308a3cb01880de20c7a423d1ef218c2bb23065436d0f52006a75",
+      "trip_sha": "2851ce1075f3b70c1a6e9b1e16477da7d0a09da2db885109936b66551d6bf53a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84015",
+      "result_sha": "23140234fa2af9f15a274aeb7e6c5d758c2a969404409ec659cc64337dfc2e05",
+      "trip_sha": "042afb7b5ca0374cf7b78739a64b29a31b13fd4e8100e24445877d537f081845"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84016",
+      "result_sha": "0fa3c50b42ccba7a1e360c0d1ed82db4c4ff87792625ee64b08a2672ce225c29",
+      "trip_sha": "80ede4c5b5123905ccf927c6c9994111bb1ba2d0bf8508e11ff78392dbf34a97"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84017",
+      "result_sha": "cc6fcd77727c56075b9e58650c788d07cc1b2c43c43f1acc7990b63a15e9efd2",
+      "trip_sha": "722b5749de5102a77d18d3ba5fb7d49cd37dc334d013b4fc4720cfdf6c8f498e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84018",
+      "result_sha": "f55e3f580323b1945ea6d19ba192424f9c24475314b5490da25a9d532d041d5a",
+      "trip_sha": "84eb52aef79b267e565403abfa40ca0bad8ecb3f133aa8b02f5b8ea78a269f36"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84019",
+      "result_sha": "134c43e0169ed537508dccedccb040b35ba7676dea89c2933b0846e79d2b0158",
+      "trip_sha": "2ee2bda29adde60a3d0dc4b6c024ab48de9151934ec23f106852e5c503529602"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed11_d84020",
+      "result_sha": "049e8121339e8804bf2d112003fb2ad36c73347959ac74d786955f09e493e356",
+      "trip_sha": "4dcdacaa11adb716144fd15f54c6d6ab5957033059ba1886157e460211510c17"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84001",
+      "result_sha": "ee77336c58df6a07e30546533077a283d21c403b228af06510d262a0fb86fc25",
+      "trip_sha": "73a43345e392878a96252690e79725cbfdbb17dc6ff9611bf5b1cf73e3cbdf9b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84002",
+      "result_sha": "74ffe063054affb75c45e21eadfcc4c51eb8c79ba19cded834fc7a42d0cd66ab",
+      "trip_sha": "4ba2bcc86cd5389cd1d59610c3b9a6f6537f2005fdd90e9b395c3342d54fc86d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84003",
+      "result_sha": "fb8f1cbb72ccbf861ecad0a0a6c922788cefdf357da3890f27ca9b0649b8bb17",
+      "trip_sha": "b4f356075e34e62ec843ef546421a1a5a0b4e82eee75e5d872bad53f69f8a1cb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84004",
+      "result_sha": "209909085b92e18f51765c498481507bbe9d5b4d1ba226de6ac461bf628e1915",
+      "trip_sha": "45a3b2068247e3658b7c30d48b289a64c0c22505c408d46cbd8d823fdcbac4a4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84005",
+      "result_sha": "265b104e64cce2f727e91ba7d1a909ea132dcb2d6798fd57e2d742f27e1062ab",
+      "trip_sha": "76b7a4a991e9351b61ab444a9f8e438e180d79bcf57c1583f746a067c237a354"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84006",
+      "result_sha": "9d9acc6f86e59a71d498fbe20d23c5a1720545e8cfedb3b345411760c46603d5",
+      "trip_sha": "2fbbb0e942eb322fa988bb8f713a1ba53f21e337e3a237329354fcc1cf721964"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84007",
+      "result_sha": "cc6d27603c751217470606f3436cb1fdd3d4061de3bcda499bf6efb1d399e0dc",
+      "trip_sha": "23d68c95ea31b3bdabd11d640d8b08f4f27e792070bea2114e72139b81b30abc"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84008",
+      "result_sha": "f79b96ff22028052a89a5c0b497d8065e453442804585a9d0c138e7941d3c261",
+      "trip_sha": "ffe240c8f16ea5f9a4c8ff0128e7a5c6e6633c3b1542516049361e52b30916b7"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84009",
+      "result_sha": "fc42a73388f17d03dd5261e4586d81dc0077845f520b8aaa8b35d1fa0ad2fb64",
+      "trip_sha": "de290933c57cb67510b44564f7daae1ddcbac96c88bb18cbd7a26674f5dbca25"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84010",
+      "result_sha": "3af11ba46750c08369988b31e3f8ce63be22dd18bfb8ae6767090f7d44b5f176",
+      "trip_sha": "b78116bc3312aaf5cb59990aa2f0693010f09149df8e8ed9a3d57d5254ad8a5c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84011",
+      "result_sha": "2a275e79bdf492a3b12182d760f5425e97066dd45b252feaf993d23e0618b6fe",
+      "trip_sha": "c8af7086d0aceb6705df502f9e2f4e3bd92b9d387076098f47970678d10aeb5b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84012",
+      "result_sha": "44aa1213b2bfad41ff408a9dc316bc1e3307a4dbaa04d0c54c18b0a5fa45b30a",
+      "trip_sha": "c056b90ed8a06ed5ba092fb7b02f78775493ba8bea3d5163244d0ac8150aef7a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84013",
+      "result_sha": "60fc8c07c3c9baf793c12f7a7108160f225ce44a219d43bd48e6f2180e7ef26c",
+      "trip_sha": "2f2a97c18c4c9c58faf0e0540afdd3a03d8b15633722c450976151ca352a4c8e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84014",
+      "result_sha": "03539eb41acbcc75024d0ca2ece54af78e144a0024c0f13b1b86710cfee2004a",
+      "trip_sha": "4ab9cd13c2aa1c02223b6c8c8991364348bb81583f0cec97bf34c037b8cd7624"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84015",
+      "result_sha": "775230aa2161c9100adc52afdbc06906b5b99cb359a71f9714d7a8408d15d703",
+      "trip_sha": "a382bfa55a68ca6714aa1087c2ec59cd115a1521713527784bdff7f4fd5ef3b1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84016",
+      "result_sha": "6047e3d3d12bd4f80d284a382e42336bf7464562eb57da363dbdf4185f727576",
+      "trip_sha": "bc779e31cce40f0f33ac498b63cac073c6ff3e04661ea2122a17c55ac1a6fe3f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84017",
+      "result_sha": "a229644358b12e967c2ec093e3ec329deffdb30a88e7bcc03e03f7ca73276666",
+      "trip_sha": "49c2c9553915bbdbcdf1f196af6da5a4ae9eadf80974c8ef3bbeccd9cbf9faff"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84018",
+      "result_sha": "d01e7f4b7fd06263a1c9d53219dde304fc8c6a245e60ab8d3e128e85760970e9",
+      "trip_sha": "6150bd6f61a02f85473fc7344f22b7377a8c22075b71596de9400cff943d1e54"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84019",
+      "result_sha": "2d2458927a1c7530f7aea9174bd9113f2dadb3c107c9861c3b9885bbcf7f481d",
+      "trip_sha": "fd981aa838b3d3117d5e62f51a22fdcb32923c6311fdea3557371884a6e56b2b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed22_d84020",
+      "result_sha": "37dfed091be925c07f2857f49c37878e854d05298a624f189b20d33b94ba382b",
+      "trip_sha": "f0aa10d278ff27a67903a25d4b8f490dc5703148c3ede0ecef09b4e6fea157bb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84001",
+      "result_sha": "c3a53d109659f6a2e15cd09115f3d52580e46f535f777739c05d0e60b5e20be7",
+      "trip_sha": "617aa85e278fc4a19a13de8c32cb4c15b3b90e2edc23170ac8105a3073de38ba"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84002",
+      "result_sha": "18cfd42066d1da026ac311716a6d3553b0dc00cafb00f08d6eb43d143b1d47c7",
+      "trip_sha": "780c40d685e82820561979be66b684557f1f8094773168c5ee3ed6fb7876eab9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84003",
+      "result_sha": "64d34b71e049d9e3db2fcc52296c989f8bb624aaee349f0af074f99fdca749ed",
+      "trip_sha": "02da911e48de4ec8e411bb98a2f3002a2e3e6a57178c4f7fd999faa4e39ff3e4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84004",
+      "result_sha": "40cdb05fc7083cc9a65498f1b9aa3f154ecef8044cd6a05cc326c954e6fb8997",
+      "trip_sha": "505f164e016350a0ef7798bcd99cde4252d66117b54b95fa87dfaabcbed7fd84"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84005",
+      "result_sha": "e282eedf2caf72a43547b4e730a749d03cafc4dbc1ee1ae14968303c24645ca0",
+      "trip_sha": "aa5eacff4a8459418db171978d4a59d8a3ec87b5c23da63f90a8da4f28719bf6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84006",
+      "result_sha": "76f78e410962a042f5234349635a5946083eb5bce69f243e36ad0d8d97b535f8",
+      "trip_sha": "a929258e5adbd9d7c8864da184d66f21e3346f897e14f53555c04e1e791cf9ad"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84007",
+      "result_sha": "31c24a8ee1d015257a06ff3a3a5591a26fea42a92536dfe7c01c3a9ce189a213",
+      "trip_sha": "58adc2f27e61296e0822fef5f9fe44f53c26e71580dd432e46e7a76a125ac261"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84008",
+      "result_sha": "d50b8aaa6eb5a19891efc1560d5a725c944c7187e895824733067b7973eb54d4",
+      "trip_sha": "a238371358f53b7c7df9ebe443f705c743015fbcf4376d0a68380d260bec9531"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84009",
+      "result_sha": "56bd93cb71c6be3bbf1680f915e8f21c911c0fae7ad26764df1912533c881a5f",
+      "trip_sha": "24c8e977bc5152ef06ce496b94fcf8a2e286509f9e4b9b0ad701184f55eb4446"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84010",
+      "result_sha": "b9d1b6051c157e3ac95973d2e5ccf1ab6bed1edba95196c891a6caf5e50e560d",
+      "trip_sha": "01b7c5d8f20553eeeb9d8e0708b942c82342fd31945028175a8d3fb7be1a1ea3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84011",
+      "result_sha": "8ed74e5045fe38900b02d90a6aee76ab2f882178bdda4e262c254ec641529f51",
+      "trip_sha": "7f23c724d2fc8ce420bffd94372abcab012dc285d87d9e4b94d78a388486ad4c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84012",
+      "result_sha": "04030f8bf529b7bcacddb2d21ed52bde42354f46e82e957952d468020d06bd30",
+      "trip_sha": "19442dda73771a69733ba8e25e03076721f989718d5a533d6454cc809359a407"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84013",
+      "result_sha": "3ba35b4c5054386d0eee8250104b973e11ae83e8d5dcc8fae07f147e2f31f9bd",
+      "trip_sha": "f136d5bee3a7b125b92c832db5302f6b16c2adfad15a4a8ce058fd8cc4f9e15a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84014",
+      "result_sha": "8631a2caecbe51fd1b9cc7d97c942cee411c2885593c2a9202b5e8794b7cac1b",
+      "trip_sha": "502c96aa9784b45cadd81c9aacdd26474057a536c9180160ff25eaa5b56cff3d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84015",
+      "result_sha": "8f43855985051080bb8642928144333b2c841db468bf64a9c033328a084894c0",
+      "trip_sha": "5eaeb04f6ba2412c5ee819aa52ed00c2aba7b397f912e509264d345e6424ac34"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84016",
+      "result_sha": "2ba04896429f65b90f86942e599e9b635e59225ac2f5adb1beee78925515942e",
+      "trip_sha": "0a66e84cf00837dfdbf12c01d7ac568086f66cad8025b26a593838828312649a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84017",
+      "result_sha": "ef3ea5e70086f4a68bd24174d6dde78b2ccb9ab5f526d6b73d9830651f4c1c81",
+      "trip_sha": "d144f8f5b12852a54b197cc02e0441348682786a99daed5e8fbaa78618830d5d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84018",
+      "result_sha": "a26acf2eac2ae93795334cd561e53043f95af2355f3e049f969fcef15b919cc4",
+      "trip_sha": "d9490e2a0790a424641ed67a5c5148748c16a34fff951f109a7217024cf3ffd0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84019",
+      "result_sha": "853398db9df95ca2dea04b3f75c4a4d06da781d523f871384d88e17ea7edc2c6",
+      "trip_sha": "d9a7d1cebbb6f6d1aabec2e8d9650c0b6b6bb3fc0a02830cec3300d47817ca39"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed33_d84020",
+      "result_sha": "5543939aa10829a36bcfe066a44aea7c37dc398489f2d424cec2c8470bc4433d",
+      "trip_sha": "a9af3a400596bcda9ba9aae43b8a7e213c84c6b9896b6884c7d101dc712b2a01"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84001",
+      "result_sha": "f12be54a1defaa7da3e0ac44559843625c8571f47a20147f29392df5cc7f62c3",
+      "trip_sha": "1a5162434eceb2ddadd538f4874612ab5e499afc317f2eb6e9a23437c0d4eeb5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84002",
+      "result_sha": "777f621b489e5f2566ef1662ca0c96308b436871a187322113a95978444f7dc6",
+      "trip_sha": "8c53b807a28dd0312e9fc0d9630cdd7fee4a418d8a992117f5db1ff1fcc2b9e3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84003",
+      "result_sha": "ed56c075015ca092a98db267d17ee0bb07fca4ad0f8a4977caff6eac8079eb4f",
+      "trip_sha": "52e1349c6840b32203ad6a09a88e9d89f8d2e1fbd3eb07b7d13386e8224b6dc9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84004",
+      "result_sha": "bf1b94264029c1589d889594b6ab4e88bb0b963cd1daab1b60abf421896078e8",
+      "trip_sha": "0626ed95e69b695b20353e5c25a478d10bba70c1d792e83aabd6e9d757e70f33"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84005",
+      "result_sha": "f6722a40b04b62f29c1629fbf839ea96f34738ddd32d1ac5a962fac3240a2624",
+      "trip_sha": "dacfd8e941b329a5688996efa818a61e644100a2878cf58a7e696494797e05f0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84006",
+      "result_sha": "794f8c02efd960b5d30e01ff8ec4831c49f45ccd84a5fad24cf2da13fa505551",
+      "trip_sha": "e0b80c0dd34fe46ba64f17e1682e93b54409bcfad6a2976768bbf32f65dc17a4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84007",
+      "result_sha": "c7ed17f9773d752dc76e7ccd9ad805ffc28fde56e217a7ebc1d181a99a893a74",
+      "trip_sha": "ebb18ad161f62286f3c6f004a9c041da92c824d142a7dc41c87f0a0f75dc28a3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84008",
+      "result_sha": "afa4b574cc13de3615aa9945d0332c31b2b1b77eaa61ac10a1ee66f470549134",
+      "trip_sha": "b61a701431d1d8093da59ce6da9c6f701310a4fbe2d7a4479c057b7438c92e46"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84009",
+      "result_sha": "e6bf222c39f57d2a68ee073ae7e06bb83d58f81bf53c127a151124e503dd09b6",
+      "trip_sha": "98a626917adfe661deeee38bab17169e5571d5c8ccb3fb15c56f8e122bd07901"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84010",
+      "result_sha": "6db0c5042c9f518aaeb8c03292219d9c4f082964e7a962a13d8ae8a01b6b64ba",
+      "trip_sha": "c322fbf1c706f389de7753722a1b1375b9f8b53d7c5036751b3c2d4521464003"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84011",
+      "result_sha": "ff2cf67138b112d3fcd85165f99951025d1fbadbcb138a4c74021799b0110a54",
+      "trip_sha": "0c8e94774bdbadb5f042763762ae4cae123f7e3a00f6d99789161d70c7052183"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84012",
+      "result_sha": "dce3bea918e082d8207830b843fcb5ed51c700b5d3fc1c96effbe1b0b9b623ba",
+      "trip_sha": "9956c0b19a09e4d3b991d5bcbc79a4631035b52e1214dd8ee9d28f07dc210f0b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84013",
+      "result_sha": "3104354eda13c9d2bbe38f989201778d7f08fe1e508a0a25eb01f1e981ccc371",
+      "trip_sha": "f4a6d32a0b38dd86ae963eb79a7133b0bb131b49790d52b0f91ac51e2ae206eb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84014",
+      "result_sha": "b18cfedaf18889b863345101d7ac317174162bdb512f3351161efc880e0750e9",
+      "trip_sha": "1e78a81a490084d5ecaa8aee089fa39ea567c8fc3707a1c35ee05c252c511d29"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84015",
+      "result_sha": "7992d47b2c1ff025db9ca1c970c17e0ae732e307bf3fc15769487d7c4d68a1f5",
+      "trip_sha": "fa088970d376b478e17e5071904e785c197a590c6b025aa7042af5401f6118b1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84016",
+      "result_sha": "9767a5fda12e3250b95f5c776a7c5cd2039ccbfcbc6691578279d399c9c3c10d",
+      "trip_sha": "6a8d2474adf777b7d3cced3b30e2287fdf0bbb0c64787882beed683b66170ff5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84017",
+      "result_sha": "f37f66c2f8c7e822f0454fea8b93a0a43042a569c6b8fb98ba768a5b592e6551",
+      "trip_sha": "9bb66d68110557e87bd91291acbf3506c1ebbd82ce3d4f949b87f2486a762149"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84018",
+      "result_sha": "7bde65066e6c11a7ce40d7849679049cbee7613b893aefaf9140ee0448ae53ef",
+      "trip_sha": "303d3a2a8029351f903ec8217bbaea9a39dc9b6017b68a8e4ef3ab061829599d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84019",
+      "result_sha": "af34e931b31337a27837420b1f221fa547fdc378da54c5a5510fbe9f4570edb0",
+      "trip_sha": "b9d16baf97d68fb99e8da39f955c3dab7426eee45f317c2a75228578857da752"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed44_d84020",
+      "result_sha": "a61ea8691f4764354e116f837153e96af47e6e1002facd6fe40e56e93c67c752",
+      "trip_sha": "d342b4a462860406c5a4dc1657f08b0f381b303d2e90ec355f71dba37542a0d6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84001,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84001",
+      "result_sha": "ffb03576cae311598bbd00b81700c7f3636291b8c1cb0a11142058683ce2d172",
+      "trip_sha": "28f660400cf5720b7b60253c9aa535f9834d52365ae92468e353f71b912e6823"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84002,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84002",
+      "result_sha": "adf6530343779479a9f93c455ef99d70a709374b2871950beaeb9d6aa6124795",
+      "trip_sha": "61116a36887340a886f3c795a71419cc96890b1971c8037551a8597765a29b7b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84003,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84003",
+      "result_sha": "b13cbdf591f6132abde500d9d3e7c7a57c2f05941e37ed689536bd723f117ed0",
+      "trip_sha": "0154bc869c6cd9cbb97b2405b3cfe32928edeae3aeb5778fece9c9c5b8c75d2c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84004,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84004",
+      "result_sha": "df738108d03e16ba0dde60b0abc29a65492f625b27af7369a26a13dc4ecb2092",
+      "trip_sha": "320fc0588334bef1e46d367a36b02e33a8db307129019dd98ae045f7cefad10e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84005,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84005",
+      "result_sha": "83b062c9d2912acd60046c28c0fa48d65edf7919de69b99b6d6aba44b24d4d5f",
+      "trip_sha": "5ed2224b845318ee8bf356ef984621cb6e5431a783a0b122f9bb1514105ac266"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84006,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84006",
+      "result_sha": "cf64b64fea947a142442b8c76bf907b6ab84b32ffa70c8679e9b71429431c7d3",
+      "trip_sha": "836d8fe72dcbc56bb663b51bab386d100927d4b240cd68b4bd3d78c7499a4c3f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84007,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84007",
+      "result_sha": "eccf7a260bc4cb8f2b144157558da1eca97de87b67524c0c584a84a72344196b",
+      "trip_sha": "01b7ddc48a668186fff20bc0d71f3f28a2b73c8d59e90c12da8f380d67388c34"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84008,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84008",
+      "result_sha": "f44426952c04308f873044665cf095837430ea906aca43eab9c905f19a41c26a",
+      "trip_sha": "cf875ec4fcd4e5faf71d8f2eff176dc79c9898c55924cf280715e80d88467182"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84009,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84009",
+      "result_sha": "a47b0d7dc8caa22b8b1f7a43682434813b3b209f1ddeb330b4d32a5f3e6531e8",
+      "trip_sha": "e7406cbcf3c33476fdea47251d25f957a5fec0eeb98bd600a807599c729c9c19"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84010,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84010",
+      "result_sha": "80cb137a7ed9986618b9a4d7b205f0abc42e63c167ded3230a3f1e7afe03cd27",
+      "trip_sha": "40dc0d08721c6d69d7d26d7e663744eff6bd7cf2c1dc17617f738a0cc241d0cb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84011,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84011",
+      "result_sha": "42126becd956c92e6faeb8a0f6b8b82acb10199ffa9ce3103a51f7e0b0e70a07",
+      "trip_sha": "7b017fea8e01edba8e678be6c14899a3989291e03ba68e5e3a9aa99557a516f5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84012,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84012",
+      "result_sha": "ca00e5704c63a509a0035825a70811f16d47a0fde9200342f810293d669b1846",
+      "trip_sha": "09fa61ec1d9ce17828998483083bab62c7a52266cbedd474c4732b01ee20fd50"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84013,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84013",
+      "result_sha": "af27f146e2b9d623a622f80c21c28c3c831e777db83129f51058ca79e2ce1530",
+      "trip_sha": "089ea0aaed0ccf7694b9a95b35317e5adc74e3924d5b0602ed503721b9ae74ce"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84014,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84014",
+      "result_sha": "06e01bbde842c46b7a96731d8347f28698195c4e7b014bfb0da85f8b2aa0fa22",
+      "trip_sha": "1c2d71822139519e48691dd08abc7e7a992120c9e90861bbf9285de11e24b135"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84015,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84015",
+      "result_sha": "ab2e0b1b95670e03d6e3ba9efcf21bd546917e1def382042fd1792e0a24ce80c",
+      "trip_sha": "fa1735bbebdb7acd3610ec35642a35e33a471f2584a9f128353b1c648087a5b0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84016,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84016",
+      "result_sha": "e122d473cf8ad058be1023c829f010fb7bbae455d0420cb4ded2a64aca0986dd",
+      "trip_sha": "2bcfa82dea01e0be72a1e36ab4ef5b7a1cb8734707c3fef19e7651b69388127c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84017,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84017",
+      "result_sha": "89e944c48d54adb6c035b2a2e3af1d8ad3a239e84a096ad57e46378b9b1fa949",
+      "trip_sha": "5f9995ef00950b311acfda2757ebfa1db87627ac9d130c46bf884b468c70bcae"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84018,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84018",
+      "result_sha": "4b3a79f18003d0c02a7f19eca264e07fd3681ce93cc85d66556043aea907220b",
+      "trip_sha": "22f22e9d2bc6bdec7d0aa6ae251a587f591ada53a42b8bfcb0c4ca671051850f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84019,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84019",
+      "result_sha": "76249c2fbd232c0a02af3973d2bfddc5b3c1c1fdec0770f4ebb2d1b0ae670f59",
+      "trip_sha": "7a5d2e0108f107b69ec3b9e6d042e47af4a23f5777edbd631ea59b1ec5756a96"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 84020,
+        "scale": 4,
+        "footprint": 7
+      },
+      "source": "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/evaluation/7TLS_PPO-QN_seed55_d84020",
+      "result_sha": "b8491870c5004e799f483a5984a999be3b2136a5f069d028fa4ad4f5579428b1",
+      "trip_sha": "41e4f21e70dab61ba4c46a635831da26e68fd88e018dbe3fd0409080381e2837"
+    }
+  ],
+  "inputs": {
+    "04_Experiments/multi_agent_design/pressure_audit/green_phase_movements.csv": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_q_v2_seed11/model.zip": "36d2d0babf8569562877620f2bd824364237cb71c8bed13642cd0bda234032c4",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_q_v2_seed22/model.zip": "470c0f663356c5bdb458db7dd19ffa1bdac82b196a646b60c481975f19188ddc",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_q_v2_seed33/model.zip": "507099f2c27f4901d958e5ca9d50b59a0de6c0a0c0ebf0645004620fa1f798b4",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_q_v2_seed44/model.zip": "1990e46baa40b138afa8225497353361d066498a87418920aa0d99e0fd1924c9",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_q_v2_seed55/model.zip": "148d6d514245634f3c62e2eb65b9cd076312b1d9428d9453c451f261ab3d3c5b",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed11/model.zip": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed22/model.zip": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed33/model.zip": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed44/model.zip": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed55/model.zip": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84001.rou.xml": "c114fab63c4af604161877340563259089bb9c099604902bb2b8a75d54558dcb",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84002.rou.xml": "d9e790218e62d08ba5151dde885bce1c6fcfc1778121458c1018be7c774a3fbe",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84003.rou.xml": "b60acbce0dc1d04cc4fedea39308bc7f3adad6738a9901eccfd111e9357a1007",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84004.rou.xml": "25c90b07870723606d4c9f6c71ade3524974b33804c84fa867a20c8d94f5e967",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84005.rou.xml": "a81ca16e5974c566d0d8927898bf81f794f704e3fba2ad7a2e691a4a34890a26",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84006.rou.xml": "ff6c05eb6909d171ab03cef65c3f5891e872b26ebea8d82fbd10a614d7f3182e",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84007.rou.xml": "ae53d251ee606c57b700f2260dff5815fd1eaf5e166ffc0c32e0ddc2d192d70e",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84008.rou.xml": "ca4fec916728b1b68b8aa4c933f8b6daa7383b646ef41566303695777b16de37",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84009.rou.xml": "bc6caa6acdee0c7ccd2897c0d6d126409523ae81a58a1e1d9d68eda93dbcb190",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84010.rou.xml": "6e7b734adbdd25eb4ed6f3e6ee427d3d0783eb1444f00305750ab496e915463d",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84011.rou.xml": "e22b18a216a2301b688de8756a0c5afd0f361bc4b664553e12b279403fcdcf5a",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84012.rou.xml": "4a12ed782fab6d8720935717f32957a6abbfeababe02f9c66e2d914fbed6a332",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84013.rou.xml": "6278f313268b87ccfcc371cb8fe89a70fa76b9e179d4d84d79cbdfc52b4cd8fe",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84014.rou.xml": "9140ec1f6a80ead96093b68376a316d2b2e140cdcf547c548365cad08a045d42",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84015.rou.xml": "804a3ddc7374de5725720ec739c5c50b4019c0afb633e3d9c6e057655c90578b",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84016.rou.xml": "7a010de49feaeec3107e7bdb9e44b24fc93a8a6f5a7809bf38978efe8f80d160",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84017.rou.xml": "dd3825e2ee4e85bf0c687f6d717d2083224635b9a5d38a47616c1642ae95b306",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84018.rou.xml": "7783183420ec3648e976a6aff63da75bea51dabc3fac5eee094f7cdd59ffdb3c",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84019.rou.xml": "b438b1e57bea23d35f7e185ee63ae1b2b78e4be51ac5ec9c229f437016b9bac6",
+    "04_Experiments/multi_agent_design/v3_fresh_test_STATISTICS_v1/inputs/routes/fresh_84020.rou.xml": "c3add26c16bd65237a4d3145ff793960596501e49127d5685e26072b5c76864a",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed11/model.zip": "94e1ddb760b15c348664f9ba01161520db5d83a6f9bbece3ed73d2ae76ed179d",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed22/model.zip": "67a2d510955ee17e6f8b497a1ea97d4b90ecc83fc11a1213ad98e9e1dabb8abf",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed33/model.zip": "d3cc9fad54e9392e77cd6dc9bb6ff50bbea9a788d1efac46745ac20835ba4ad7",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed44/model.zip": "390a1832279d8b924e1da5f552c76b6e08cbd993b4c36b7f9c29fe0b81a833d9",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-Q_seed55/model.zip": "8e2e42fcbbfce71621465454f5cc37677ef84a50f0e0e4b9c442b9ddb258b147",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-QN_seed11/model.zip": "debeae7a5d0bcc4313ad62057353780a2b16b6afce084382a98bcb443c33eb8a",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-QN_seed22/model.zip": "b513487954358b0270be785acebdbb44def94883511272ad5501b05e32d1ee78",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-QN_seed33/model.zip": "2f306aaccabfb4e8a529cf26c61a38ead0eea92e69ffefdd37ece1fb9e08f239",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-QN_seed44/model.zip": "da50297aba7f5fe70aba3dbbe9b6aa8448e1087b9abbc27d57962d51c149c13b",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/models/PPO-QN_seed55/model.zip": "013dcb2b89a2e27803cb0303fe24251b83b6ab24239e8db11c1aa038aec5f2b7",
+    "2026-10-28-02-48-30/osm.net.xml.gz": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+    "tests/action_mask_rules.py": "904a9db573cb6f7d5407c51679cfa96f0c3ac8b1007c37502454987180fbce20",
+    "tests/baseline_controllers.py": "a0e863d232cf745492fd2fa6c023e041dfd5789f30b28044ab0cf48dc7278e10",
+    "tests/multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+    "tests/phase_manager.py": "b1353159f300929e1580a4093294b02b11ff8a1f113e2267dc2fe6e993524716",
+    "tests/step_5_34_rl_baselines.py": "8721ecea4751feeef30668577dbafcbd2dbf8728e1ada829ebe45a9e498757eb",
+    "tests/step_5_35_sensitivity.py": "1dc452870b9398e1560104fecc017567f9863ed5a369ed0f7d7651948b5dc6d4",
+    "tests/step_5_36_scalability.py": "d648ed5db89adbb0a8cea61130985cf55294fc77792670364e5789777f58edae",
+    "tests/step_5_37_statistics.py": "d952ba3d5467dced2a52c57680956ec749cd60af7863f598cef9315825273457",
+    "tests/teacher_revision_common.py": "c9ff0b7b193f362e02a87d5d059be332e78616d4a6bc254b9fd5e14632f58dea",
+    "tests/v2_downstream_core.py": "8ce986c20e54c360d229712e19942b247bdf54be465bee5b77b75373c8672443",
+    "tests/v2_downstream_env.py": "cc7063b82c20fa820e77143f6996d792bbba7c690ce585bcf9eda846d548d8b5",
+    "tests/v2_external_test_freeze.py": "88e935104c418f6051959919f37f33f62a802a4fc2b212bccbb68b61eb3b2898",
+    "tests/v2_external_test_grid.py": "0b3d1c774ee7fe7f629eb2ae8c0c30f748757c88bcb1362cd67cfaa5000e816a",
+    "tests/v2_formal_freeze.py": "4d08197a2bb408d0d767fa363b155b712548091c1440c4dbdd63d30fee44313f"
+  }
+}

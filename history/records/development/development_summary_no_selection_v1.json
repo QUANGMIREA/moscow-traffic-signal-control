@@ -1,0 +1,113 @@
+{
+  "status": "V2_POST_HOC_INTERNAL_DEV_DIAGNOSTIC_NO_MODEL_SELECTION",
+  "frozen_training_plan_sha256": "8290e8126bb80625460c0904666526159a9d74ddc1cb8b451d25843e99b1241b",
+  "total_runs": 40,
+  "all_four_eligible_blocks": 8,
+  "arms": [
+    {
+      "variant": "PPO-Q",
+      "runs": 10,
+      "eligible_runs": 10,
+      "sum_teleports": 0,
+      "sum_unfinished_all_demand": 0,
+      "mean_completion_fraction_all_runs": 1.0,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s": 194.78661333333332,
+      "mean_waiting_s_IF_ALL_TEN_ELIGIBLE": 27.165
+    },
+    {
+      "variant": "PPO-QN",
+      "runs": 10,
+      "eligible_runs": 10,
+      "sum_teleports": 0,
+      "sum_unfinished_all_demand": 0,
+      "mean_completion_fraction_all_runs": 1.0,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s": 194.98419666666666,
+      "mean_waiting_s_IF_ALL_TEN_ELIGIBLE": 27.67575
+    },
+    {
+      "variant": "PPO-QP",
+      "runs": 10,
+      "eligible_runs": 10,
+      "sum_teleports": 0,
+      "sum_unfinished_all_demand": 0,
+      "mean_completion_fraction_all_runs": 1.0,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s": 196.48519666666667,
+      "mean_waiting_s_IF_ALL_TEN_ELIGIBLE": 28.48475
+    },
+    {
+      "variant": "PPO-QPN",
+      "runs": 10,
+      "eligible_runs": 8,
+      "sum_teleports": 164,
+      "sum_unfinished_all_demand": 807,
+      "mean_completion_fraction_all_runs": 0.93275,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s": 309.39636333333334,
+      "mean_waiting_s_IF_ALL_TEN_ELIGIBLE": null
+    }
+  ],
+  "paired_seed_demand_blocks": [
+    {
+      "training_seed": 11,
+      "development_demand_seed": 51007,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": 0.7250000000000014
+    },
+    {
+      "training_seed": 11,
+      "development_demand_seed": 51008,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": -0.9608333333333334
+    },
+    {
+      "training_seed": 22,
+      "development_demand_seed": 51007,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": -4.202500000000001
+    },
+    {
+      "training_seed": 22,
+      "development_demand_seed": 51008,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": -2.5391666666666666
+    },
+    {
+      "training_seed": 33,
+      "development_demand_seed": 51007,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": -0.5133333333333319
+    },
+    {
+      "training_seed": 33,
+      "development_demand_seed": 51008,
+      "all_four_eligible": false,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": null
+    },
+    {
+      "training_seed": 44,
+      "development_demand_seed": 51007,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": -0.41999999999999815
+    },
+    {
+      "training_seed": 44,
+      "development_demand_seed": 51008,
+      "all_four_eligible": false,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": null
+    },
+    {
+      "training_seed": 55,
+      "development_demand_seed": 51007,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": -0.48333333333333073
+    },
+    {
+      "training_seed": 55,
+      "development_demand_seed": 51008,
+      "all_four_eligible": true,
+      "waiting_2x2_interaction_s_IF_ALL_ELIGIBLE": 0.5508333333333333
+    }
+  ],
+  "decision": "NO POLICY, TRAINING SEED, OR BETA SELECTED",
+  "external_independence": "NOT INDEPENDENT OF V1 RESEARCH/TRAINING HISTORY",
+  "held_out_test_accessed": false
+}

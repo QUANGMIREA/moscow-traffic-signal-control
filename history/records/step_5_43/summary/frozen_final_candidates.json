@@ -1,0 +1,130 @@
+{
+  "development_only": true,
+  "reward": {
+    "family": "ABS",
+    "beta": 0.05,
+    "spillback_weight": 0.0
+  },
+  "all_arms": [
+    {
+      "arm": "A",
+      "seed": 11,
+      "model": "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed11/model.zip",
+      "sha256": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "model": "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed22/model.zip",
+      "sha256": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "model": "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed33/model.zip",
+      "sha256": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "model": "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed44/model.zip",
+      "sha256": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "model": "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed55/model.zip",
+      "sha256": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s11/artifact/model.zip",
+      "sha256": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s22/artifact/model.zip",
+      "sha256": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s33/artifact/model.zip",
+      "sha256": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s44/artifact/model.zip",
+      "sha256": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s55/artifact/model.zip",
+      "sha256": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "C",
+      "seed": 11,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/C_seed11/artifact/model.zip",
+      "sha256": "980f75ebb84d26c22248be7bcc378563ddc4d089334a0c2801d596840df7be1d"
+    },
+    {
+      "arm": "C",
+      "seed": 22,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/C_seed22/artifact/model.zip",
+      "sha256": "4ccbf47b4dc51134b14e29cb075c7f6a5f8420c19dcaf143aa2f44868a9a746e"
+    },
+    {
+      "arm": "C",
+      "seed": 33,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/C_seed33/artifact/model.zip",
+      "sha256": "d8b202645a14cc36d1a959b8cd9f7f451d66cd0b557dfcb6167ceeb354867d55"
+    },
+    {
+      "arm": "C",
+      "seed": 44,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/C_seed44/artifact/model.zip",
+      "sha256": "4691202822bda1394b053c8c7e450792758796a6de9d3d44585c5f619100a093"
+    },
+    {
+      "arm": "C",
+      "seed": 55,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/C_seed55/artifact/model.zip",
+      "sha256": "f81e09f0a16100fd2cb7bd944d485c23d9c2dd3b3f77461718656dd933c9c942"
+    },
+    {
+      "arm": "D",
+      "seed": 11,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/D_seed11/artifact/model.zip",
+      "sha256": "0ea6ac5bc8abf7d60bfa8a821873d63b86f27c07f1afaf3480a16c8fd5eea2e8"
+    },
+    {
+      "arm": "D",
+      "seed": 22,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/D_seed22/artifact/model.zip",
+      "sha256": "845a87f0651c54b4fb355347ae2756d4edff2ab0184f009b773b61d89891bf5f"
+    },
+    {
+      "arm": "D",
+      "seed": 33,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/D_seed33/artifact/model.zip",
+      "sha256": "c3df2e8473de5d2cc45a388e3203b87d7ac9d3978a11e775bd3d553569de83b2"
+    },
+    {
+      "arm": "D",
+      "seed": 44,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/D_seed44/artifact/model.zip",
+      "sha256": "87ee49119fbc10e999d8cd28fe3072f13161d3f02fdf455a98e7bae6926ad34b"
+    },
+    {
+      "arm": "D",
+      "seed": 55,
+      "model": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_43/models/D_seed55/artifact/model.zip",
+      "sha256": "4dbcd0da28eb89bdbde79a8a5c99ef5526474a9806db9b26c708493d8abcb8a2"
+    }
+  ]
+}

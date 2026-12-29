@@ -1,0 +1,86 @@
+{
+  "status": "DRAFT_NOT_FROZEN",
+  "stage": "formal_preflight_after_four_variant_pilot",
+  "network_scope": "3 controlled TLS (A2, A3, A4), 2 physical intersections (J3 and J4)",
+  "agents": {
+    "A2": "267758239",
+    "A3": "267758240",
+    "A4": "410985382"
+  },
+  "upstream_neighbors": {
+    "A2": [
+      "A3",
+      "A4"
+    ],
+    "A3": [
+      "A2"
+    ],
+    "A4": [
+      "A3"
+    ]
+  },
+  "variants": {
+    "PPO-Q": {
+      "neighbor": false,
+      "beta": 0.0
+    },
+    "PPO-QN": {
+      "neighbor": true,
+      "beta": 0.0
+    },
+    "PPO-QP": {
+      "neighbor": false,
+      "beta": "VALIDATION_SELECTED"
+    },
+    "PPO-QPN": {
+      "neighbor": true,
+      "beta": "SAME_AS_PPO_QP"
+    }
+  },
+  "time_step_s": 1,
+  "decision_interval_s": 5,
+  "min_green_s": 10,
+  "max_green_s": 30,
+  "pilot_training_timesteps": 6144,
+  "formal_training_timesteps": "TO_BE_BENCHMARKED_AND_FROZEN",
+  "pilot_pressure_beta": 0.1,
+  "candidate_training_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "candidate_validation_demand_ids": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "candidate_heldout_test_demand_ids": [
+    301,
+    302,
+    303,
+    304,
+    305
+  ],
+  "pilot_simulation_seeds_ALREADY_USED_FOR_DEVELOPMENT": [
+    123,
+    456,
+    789,
+    2027
+  ],
+  "pilot_model_training_seed_ALREADY_USED_FOR_DEVELOPMENT": 42,
+  "demand_split_warning": "Different SUMO --seed values applied to the SAME route file do NOT constitute distinct OD/turning-route demand realizations. Generate and archive separate route files with checksums before a final study.",
+  "warmup_s": "PENDING_PROTOCOL_ALIGNMENT (v1.1 proposes 300)",
+  "measurement_s": 3600,
+  "clearing_s": 600,
+  "primary_vehicle_cohort": "PENDING_DEFINE_BY_SCHEDULED_DEPARTURE",
+  "primary_metric": "PENDING_PREDECLARE_WITH_NONCOMPLETION_RULE",
+  "baseline_controllers": [
+    "Fixed-Time",
+    "Max-Pressure"
+  ],
+  "seed_lists_are_proposals_not_final_approval": true
+}

@@ -1,0 +1,93 @@
+{
+  "status": "POLICY_INDEPENDENT_DEMAND_COHORT_CANDIDATE",
+  "split": "validation",
+  "demand_scale": 4,
+  "sumo_version_convention": "SUMO 1.28 scale 4: base, base.1, base.2, base.3",
+  "inclusion_rule": "300 <= scheduled_depart_s < 3600",
+  "scheduled_depart_source": "input route XML <vehicle depart>; NEVER completed tripinfo",
+  "warmup_end_s": 300.0,
+  "departure_end_s": 3600.0,
+  "clearance_horizon_s": 4200.0,
+  "vehicle_universe_source": "Step 5.18 route XML; SUMO scale4 deterministic replication",
+  "per_seed": [
+    {
+      "demand_seed": 62001,
+      "source_count": 328,
+      "expanded_count": 1312,
+      "warmup_count": 112,
+      "cohort_count": 1200,
+      "last_scheduled_depart_s": 3589.332,
+      "source_route_sha256": "9e27438edfc9c494496f3fc8b1f031f7088621840462f5e0cdf6f76fc5256b5c",
+      "cohort_csv_sha256": "395f24a4c17f37e8c465738bf73e1d646b4136ba6c32d25537c3088b7a978514",
+      "cohort_csv": "04_Experiments/multi_agent_design/formal_preflight/route_cohorts_v1/validation_seed62001_scheduled_cohort.csv"
+    },
+    {
+      "demand_seed": 62002,
+      "source_count": 328,
+      "expanded_count": 1312,
+      "warmup_count": 112,
+      "cohort_count": 1200,
+      "last_scheduled_depart_s": 3572.933,
+      "source_route_sha256": "aa0eb851d3faa911ee853a5a4ead1448c0300b2629e1e7d1c6c1b6afbd48b2df",
+      "cohort_csv_sha256": "0c0fe308daad5d9d60608afee2996c604716ad4f19497cee34270a7d93cd52ae",
+      "cohort_csv": "04_Experiments/multi_agent_design/formal_preflight/route_cohorts_v1/validation_seed62002_scheduled_cohort.csv"
+    },
+    {
+      "demand_seed": 62003,
+      "source_count": 328,
+      "expanded_count": 1312,
+      "warmup_count": 112,
+      "cohort_count": 1200,
+      "last_scheduled_depart_s": 3599.999,
+      "source_route_sha256": "46107b8d1e14fa4372c4de1ec90a74c9311ee8ae4e28d259af9130ced039f699",
+      "cohort_csv_sha256": "3e27f3acaeeac0539df487f1cd5cbe026aafb2a0f42b5181aeb209ab070e3871",
+      "cohort_csv": "04_Experiments/multi_agent_design/formal_preflight/route_cohorts_v1/validation_seed62003_scheduled_cohort.csv"
+    }
+  ],
+  "validation_crosscheck": {
+    "route_based_audit_csv": "04_Experiments/multi_agent_design/formal_preflight/route_cohorts_v1/validation_42runs_route_cohort_metrics.csv",
+    "route_based_audit_sha256": "ab8023ca2e59d6db058ce7d317f2214d00d8603084d3d9402ba9ff18396b0062",
+    "count_rechecked": 42,
+    "rankable_baseline_configs": [
+      "FT_10_10",
+      "MP_H0p20"
+    ],
+    "boundary_discrepancies": {
+      "62001": {
+        "route_cohort": 1200,
+        "previous_tripinfo_cohort": 1200,
+        "added_ids_from_route": [],
+        "removed_ids_from_route": []
+      },
+      "62002": {
+        "route_cohort": 1200,
+        "previous_tripinfo_cohort": 1200,
+        "added_ids_from_route": [],
+        "removed_ids_from_route": []
+      },
+      "62003": {
+        "route_cohort": 1200,
+        "previous_tripinfo_cohort": 1196,
+        "added_ids_from_route": [
+          "validation_62003_veh00327",
+          "validation_62003_veh00327.1",
+          "validation_62003_veh00327.2",
+          "validation_62003_veh00327.3"
+        ],
+        "removed_ids_from_route": []
+      }
+    },
+    "mean_waiting_by_baseline_s": {
+      "FT_10_10": 28.628333333333334,
+      "MP_H0p20": 25.310277777777774
+    }
+  },
+  "not_yet_frozen": [
+    "global formal protocol",
+    "observation/state definition",
+    "pressure beta",
+    "physical intersection scope",
+    "formal training and statistical seed plan",
+    "evaluation event logs for incomplete/teleported vehicles"
+  ]
+}

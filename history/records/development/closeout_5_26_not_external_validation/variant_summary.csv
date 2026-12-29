@@ -1,0 +1,5 @@
+variant,runs,eligible,ineligible,teleports,unfinished_total,cohort_unfinished_total,mean_cohort_completion_fraction,cohort_waiting_mean_s_ONLY_IF_ALL_10_ELIGIBLE
+PPO-Q,10,10,0,0,0,0,1.0,27.165
+PPO-QN,10,10,0,0,0,0,1.0,27.67575
+PPO-QP,10,10,0,0,0,0,1.0,28.48475
+PPO-QPN,10,8,2,164,807,807,0.93275,

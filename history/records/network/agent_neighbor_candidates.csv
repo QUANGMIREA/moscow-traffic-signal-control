@@ -1,0 +1,7 @@
+﻿source_agent,target_agent,direct_shared_lanes,direct_connection,candidate_path_m,candidate_path
+A2,A3,101925153_0;101925153_1,True,,
+A2,A4,,False,,
+A3,A2,,False,,
+A3,A4,,False,,
+A4,A2,,False,,
+A4,A3,,False,,

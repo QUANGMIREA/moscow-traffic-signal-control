@@ -1,0 +1,37 @@
+{
+  "machine": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+  "logical_cpus": 12,
+  "physical_cores": 6,
+  "ram_bytes": 17079361536,
+  "python": ".\\.venv\\Scripts\\python.exe",
+  "python_version": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+  "sumo": "Eclipse SUMO sumo 1.28.0",
+  "sumo_executable": "C:\\Program Files (x86)\\SUMO\\bin\\sumo.EXE",
+  "package_versions": {
+    "torch": "2.10.0",
+    "numpy": "2.4.6",
+    "psutil": "6.1.0",
+    "traci": "1.28.0",
+    "sb3-contrib": "2.9.2"
+  },
+  "power_scheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "workers": 1,
+  "torch_threads": 1,
+  "timer": "perf_counter_ns",
+  "timer_resolution_s": 1e-07,
+  "warmup_sim_seconds": 60,
+  "order_seed": 2026120846,
+  "memory_method": "Windows peak working set sampled once at the end before SUMO closes; null when unavailable",
+  "boundaries": {
+    "query_observation_ns": "state reads plus feature assembly; no vector for native FT/MP",
+    "apply_initial_ns": "first 1 s control routine across agents; includes its phase/time TraCI calls",
+    "apply_followup_ns": "same routine before second through fifth SUMO steps",
+    "simulation_ns": "sum of five non-overlapping SUMO step calls",
+    "controller_total_ns": "cycle start to start of first SUMO step",
+    "full_cycle_ns": "cycle start to return of env.step, including reward/traffic counters",
+    "other_ns": "exclusive remainder of measured full cycle",
+    "controller_residual_ns": "direct controller total minus observed controller segments"
+  },
+  "timing_scope": "serial simulation process only, independent training not running; no field latency"
+}

@@ -1,0 +1,6 @@
+﻿api,sumo_version,lane,lane_length_m,vehicle_count,vehicle_ids,vehicle_lengths_m,vehicle_front_positions_m,raw_occupancy,physical_length_ratio,expected_if_percent,corrected_blocked,corrected_spillback,legacy_spillback
+traci.lane.getLastStepOccupancy,SUMO 1.28.0,e0_0,100.0,0,,,,0.0,0.0,0.0,0,0.0,0.0
+traci.lane.getLastStepOccupancy,SUMO 1.28.0,e1_0,100.0,1,v1,5.0,7.0,0.05,0.05,5.0,0,0.0,0.0
+traci.lane.getLastStepOccupancy,SUMO 1.28.0,e2_0,100.0,1,v2,50.0,52.0,0.5,0.5,50.0,0,0.0,0.0
+traci.lane.getLastStepOccupancy,SUMO 1.28.0,e3_0,100.0,1,v3,80.0,82.0,0.8,0.8,80.0,1,0.0,0.0
+traci.lane.getLastStepOccupancy,SUMO 1.28.0,e4_0,100.0,1,v4,95.0,97.0,0.95,0.95,95.0,1,0.1499999999999999,0.0

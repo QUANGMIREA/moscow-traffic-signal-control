@@ -1,0 +1,69 @@
+{
+  "status": "TRAIN_SCALE_DIAGNOSTIC_NOT_BETA_SELECTION",
+  "creation_time_utc": "2026-10-28T20:46:53.073653+00:00",
+  "train_demand_seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006,
+    51007,
+    51008
+  ],
+  "train_route_sha256": {
+    "51001": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+    "51002": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+    "51003": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+    "51004": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+    "51005": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+    "51006": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+    "51007": "8813dacc3f9d708065169940ddf5c218cf5c4e276e0cf55730eccdb5af99a0f2",
+    "51008": "f60ae8a179cd15cd931879d54cc27de791a5bb37c9e43dca34d77930450977d5"
+  },
+  "sumo_seed": 2028,
+  "diagnostic_policy": "deterministic mask-compliant tick schedule; NOT PPO",
+  "episode_seconds": 3600,
+  "decision_interval_s": 5,
+  "agent_slots": [
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "pressure_reward_formula": "-Qnorm - beta * abs(sum(density_up-density_down)) / M",
+  "beta_grid_candidate": [
+    0.03,
+    0.1,
+    0.3
+  ],
+  "proposed_selection_rule": "Train QP and QPN with identical training-seed schedules and budget for every positive beta; on validation, first require all 1312 vehicles complete by 4200s and zero teleports for BOTH arms on all three validation demand seeds; rank eligible betas by the unweighted mean of route-defined-cohort waiting time averaged over QP and QPN and validation demand seeds; break ties by mean similarly computed travel time then smaller beta. If none eligible, report that no beta is feasible under this rule and revise the study protocol openly BEFORE testing.",
+  "NOTE": "This is a candidate preregistration. Training budget and seed schedule must be fixed in the next step before validation is run. Neither beta ranking nor the formal experimental protocol is frozen.",
+  "mean_component_statistics": {
+    "group": "ALL",
+    "agent_ticks": 17280,
+    "queue_mean": 0.048009448450362605,
+    "queue_p50": 0.0,
+    "queue_p90": 0.13315124615909868,
+    "queue_p95": 0.3,
+    "pressure_mean": 0.09011049829273235,
+    "pressure_p50": 0.0547530113972383,
+    "pressure_p90": 0.2299908003679853,
+    "pressure_p95": 0.381508749346128,
+    "queue_nonzero_fraction": 0.4392361111111111,
+    "pressure_nonzero_fraction": 0.8310763888888889,
+    "beta_0.03_pressure_over_queue": 0.05630797761771731,
+    "beta_0.10_pressure_over_queue": 0.18769325872572437,
+    "beta_0.30_pressure_over_queue": 0.5630797761771731
+  },
+  "source_sha256": {
+    "environment": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+    "action_masks": "904a9db573cb6f7d5407c51679cfa96f0c3ac8b1007c37502454987180fbce20",
+    "pressure_movements": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea"
+  },
+  "outputs": {
+    "train_pressure_queue_agent_ticks.csv": "5ee5983636bc6e419e771cc3157804928d21e6632193bcfafdfa147a6300fa4a",
+    "train_pressure_queue_summary.csv": "c2352b367c32c8ec55015bc8f1add417f444ab4239b6ef0b36639ddab2340822"
+  },
+  "test_data_accessed": false,
+  "validation_data_accessed": false
+}

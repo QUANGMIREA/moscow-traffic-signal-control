@@ -1,0 +1,13 @@
+﻿policy,seed,agent,decision_count,free_choice,min_green_locked,transition,max_green_forced_start,requests_switch,switch_at_free_choice,keep_at_free_choice,rejected_min_green,switch_ignored_transition,switch_ignored_forced_start,forced_within_interval,accepted_switches,total_forced_switches,percentage_free_choice,percentage_switch_rejected_min_green
+PPO-Q,2027,A2,720,240,480,0,0,720,240,0,480,0,0,0,240,0,33.33,66.67
+PPO-Q,2027,A3,720,349,371,0,0,382,185,164,197,0,0,0,185,0,48.47,51.57
+PPO-Q,2027,A4,720,365,236,118,1,88,59,306,29,0,0,58,59,59,50.69,32.95
+PPO-QN,2027,A2,720,240,480,0,0,720,240,0,480,0,0,0,240,0,33.33,66.67
+PPO-QN,2027,A3,720,240,480,0,0,720,240,0,480,0,0,0,240,0,33.33,66.67
+PPO-QN,2027,A4,720,345,250,124,1,180,62,283,59,59,0,61,62,62,47.92,32.78
+PPO-QP,2027,A2,720,240,480,0,0,720,240,0,480,0,0,0,240,0,33.33,66.67
+PPO-QP,2027,A3,720,372,315,0,33,291,124,248,159,0,8,0,124,33,51.67,54.64
+PPO-QP,2027,A4,720,327,262,130,1,210,65,262,77,68,0,64,65,65,45.42,36.67
+PPO-QPN,2027,A2,720,240,480,0,0,720,240,0,480,0,0,0,240,0,33.33,66.67
+PPO-QPN,2027,A3,720,240,480,0,0,517,239,1,278,0,0,0,239,0,33.33,53.77
+PPO-QPN,2027,A4,720,355,243,121,1,115,58,297,34,23,0,62,58,63,49.31,29.57

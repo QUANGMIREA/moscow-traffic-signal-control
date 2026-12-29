@@ -1,0 +1,1133 @@
+{
+  "source_sha": "5e52c49b5cc2a97f3b35e2927966768a791050a2b4d3b6bef06530ee0f0081de",
+  "5.33": "3836bc490b9d9115a9a6993c25cb57f95e3ec9050751320763b65a809a474e1d",
+  "5.34": "1db27abc034444ff89d14335cff7b97e0ad2b8183a4eca3923e3da01c0020be6",
+  "historic": {
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed11/model.npz": "b2e1dfa6ab04f3b38ec04baca7a124da389d5105303021d4b77ffc5344350568",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed11/training.csv": "6cbf4a8cf3e2d6cc414be2b8e0a9804f5bf9e357354a9c23f08c371cc8829a8a",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed11/metadata.json": "9c55fcf58286c4147728b6872c9144cd398b134ac3e8f7c1288e10d0751fc339",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed22/model.npz": "ec07626484a66fe954c6a02225999357194edfccec78d022e93311af819c4722",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed22/training.csv": "15a0799c88d2f6215ba61608f8db772fdeadf5ea6865eb31858b8f6f62aaa9fc",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed22/metadata.json": "967d56648be5f460ec265bce9df137e2ddac1d821efd4a6350bfa9ea682bbf20",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed33/model.npz": "4ac08a78c035c6adfef3cc33531c92a103106fd73b11315985ee4cb209c6e9bb",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed33/training.csv": "9bb750db8a89e627da79403ec5997025650ba0bb72e4decb66b6c403179bbc61",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed33/metadata.json": "639a3d6b9affbde48c6413ee08686213d53b4bc7baef1ccc2e9a85902b3f5c02",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed44/model.npz": "667effaaba68d3fb400aa15ae09ed74ae5f0e0d375a9e765a9c6d1d5de4186f4",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed44/training.csv": "59a6e5a56d4b9d48208cb47ea7770625c3b631607d8bdde3ceae7c80380dde9e",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed44/metadata.json": "aee629f15c896cf039a9dc6e297d316d28960157b868889583fd57dcd86ae196",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed55/model.npz": "ef03991a89ec09ec0814de23221cacfe867cd68f554b03e0bce8fb4c15067557",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed55/training.csv": "3b6f8a34c5cb9a3619550ced7c9f21492b610a336da22c13b4fbaba2fd9d2fa5",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed55/metadata.json": "1361f6ba52ed3d1587468225596061ae77c0a519a384a065f1081698aca77d4e",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed11/model.pt": "f50c75cd2843974968a7d6e55961877d17a675d01b3c5d4c424dab01794b884a",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed11/training.csv": "188b32d0222825eb11c48764971245a71674ec5b6c85d8f04eba0655741eaf68",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed11/metadata.json": "c2d3277afbb0488d1be4a0c7b54e6ef7f7a2e86e9f9f65797cece08dcc666f95",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed22/model.pt": "e6a851ccfe23dd7e8f78c59c8dad456713adbf5e187eb3a598b2f2b13f08bb12",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed22/training.csv": "a49d390cd08cb35c70efdb715b0205557ad3e2c6c87b64cb03cc8e2469ba0230",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed22/metadata.json": "f3928513a1429634ae8fd1f9bf0d7934c0a0d2e708b4ecc55010e72a6cb50024",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed33/model.pt": "f2fdccd1fbbf09e1e09afe91f74a7e70bef65e4bf8d1aa903dcdb4403f9e5174",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed33/training.csv": "65ba374ededeabc70d9a729dc95ab45f7f5d45058cc72a63dafc00b2f3bc2bdf",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed33/metadata.json": "cc1c0d10531e0db876769a3b19bfa7b97de928af571198b65117bd5294ca68d5",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed44/model.pt": "4017a543b232594555b02591dfe87697c2833d8d7b328d94f19a321661628eb9",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed44/training.csv": "6690d46244917047a12c9071d5f804528d54f064872548b17f264ae249b1a410",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed44/metadata.json": "21edac1e89bdc8f3e605a55339dd370cae84ae31dc3aaffa0600086babe6403e",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed55/model.pt": "e5f036360d2c253f25f3b296b4fc049dd1dea660031c45256f78b1ef7249d279",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed55/training.csv": "c1f75faaccb85336e2db61ca962e74b85d60e40ff84d8e433eced3ba9acda7ee",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed55/metadata.json": "620771be17ea2f141045c033fe33bc0d4639603f3057c49baf73f4ce14595edc"
+  },
+  "checkpoints": [
+    0,
+    11520,
+    23040,
+    34560,
+    46080,
+    57600
+  ],
+  "routes": {
+    "51007": "8813dacc3f9d708065169940ddf5c218cf5c4e276e0cf55730eccdb5af99a0f2",
+    "51008": "f60ae8a179cd15cd931879d54cc27de791a5bb37c9e43dca34d77930450977d5"
+  },
+  "new": [
+    [
+      "Q-learning-QN",
+      11,
+      0,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      0,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      11520,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      11520,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      23040,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      23040,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      34560,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      34560,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      46080,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      46080,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      57600,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      11,
+      57600,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      0,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      0,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      11520,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      11520,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      23040,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      23040,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      34560,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      34560,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      46080,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      46080,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      57600,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      22,
+      57600,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      0,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      0,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      11520,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      11520,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      23040,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      23040,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      34560,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      34560,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      46080,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      46080,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      57600,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      33,
+      57600,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      0,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      0,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      11520,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      11520,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      23040,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      23040,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      34560,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      34560,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      46080,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      46080,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      57600,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      44,
+      57600,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      0,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      0,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      11520,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      11520,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      23040,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      23040,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      34560,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      34560,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      46080,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      46080,
+      51008
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      57600,
+      51007
+    ],
+    [
+      "Q-learning-QN",
+      55,
+      57600,
+      51008
+    ],
+    [
+      "DQN-QN",
+      11,
+      0,
+      51007
+    ],
+    [
+      "DQN-QN",
+      11,
+      0,
+      51008
+    ],
+    [
+      "DQN-QN",
+      11,
+      11520,
+      51007
+    ],
+    [
+      "DQN-QN",
+      11,
+      11520,
+      51008
+    ],
+    [
+      "DQN-QN",
+      11,
+      23040,
+      51007
+    ],
+    [
+      "DQN-QN",
+      11,
+      23040,
+      51008
+    ],
+    [
+      "DQN-QN",
+      11,
+      34560,
+      51007
+    ],
+    [
+      "DQN-QN",
+      11,
+      34560,
+      51008
+    ],
+    [
+      "DQN-QN",
+      11,
+      46080,
+      51007
+    ],
+    [
+      "DQN-QN",
+      11,
+      46080,
+      51008
+    ],
+    [
+      "DQN-QN",
+      11,
+      57600,
+      51007
+    ],
+    [
+      "DQN-QN",
+      11,
+      57600,
+      51008
+    ],
+    [
+      "DQN-QN",
+      22,
+      0,
+      51007
+    ],
+    [
+      "DQN-QN",
+      22,
+      0,
+      51008
+    ],
+    [
+      "DQN-QN",
+      22,
+      11520,
+      51007
+    ],
+    [
+      "DQN-QN",
+      22,
+      11520,
+      51008
+    ],
+    [
+      "DQN-QN",
+      22,
+      23040,
+      51007
+    ],
+    [
+      "DQN-QN",
+      22,
+      23040,
+      51008
+    ],
+    [
+      "DQN-QN",
+      22,
+      34560,
+      51007
+    ],
+    [
+      "DQN-QN",
+      22,
+      34560,
+      51008
+    ],
+    [
+      "DQN-QN",
+      22,
+      46080,
+      51007
+    ],
+    [
+      "DQN-QN",
+      22,
+      46080,
+      51008
+    ],
+    [
+      "DQN-QN",
+      22,
+      57600,
+      51007
+    ],
+    [
+      "DQN-QN",
+      22,
+      57600,
+      51008
+    ],
+    [
+      "DQN-QN",
+      33,
+      0,
+      51007
+    ],
+    [
+      "DQN-QN",
+      33,
+      0,
+      51008
+    ],
+    [
+      "DQN-QN",
+      33,
+      11520,
+      51007
+    ],
+    [
+      "DQN-QN",
+      33,
+      11520,
+      51008
+    ],
+    [
+      "DQN-QN",
+      33,
+      23040,
+      51007
+    ],
+    [
+      "DQN-QN",
+      33,
+      23040,
+      51008
+    ],
+    [
+      "DQN-QN",
+      33,
+      34560,
+      51007
+    ],
+    [
+      "DQN-QN",
+      33,
+      34560,
+      51008
+    ],
+    [
+      "DQN-QN",
+      33,
+      46080,
+      51007
+    ],
+    [
+      "DQN-QN",
+      33,
+      46080,
+      51008
+    ],
+    [
+      "DQN-QN",
+      33,
+      57600,
+      51007
+    ],
+    [
+      "DQN-QN",
+      33,
+      57600,
+      51008
+    ],
+    [
+      "DQN-QN",
+      44,
+      0,
+      51007
+    ],
+    [
+      "DQN-QN",
+      44,
+      0,
+      51008
+    ],
+    [
+      "DQN-QN",
+      44,
+      11520,
+      51007
+    ],
+    [
+      "DQN-QN",
+      44,
+      11520,
+      51008
+    ],
+    [
+      "DQN-QN",
+      44,
+      23040,
+      51007
+    ],
+    [
+      "DQN-QN",
+      44,
+      23040,
+      51008
+    ],
+    [
+      "DQN-QN",
+      44,
+      34560,
+      51007
+    ],
+    [
+      "DQN-QN",
+      44,
+      34560,
+      51008
+    ],
+    [
+      "DQN-QN",
+      44,
+      46080,
+      51007
+    ],
+    [
+      "DQN-QN",
+      44,
+      46080,
+      51008
+    ],
+    [
+      "DQN-QN",
+      44,
+      57600,
+      51007
+    ],
+    [
+      "DQN-QN",
+      44,
+      57600,
+      51008
+    ],
+    [
+      "DQN-QN",
+      55,
+      0,
+      51007
+    ],
+    [
+      "DQN-QN",
+      55,
+      0,
+      51008
+    ],
+    [
+      "DQN-QN",
+      55,
+      11520,
+      51007
+    ],
+    [
+      "DQN-QN",
+      55,
+      11520,
+      51008
+    ],
+    [
+      "DQN-QN",
+      55,
+      23040,
+      51007
+    ],
+    [
+      "DQN-QN",
+      55,
+      23040,
+      51008
+    ],
+    [
+      "DQN-QN",
+      55,
+      34560,
+      51007
+    ],
+    [
+      "DQN-QN",
+      55,
+      34560,
+      51008
+    ],
+    [
+      "DQN-QN",
+      55,
+      46080,
+      51007
+    ],
+    [
+      "DQN-QN",
+      55,
+      46080,
+      51008
+    ],
+    [
+      "DQN-QN",
+      55,
+      57600,
+      51007
+    ],
+    [
+      "DQN-QN",
+      55,
+      57600,
+      51008
+    ]
+  ],
+  "reused": [
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps00000_dev51007",
+      "result_sha": "ea6d64ded410c946a3f132be93eb0e15f8ba0d96056d1bc8b802125c58f9fe49",
+      "trip_sha": "ee037203a33aec60a8baa40b52c9e9f977e5cd05c6499b4e77544ef3bf939850",
+      "model_sha": "977de81047f119c5326a64c7885739837c80b6fd2c8c07b5c50d2dcabf5210fd"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps00000_dev51008",
+      "result_sha": "98aec28dd863be74c00accf49eb2af0755b83049f15c931e7a793c41372e55e7",
+      "trip_sha": "87dcf30262f5bb12015bb6ffa0d2974f8663c4c8ee7ca6498d9277f9beac5d7c",
+      "model_sha": "977de81047f119c5326a64c7885739837c80b6fd2c8c07b5c50d2dcabf5210fd"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps11520_dev51007",
+      "result_sha": "46438ca336caa28c27dcd064132bc9df01332731be75fa6bfd16bce660875e7f",
+      "trip_sha": "76c23420496541b80bc00bb5b5d26c0ec0c518f93a394bf2f0aabd888e30e501",
+      "model_sha": "c3e44c110103fd64ead31cba95a829b7adfcb482794d16eaeff60e546db78bab"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps11520_dev51008",
+      "result_sha": "03a91e49da14f8fcacc4c6a9837db87e4165c04e73e8d2800a91987b92a0d4ec",
+      "trip_sha": "5a9b7d71b1643b71e515e08ae82b43ec92bf0d6a2ed572a978c97e59e1b63d8a",
+      "model_sha": "c3e44c110103fd64ead31cba95a829b7adfcb482794d16eaeff60e546db78bab"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps23040_dev51007",
+      "result_sha": "1b6bd578a9f371052f2965e45874875ab0abd2322472bd5e68d1b5ec9d9b0ad7",
+      "trip_sha": "6d5dde94137e5150078b895534949f908d600001ca33a2e4c05eaa0b1aa0cc14",
+      "model_sha": "e7117a9958d73c557954030c2c99a8fa0512234ccfef2f606154a7ae4bba6063"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps23040_dev51008",
+      "result_sha": "ad1c1c04157cc9aafa1e30386d63d3a6b9c1fac8a6d7d517d8880e9b3358f00c",
+      "trip_sha": "c65999e27e0276f58752a14b31d680c03eeeb37d09c3e335ddd921773cbc3942",
+      "model_sha": "e7117a9958d73c557954030c2c99a8fa0512234ccfef2f606154a7ae4bba6063"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps34560_dev51007",
+      "result_sha": "de0c1dc33d38581665911815356bf4a061a53b791c3a3bb4943a31c52fc46076",
+      "trip_sha": "fe9b9542353b91e1498542b523b6d58d3797f494c883d594da3f8cd6bc016e19",
+      "model_sha": "7c528a23a7a9de23a255df76d08dd76da8baadd243d70e27085e9bcc7af06b46"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps34560_dev51008",
+      "result_sha": "477748b8b6c1d3916e9f1cbbbe444fa194d8fadd05296f163ffbfc41fdf004a6",
+      "trip_sha": "6c66e1de0983e35c76760fc5ba1eb8b13bcda73c8ca3472e0a4d14e55fd5b10b",
+      "model_sha": "7c528a23a7a9de23a255df76d08dd76da8baadd243d70e27085e9bcc7af06b46"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps46080_dev51007",
+      "result_sha": "2aac77ad470cab6150f16b908db8e6b9dec37a8a219be0dd6754c3ed73ee2512",
+      "trip_sha": "4607c12baf8e80e171a1989264504d416a35953b928c70539839f60393abb663",
+      "model_sha": "0b7da2a813a602a1bafd313648bae3bf02f1a3ad131433e2ba1ff355e83dba9e"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps46080_dev51008",
+      "result_sha": "5cb4dcb61be8ff203707468df5134c570c46a93fd2f6538f0c5f22866260fb8e",
+      "trip_sha": "241d7e019d58aa9313fca183b4994cc0df01e344525db2bfabf64792aabdea66",
+      "model_sha": "0b7da2a813a602a1bafd313648bae3bf02f1a3ad131433e2ba1ff355e83dba9e"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps57600_dev51007",
+      "result_sha": "1214138c7792974733e89aaa0764cdd671499965cc60a8f81083adba3c19de85",
+      "trip_sha": "9d1894bab75517899976b85ef919fc88a1f8b6ac4cafd7cc7c45bb789dd65051",
+      "model_sha": "cedad32ef015d5ff79fbd01dd88c9700a3a86c012ce053935562d3f0db8ac3ed"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed11_steps57600_dev51008",
+      "result_sha": "8bd91a592ccbb59f9e226e690a27246a9c40011d4a00ad5ebf7f636dafba6e5a",
+      "trip_sha": "cb8723fd0a4f4c60e43629f7a1595f082c52571a9f3230ed079e554c47135dc9",
+      "model_sha": "cedad32ef015d5ff79fbd01dd88c9700a3a86c012ce053935562d3f0db8ac3ed"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps00000_dev51007",
+      "result_sha": "3551964cd2b0af7f6e09f4d5ada9d3a0a70fe9237a87223a455e6d3c8eee9ef4",
+      "trip_sha": "121a36b35c33106bf4cdcfc170725223a93d3a096eaa4495693cf3ab644cfb3b",
+      "model_sha": "5272eb8a73cc34bfb741bb7ab59fca2ea743a7a605d145b2c83157bf00eba401"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps00000_dev51008",
+      "result_sha": "c8699bc33866054bd653b2601f39bd8b5a6da64a4c4878539dc5bd7b72e1a254",
+      "trip_sha": "94130524c04bca1993c4dbdef6be8cc9e07367ff11fec0ed1ea47b9d66565e3e",
+      "model_sha": "5272eb8a73cc34bfb741bb7ab59fca2ea743a7a605d145b2c83157bf00eba401"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps11520_dev51007",
+      "result_sha": "15ac40faee5668bf16f787874824fa1e788e28d8c06d1c76edfdbcd1a13badf1",
+      "trip_sha": "fe85e3ea493de0d5bdcb0b88f12a586bd48d749d9aa4505f0ffff02f0aa701ab",
+      "model_sha": "32814520b4e2bd884e24a88f062f9be58dc183d773c36e10dffcb2ccff41da70"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps11520_dev51008",
+      "result_sha": "d2bc9fe7f6cff365eb41b01f1bd577eea0802de590fd6ca99b83f8c3883c1f6d",
+      "trip_sha": "7b7cce9606b4a71087a6ec2def762f60b642df977ddf69ad595e4e66b129b557",
+      "model_sha": "32814520b4e2bd884e24a88f062f9be58dc183d773c36e10dffcb2ccff41da70"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps23040_dev51007",
+      "result_sha": "3314023652b01e2f8074845f528e82957ab096ad140b68e1795ae478e6e2f9fa",
+      "trip_sha": "829c60902a7a0a98d4e4ac696a32f0f125dddad9bf3c5591deef3886365b8f11",
+      "model_sha": "ae14b61f88310898f5fd07ac3e42f65f22b38357049621f6620d2dbcc643bf5f"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps23040_dev51008",
+      "result_sha": "c9209859d20db84ef5c23189a8fe8387040a602946e987f309095a50ef61796d",
+      "trip_sha": "119d29e7f07ca9047a4b01aaef9b689cca332fb77ee06f642ee3cb927cb3639d",
+      "model_sha": "ae14b61f88310898f5fd07ac3e42f65f22b38357049621f6620d2dbcc643bf5f"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps34560_dev51007",
+      "result_sha": "5a18b6b37afa854dbfea241eaadee1e5924e562c25866db6f274e803d228dcde",
+      "trip_sha": "d2d8993db5f923733e96a43a0278ee3e6ebf212a676612f9587af90c9fe0291d",
+      "model_sha": "da1a9ef5ded2d7f8df5630b8759e06dac135eb9f303c87e855b11065c0ba05e0"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps34560_dev51008",
+      "result_sha": "5f7c52f4e4e86fc67e2866bdef021a4927627bce3f08937838e0d0cf1b8d828d",
+      "trip_sha": "09fd65745fa5c4337729052602983791be626a23814eb586a401939242184128",
+      "model_sha": "da1a9ef5ded2d7f8df5630b8759e06dac135eb9f303c87e855b11065c0ba05e0"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps46080_dev51007",
+      "result_sha": "380c8e2f49ab7c4980051aef65bcbbf65b021575d351f2dc765e590dc7ebac53",
+      "trip_sha": "1b4830f2fe12013b81ef62c440b279d105bc391a59ccadaad2540fed8008aae8",
+      "model_sha": "5f131a248158a72c510c81c5a715b7ba5b714e9474e0007079742542b2c98087"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps46080_dev51008",
+      "result_sha": "8f5fca3c15ec10e8cd1fb098dcb97119782216fb7cd059ce03e458c5de555c40",
+      "trip_sha": "333dd022fb5ee5fb8929b4ab2c64208334450cfbf11c0baa72fed0d3f04e6fc3",
+      "model_sha": "5f131a248158a72c510c81c5a715b7ba5b714e9474e0007079742542b2c98087"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps57600_dev51007",
+      "result_sha": "a15d69596af62cf96242b21b74a204b6b770fe1c68d8be8a5ed4b08ec96e24eb",
+      "trip_sha": "ce35ca3f91f14d569f998b7497c7af1a2f39249cbdbff08083532fb21c6b6685",
+      "model_sha": "5e96eda805480921c8b5db931de2f83866e234183884429e8bd3e85426441a04"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed22_steps57600_dev51008",
+      "result_sha": "171249e70036fcee2c869ecb4985a3b861c5a9bda6ca4e6c09afc57c657b77b9",
+      "trip_sha": "6eb0901897f49d98deaba91ce6ace30952896107f06a081c56a8cfd3214d91d2",
+      "model_sha": "5e96eda805480921c8b5db931de2f83866e234183884429e8bd3e85426441a04"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps00000_dev51007",
+      "result_sha": "518be8f5a673335f245798b3a2bc296164154b3085c14ab560ffc50f676c795e",
+      "trip_sha": "9d8fb3b6a6abb91ec3af4d1505d2c6e942a981144840769ed7aa9a9b0b6745d2",
+      "model_sha": "1e2ffa8c152e6d84f2cf0e3595937a8ae655a26c52d5fad2094d8719b696f84c"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps00000_dev51008",
+      "result_sha": "7a4337c578be3dcc9d9470833b2d021f72367e9983322282730c62c58cf8d378",
+      "trip_sha": "2d623b1c88112973684b8d00f4d0b01ec40c69902ab67ef19ef35d1529463022",
+      "model_sha": "1e2ffa8c152e6d84f2cf0e3595937a8ae655a26c52d5fad2094d8719b696f84c"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps11520_dev51007",
+      "result_sha": "ff2ddd86b5cef3ad56f45637efd9ab07e2c94085033af556f158045ebf0f3d64",
+      "trip_sha": "39f7c6a619d9af761000a757aa15b61441ae3a431cb82557f2d06e2486532bb7",
+      "model_sha": "e7fab1e9f677152258f156a8f7f42f15a37d4e8f66f544fe08a8f3671de2bd14"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps11520_dev51008",
+      "result_sha": "dabcfd14fd7fb8b619c1979c9f7a02a9d78203c37342b6d5d317502324f36583",
+      "trip_sha": "9cd2f47947e0295fdf0d4d6a7ee0cac15d2e2b22e19fd0a028ffb6d3336719eb",
+      "model_sha": "e7fab1e9f677152258f156a8f7f42f15a37d4e8f66f544fe08a8f3671de2bd14"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps23040_dev51007",
+      "result_sha": "6f10119dc4be55b8666c1eaabc8ef0762651584c597b00bdffc608e0d76fb696",
+      "trip_sha": "4bea2c337ba6fee2447e9c1220e7a59840b119416bdf037202402688f658480d",
+      "model_sha": "29aea151972795298e49a9d056c139e3f7d8f6b2fba7d243d3344f88b8a1cd37"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps23040_dev51008",
+      "result_sha": "eace13a2e7d8c64b4745f0c4c9313d8eaa3d2ec31e50d0cac9e789b21a549a0d",
+      "trip_sha": "54f6b7e462147423fe74370043201c7fbd845679af4963c33d69a2537b8c5ff2",
+      "model_sha": "29aea151972795298e49a9d056c139e3f7d8f6b2fba7d243d3344f88b8a1cd37"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps34560_dev51007",
+      "result_sha": "063289ae3d4eb0b702afc5d4aeba14a65184c15f86dfe5f84b20e15f15f3f2d0",
+      "trip_sha": "d0eeadb3ceae02b7a0037bc051a6a490e84af16005a48abdb1d3edd4181b4d62",
+      "model_sha": "611affdaa2a74b1051c419af8debcae2b5ebd1ab1c7515b598bf33bdcfffdc8b"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps34560_dev51008",
+      "result_sha": "5723a5cc9302bcf5f038d1464b8bcaa199f2442b959a9288663f9c118e6e4782",
+      "trip_sha": "382fc81a7a614040a1513ae92208959675881bea1261c9607ccc7cfca3630a50",
+      "model_sha": "611affdaa2a74b1051c419af8debcae2b5ebd1ab1c7515b598bf33bdcfffdc8b"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps46080_dev51007",
+      "result_sha": "c9ae33975d744116fb71af46a2a021b6bdeb87c5a011df6db6b8ae37ad3c444a",
+      "trip_sha": "3a37ce774136748be41b146e988366d5fab3afbfc4f65c44dcb71404328c81ea",
+      "model_sha": "cf760e149e79297b4adef1ee2bda1e1b600e4d6dfaa7e50034d6dfb287a5e29e"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps46080_dev51008",
+      "result_sha": "dd5141ba8f28d4036b2c9df2141c36c354222fcd32fe2ff5bb2fce49341fd87e",
+      "trip_sha": "c8c9d3b1fd11041de7aea7418429d6454eebff1a5fbf7ae19a20227c88d7e032",
+      "model_sha": "cf760e149e79297b4adef1ee2bda1e1b600e4d6dfaa7e50034d6dfb287a5e29e"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps57600_dev51007",
+      "result_sha": "22d08aeecee44799709a76d3bc21fa7acb5d468e967d27fa402ad025e978d682",
+      "trip_sha": "b95d2b1e4487a601f442a926653d81924ae9ec33777abbc057a8d52f2b3f1db0",
+      "model_sha": "bbfee65886e4ad6739c52ce272d2c494c3436aea346b2309d423e4054b3cc8fc"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed33_steps57600_dev51008",
+      "result_sha": "21e3354a912100082583bb0f47b609856ceade55c118b741547162e7243f0928",
+      "trip_sha": "f53fbed4f96013cb66e7615ad29ce87b1136d10d66d353811ad89342b6a1a68a",
+      "model_sha": "bbfee65886e4ad6739c52ce272d2c494c3436aea346b2309d423e4054b3cc8fc"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps00000_dev51007",
+      "result_sha": "cee858becd1e39d37ee4a3d4d3472e85f83e707f83f513bb3f4480fe36c9e1ec",
+      "trip_sha": "c8f9ace98c4b173c7d06155d117ad0001402f727076b4aa89cf204a9a53e1dfe",
+      "model_sha": "7ddebe286effdfebbaf5c41341e2251542187c9f4cea94615ede79e98f848f63"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps00000_dev51008",
+      "result_sha": "d5b3061f69e5367bef918e664344135f842d5d41505e9f8fc8cbc0451597ebe5",
+      "trip_sha": "289145d24bccd1b7682b4fcc48f78e643e9511010571a86cd32eaa5e7dccc6a5",
+      "model_sha": "7ddebe286effdfebbaf5c41341e2251542187c9f4cea94615ede79e98f848f63"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps11520_dev51007",
+      "result_sha": "e54a80891df9298279fcc538bf20c5099cb8427b55d3b4144c98db57a3bdc591",
+      "trip_sha": "efdeb3528f8a31cd5610d3426e483eeb89ef15f79bedf1c95d0947417be4b4ef",
+      "model_sha": "a388c5ee30878d02db8ab62b9571b989e462d4a4f9d9f918fd7377bca37424e2"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps11520_dev51008",
+      "result_sha": "eb1c25daa7b7717f17a407776292e9936a2c8840be81578f081534140c6ed2c5",
+      "trip_sha": "093c6bbbd2f4b26953e32175a2c21d0dc0f49fbf1b24f995e1b99f57d08c5f12",
+      "model_sha": "a388c5ee30878d02db8ab62b9571b989e462d4a4f9d9f918fd7377bca37424e2"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps23040_dev51007",
+      "result_sha": "531537070edd0562ec646b168e5a5c230a1241c9e09063b6bfd6d682e9cee8fa",
+      "trip_sha": "b29b69b5777595b095aa3182d500d083104b0f0b32363b5306aa8e5a1afef330",
+      "model_sha": "15471bc03c78a6f5f1de963be3cff5db286cdb3a73146a4a1531b55c53fef5a7"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps23040_dev51008",
+      "result_sha": "5ee524b305030062940166169b21816bbc0f53d53a84b7f3bcfcb5eb3a15421f",
+      "trip_sha": "858800ab119e479b27a387dc06a58587c834e02a2a44b930ecf6f9711fca3e82",
+      "model_sha": "15471bc03c78a6f5f1de963be3cff5db286cdb3a73146a4a1531b55c53fef5a7"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps34560_dev51007",
+      "result_sha": "303e12270feec6555f04d216c09f5ef58663dacd28c21f215aac0c1df9c548bd",
+      "trip_sha": "f305e4a46f9bc43b3ed02b524ca1d9f2ef351fb5ba6a763b81b247c13f05d626",
+      "model_sha": "0d731a3cf55c7c7b12d4f953769b1997a7b2c79ebc98d7bc47332a496bbab271"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps34560_dev51008",
+      "result_sha": "dbbd9036f93eade25fd9ba6edb30248294a3bd4a17bed399fad6acac55d7b065",
+      "trip_sha": "d16356a8529fe77f9af6f5857fb0f2e8e19bde2add9c223515b4486fe174956e",
+      "model_sha": "0d731a3cf55c7c7b12d4f953769b1997a7b2c79ebc98d7bc47332a496bbab271"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps46080_dev51007",
+      "result_sha": "bc9fef5a7e1abfba7ac96c02ce9bb1d97580e379d192d55ba7573cb696069216",
+      "trip_sha": "9c544e814038fc9205ce427280f50df7a240f65c141068a3d273fc0a0eb06cf0",
+      "model_sha": "e3e3b885a2877a70cda04712d2ebe19a67e2e77fec38180730562f681ff616b7"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps46080_dev51008",
+      "result_sha": "90c6e1598f22f527a3af516054d5d454dc75d0604b45313eafe038cc394277a0",
+      "trip_sha": "bb4b048fec59f2519d197456c53adb02c00e28c4d674431be23ac70decca79fc",
+      "model_sha": "e3e3b885a2877a70cda04712d2ebe19a67e2e77fec38180730562f681ff616b7"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps57600_dev51007",
+      "result_sha": "c469cb4aba02303874037eb19b949a98b524589d08004df39f9f2a41df38272b",
+      "trip_sha": "851cb3b041cd122e347cfb6ae4ae1e49765434e496ec83e5336e6b08fb386e61",
+      "model_sha": "16f249a0847e978bb15c7e32f1d5e796b46ebe688a8175c747608a2cd227af74"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed44_steps57600_dev51008",
+      "result_sha": "04462767660048be547f4272b5a8b73e21cb663ce5fb06325f7bfdd4bb88e95b",
+      "trip_sha": "b0ebf444314ce30f4e0fa95d2d9b91bbd3459c9858f9b156b0b793f8d4376213",
+      "model_sha": "16f249a0847e978bb15c7e32f1d5e796b46ebe688a8175c747608a2cd227af74"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps00000_dev51007",
+      "result_sha": "619ec56c8a1cafda3dc9d11dd482721631844ff8399ae9699d76237c9b8e5029",
+      "trip_sha": "a723e7d7028659f7235dbff9a61bd7141af8f2105fa4e571022082835a0d2baf",
+      "model_sha": "05c12a0998b79ed0ed1fff332042c346526573cd3786f85f7091f0bf2c7f10d2"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps00000_dev51008",
+      "result_sha": "fa371b3a27cf86e9257e68ba69596ccd9081a2fc527e07f13226a7b7ab68a975",
+      "trip_sha": "442ab88eb85a1755779f8146c0744def81810ea3dce0925c3bdbd38333302506",
+      "model_sha": "05c12a0998b79ed0ed1fff332042c346526573cd3786f85f7091f0bf2c7f10d2"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps11520_dev51007",
+      "result_sha": "b442ea63817c78c261ecea82bc28b66260dc83b1bffda63d41748777ba2e1c06",
+      "trip_sha": "d46edb0af17643c75beeb751583534ad5cb712da62b9a5e1b75f1a94014aff86",
+      "model_sha": "5c8cbb78c97d994e78b43136f8641d576111b84f95af67ddc26e02f7284fe4bd"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps11520_dev51008",
+      "result_sha": "45ae54cbd427718194415652bd87b6fef2a441b4852125b9c31b5d070eb5d6a4",
+      "trip_sha": "546d77568e1e9d4ce88c78271a14041a5fe5ef3fb3287cadf30f19bc96f6c0bd",
+      "model_sha": "5c8cbb78c97d994e78b43136f8641d576111b84f95af67ddc26e02f7284fe4bd"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps23040_dev51007",
+      "result_sha": "7fcb7dc2ffdfe1a1e8e54346b180d50703abf1764401c84a288f04ebc64bb1d7",
+      "trip_sha": "4db04fbd5bc10a0f930640606cb6ec4dfabe49f2ccd687c8c7e40b4bc026a41e",
+      "model_sha": "6fd36b6a24cbd1d969ed4406aa0d5c431d0abe9a3071e5fd696aa332e26d9001"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps23040_dev51008",
+      "result_sha": "0d92870deba0819ad00c47f7f68ff90a2898d171c458f4542d273b4c1e7a2b89",
+      "trip_sha": "cf5415edaf530ff868fa85d4f631153db5762936ac327bee16e310fd40252902",
+      "model_sha": "6fd36b6a24cbd1d969ed4406aa0d5c431d0abe9a3071e5fd696aa332e26d9001"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps34560_dev51007",
+      "result_sha": "2eff6b9d7ad7f055d27f54824ef73137cc0ed5f4b5a4ff87a704d4dedeaa505f",
+      "trip_sha": "21915107c15e3c7c421d19f0e7bb9b1ad7f93d4363f72e7884d584fe33e5740f",
+      "model_sha": "4278c3de6051ac62bca5995849b346925f7f32c1ab8f5105875f072abac86316"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps34560_dev51008",
+      "result_sha": "9a7b6d2591003244d71daa709975d9fdd840dd02623b003fef87086a39a61888",
+      "trip_sha": "ffc151590db8db4c2ab761f56220f6dbf81591213891e88323d56fa464da3c05",
+      "model_sha": "4278c3de6051ac62bca5995849b346925f7f32c1ab8f5105875f072abac86316"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps46080_dev51007",
+      "result_sha": "42e9bdf24bc6f3eddb870f0d60554984be5830a9679d408205ea4ed29facc268",
+      "trip_sha": "cca06c4f9d605806c23b4b735389e7b666c13e5c8a87ca030c7eee81c07edefd",
+      "model_sha": "2901cbd61c366f59f80c8bb27aca25fad64f1ba660b4614f774a6f64d26ba503"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps46080_dev51008",
+      "result_sha": "b0d9ae77bb1b865e2fd50fb4480b9549147370027c45f6824e4f098ddbfc0470",
+      "trip_sha": "dd03772b4f423d15a2324dd7d0b956d9e2ae281db8c4022891d747deec5e811d",
+      "model_sha": "2901cbd61c366f59f80c8bb27aca25fad64f1ba660b4614f774a6f64d26ba503"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps57600_dev51007",
+      "result_sha": "39db6f57cee594c78d0c3c6031bd5b11fd67934193889012ff12b1b5aaf58a00",
+      "trip_sha": "265ffe8e765014e1f9575ed8d10a14592612493382a74a922565ce5137f181d6",
+      "model_sha": "e236f060d2afb6827d61d0f8926909655d94accf075c299d14353200585b8f7a"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/v2_training_logging_SUPPLEMENTARY_POSTHOC_v1/evaluation/PPO-QN_seed55_steps57600_dev51008",
+      "result_sha": "fe3093349c919b60395c9017ef55de95f7bb63e2e0a962e9d5188cdeaf5b7bdd",
+      "trip_sha": "16cb99618cf7c5aad5f12394a07ee2ef11756be8f8174a900653bfb8faf056be",
+      "model_sha": "e236f060d2afb6827d61d0f8926909655d94accf075c299d14353200585b8f7a"
+    }
+  ]
+}

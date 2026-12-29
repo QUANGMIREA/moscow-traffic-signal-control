@@ -1,0 +1,24 @@
+{
+  "status": "POST_HOC_VALIDATION_ROUTE_ASSOCIATION_ONLY",
+  "selection_status_unchanged": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT",
+  "selected_beta": null,
+  "validation_demand_seed": 62002,
+  "sumo_seed": 2028,
+  "cohort_size": 1200,
+  "number_of_pairs": 9,
+  "matched_vehicle_rows": 10800,
+  "validation_route_sha256": "aa0eb851d3faa911ee853a5a4ead1448c0300b2629e1e7d1c6c1b6afbd48b2df",
+  "step_5_20l_analysis_sha256": "f0c16af22f132155cb3d9f48bb9dc38f06f630a4b08568756f4362eb7917088a",
+  "input_csv_sha256": {
+    "matched_QP_QPN_validation62002_v1.csv": "2509f5c0f9e1f2eafdd67c9105c9c693d50e039189b7b7b67d48cd09a0e34dd4",
+    "vehicle_outcomes_in_failed_pairs_62002_v1.csv": "5a662094f08b4208288f3bf3e1fb7564697047598d0d4f41a3c431de715e9dc8",
+    "validation_seed62002_scheduled_cohort.csv": "0c0fe308daad5d9d60608afee2996c604716ad4f19497cee34270a7d93cd52ae"
+  },
+  "limitations": [
+    "Planned route-edge associations are not actual trajectories, lane occupancy, or bottlenecks.",
+    "Repeated exposures across policies/seeds and SUMO replica vehicles are not independent samples.",
+    "Post-hoc descriptive only; cannot establish causality or support beta reselection.",
+    "Only validation62002 route XML was opened; held-out test demand and outcomes remain untouched."
+  ],
+  "held_out_test_accessed": false
+}

@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "plan_sha": "ded31d3c5953ff5415976bc252e4ef9b9726362cb5f6903064ba43fb43b766c8",
+  "новых_моделей": 10,
+  "новых_оценок": 900,
+  "архивных_оценок": 100,
+  "outputs": {
+    "factorial_dev_runs.csv": "7f87c98f13f19c3ec353cff7d1857974b11539ca9d4757cb57cf13cd55256451",
+    "factorial_dev_summary.csv": "cc01be18bdbf187696e26824b5ad7632ed8b3636069c3115c700d1e1d12efe6d",
+    "factorial_effects.csv": "c3fe6041a180f9301a35b4f0dc564e84e1ab95f42604250f60d0c2149bc09158",
+    "frozen_final_candidates.json": "17da6c40f66cc5511818e155b5754376861de93afdeb94871e4cbc9c888a440b",
+    "multi_demand_dev_RU.png": "108e9e6d83eeb50f866c4273729b00e7a443f0d7d64613f7a60c8f584fed4ca0",
+    "multi_demand_dev_RU.svg": "d1dd7bd6b8caa2502ac855d125582ef80e4e0d6bc1e3d6841b23cf2943cdd98f",
+    "training_exposure.csv": "561280459f1e920145e70ff57dddd6e14b1c8a6aa369e231159125f212fce270",
+    "training_route_sets.csv": "0ec1b0b03e9027dee2948a9324b0ef4e3ece725947bf6fa57ae2e8b51905a7ce",
+    "training_schedule.csv": "a11bcaacbee91f68402897b0447c5d48b3e8dc1ce7851a9cfb8372fe15c04dd1"
+  }
+}

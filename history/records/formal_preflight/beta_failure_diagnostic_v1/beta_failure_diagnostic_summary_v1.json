@@ -1,0 +1,110 @@
+{
+  "status": "READ_ONLY_DIAGNOSTIC_OF_FROZEN_NO_BETA_ELIGIBLE",
+  "frozen_selection_status": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT",
+  "selected_beta": null,
+  "held_out_test_accessed": false,
+  "sumo_seed_per_validation_demand": 2028,
+  "warning": "DESCRIPTIVE ONLY: do not reselect beta, exclude seed 62002, or compare completed-only waiting across incomplete runs.",
+  "totals": {
+    "runs": 54,
+    "invalid_runs": 10,
+    "sum_teleports": 738,
+    "sum_unfinished_all_demand": 2924
+  },
+  "by_variant_and_beta": [
+    {
+      "beta": "0.03",
+      "variant": "PPO-QP",
+      "valid_runs": 9,
+      "invalid_runs": 0,
+      "runs": 9,
+      "sum_teleports": 0,
+      "sum_unfinished_all_demand": 0,
+      "mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE": 199.5075,
+      "completed_trip_waiting_rankable": true
+    },
+    {
+      "beta": "0.03",
+      "variant": "PPO-QPN",
+      "valid_runs": 6,
+      "invalid_runs": 3,
+      "runs": 9,
+      "sum_teleports": 262,
+      "sum_unfinished_all_demand": 1009,
+      "mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE": 414.0168,
+      "completed_trip_waiting_rankable": false
+    },
+    {
+      "beta": "0.10",
+      "variant": "PPO-QP",
+      "valid_runs": 7,
+      "invalid_runs": 2,
+      "runs": 9,
+      "sum_teleports": 133,
+      "sum_unfinished_all_demand": 571,
+      "mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE": 321.1351,
+      "completed_trip_waiting_rankable": false
+    },
+    {
+      "beta": "0.10",
+      "variant": "PPO-QPN",
+      "valid_runs": 8,
+      "invalid_runs": 1,
+      "runs": 9,
+      "sum_teleports": 67,
+      "sum_unfinished_all_demand": 240,
+      "mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE": 258.8375,
+      "completed_trip_waiting_rankable": false
+    },
+    {
+      "beta": "0.30",
+      "variant": "PPO-QP",
+      "valid_runs": 7,
+      "invalid_runs": 2,
+      "runs": 9,
+      "sum_teleports": 26,
+      "sum_unfinished_all_demand": 12,
+      "mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE": 225.424,
+      "completed_trip_waiting_rankable": false
+    },
+    {
+      "beta": "0.30",
+      "variant": "PPO-QPN",
+      "valid_runs": 7,
+      "invalid_runs": 2,
+      "runs": 9,
+      "sum_teleports": 250,
+      "sum_unfinished_all_demand": 1092,
+      "mean_restricted_scheduled_to_arrival_s_DESCRIPTIVE": 388.6941,
+      "completed_trip_waiting_rankable": false
+    }
+  ],
+  "by_validation_demand": [
+    {
+      "validation_demand_seed": 62001,
+      "runs": 18,
+      "valid_runs": 18,
+      "invalid_runs": 0,
+      "sum_teleports": 0,
+      "sum_unfinished_all_demand": 0
+    },
+    {
+      "validation_demand_seed": 62002,
+      "runs": 18,
+      "valid_runs": 8,
+      "invalid_runs": 10,
+      "sum_teleports": 738,
+      "sum_unfinished_all_demand": 2924
+    },
+    {
+      "validation_demand_seed": 62003,
+      "runs": 18,
+      "valid_runs": 18,
+      "invalid_runs": 0,
+      "sum_teleports": 0,
+      "sum_unfinished_all_demand": 0
+    }
+  ],
+  "paired_runs": 27,
+  "frozen_selection_file_sha256": "2ae1267b209582821ede29afd4b94095cf0feab32b65d8abf674a3e594e74730"
+}

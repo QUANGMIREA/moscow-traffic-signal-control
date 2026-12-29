@@ -1,0 +1,117 @@
+{
+  "comparison_metrics": {
+    "analysis_unit": "five independently generated demand realizations",
+    "censored_metric": "scheduled-to-arrival at 4200: lower bound, NOT waiting",
+    "fleet_size": 1312,
+    "horizon_s": 4200,
+    "rl_waiting_full_gate": "original V2 freeze: only if all 25 RL cases eligible",
+    "route_cohort": 1200,
+    "scheduled_depart_window": "[300,3600)",
+    "success_requires": "all 1312 departed, all 1312 arrived, remaining 0, cohort 1200 arrived, zero SUMO teleports",
+    "sumo_seed": 2028,
+    "tick_s": 5,
+    "waiting_full_baseline_gate": "only if all 5 test demand cases eligible"
+  },
+  "historical_baselines_selected_on_validation_BEFORE_RL_TEST": {
+    "FT_10_10": {
+      "family": "FIXED_TIME",
+      "green0_s": 10,
+      "green2_s": 10
+    },
+    "MP_H0p20": {
+      "family": "SIGNED_PHASE_MP",
+      "hysteresis": 0.2
+    }
+  },
+  "jobs": [
+    {
+      "config_id": "FT_10_10",
+      "run_id": "FT_10_10_test73001",
+      "test_demand_seed": 73001
+    },
+    {
+      "config_id": "FT_10_10",
+      "run_id": "FT_10_10_test73002",
+      "test_demand_seed": 73002
+    },
+    {
+      "config_id": "FT_10_10",
+      "run_id": "FT_10_10_test73003",
+      "test_demand_seed": 73003
+    },
+    {
+      "config_id": "FT_10_10",
+      "run_id": "FT_10_10_test73004",
+      "test_demand_seed": 73004
+    },
+    {
+      "config_id": "FT_10_10",
+      "run_id": "FT_10_10_test73005",
+      "test_demand_seed": 73005
+    },
+    {
+      "config_id": "MP_H0p20",
+      "run_id": "MP_H0p20_test73001",
+      "test_demand_seed": 73001
+    },
+    {
+      "config_id": "MP_H0p20",
+      "run_id": "MP_H0p20_test73002",
+      "test_demand_seed": 73002
+    },
+    {
+      "config_id": "MP_H0p20",
+      "run_id": "MP_H0p20_test73003",
+      "test_demand_seed": 73003
+    },
+    {
+      "config_id": "MP_H0p20",
+      "run_id": "MP_H0p20_test73004",
+      "test_demand_seed": 73004
+    },
+    {
+      "config_id": "MP_H0p20",
+      "run_id": "MP_H0p20_test73005",
+      "test_demand_seed": 73005
+    }
+  ],
+  "no_parameter_tuning_after_test": true,
+  "no_q_learning": true,
+  "provenance": {
+    "declared_test_routes_NOT_OPENED": [
+      {
+        "manifest_sha256": "9b904b9bd3714046cd6e1898d214ab67c66b9241149c61d142ca250fac88bc60",
+        "seed": 73001
+      },
+      {
+        "manifest_sha256": "4213d931db4900bd724604b379015e63393d47d82353cedc90ef673f56046f4e",
+        "seed": 73002
+      },
+      {
+        "manifest_sha256": "46d8e02151fd700c5e5c1646d4dd5eda5b5a464ed6947637bff3a050028e9754",
+        "seed": 73003
+      },
+      {
+        "manifest_sha256": "45bf55d787d3168679b45df052e1206350f98fa6f199e5d3dd34a42a3e142244",
+        "seed": 73004
+      },
+      {
+        "manifest_sha256": "c664d73cc1feef752df6d0efa6bbf7acbbba40bd99b2599f518dbe2d59c90bdc",
+        "seed": 73005
+      }
+    ],
+    "demand_manifest_sha256": "31f938f6f299bc09fa9f2d900594557056b6099aff2eb59840e7c7af93835c45",
+    "historical_selection_sha256": "d5db081e2017204ebf4d8051e874c6bab2709e27f6c30cada1759f25e576684e",
+    "movement_topology_sha256": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "source_sha256": {
+      "baseline_controllers.py": "a0e863d232cf745492fd2fa6c023e041dfd5789f30b28044ab0cf48dc7278e10",
+      "build_policy_independent_cohorts.py": "ca8a1633edd23e5bc423644f102e94617a265e5e5a1683e496e66b39c0d29869",
+      "multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+      "step_5_31_baselines.py": "926988eb57f9ad330657d543dc3c9279fe13aed5d83de678f2fd53e1e555014f",
+      "v2_external_test_freeze.py": "88e935104c418f6051959919f37f33f62a802a4fc2b212bccbb68b61eb3b2898",
+      "v2_external_test_grid.py": "0b3d1c774ee7fe7f629eb2ae8c0c30f748757c88bcb1362cd67cfaa5000e816a"
+    }
+  },
+  "scientific_status": "Retrospective BASELINE completion. RL V2 TEST was seen BEFORE this precommit; do NOT describe as original sealed test.",
+  "status": "SUPPLEMENTARY_POST_HOC_BASELINE_TEST_NO_SELECTION"
+}

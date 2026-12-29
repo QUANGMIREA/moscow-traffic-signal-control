@@ -1,0 +1,47 @@
+{
+  "excluded": true,
+  "split": "development",
+  "serial": true,
+  "results": [
+    {
+      "case": "3TLS_FT_s0_d85001_x2_rep0",
+      "wall_seconds": 12.8078525000019,
+      "bytes": 304932,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/pilot/3TLS_FT_s0_d85001_x2_rep0"
+    },
+    {
+      "case": "3TLS_MP_s0_d85001_x6_rep0",
+      "wall_seconds": 16.07123430003412,
+      "bytes": 915525,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/pilot/3TLS_MP_s0_d85001_x6_rep0"
+    },
+    {
+      "case": "3TLS_A_s11_d85001_x4_rep0",
+      "wall_seconds": 17.967450900003314,
+      "bytes": 607835,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/pilot/3TLS_A_s11_d85001_x4_rep0"
+    },
+    {
+      "case": "3TLS_D_s11_d85001_x6_rep0",
+      "wall_seconds": 23.303102200035937,
+      "bytes": 590824,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/pilot/3TLS_D_s11_d85001_x6_rep0"
+    },
+    {
+      "case": "3TLS_Q-learning-QN_s11_d85001_x3_rep0",
+      "wall_seconds": 16.0688463000115,
+      "bytes": 456794,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/pilot/3TLS_Q-learning-QN_s11_d85001_x3_rep0"
+    },
+    {
+      "case": "3TLS_DQN-QN_s11_d85001_x5_rep0",
+      "wall_seconds": 17.851953300007153,
+      "bytes": 732485,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/pilot/3TLS_DQN-QN_s11_d85001_x5_rep0"
+    }
+  ],
+  "mode": "FULL",
+  "bytes_required_with_headroom": 15543924490,
+  "bytes_free": 220703289344,
+  "estimated_serial_wall_hours": 20.23591879168493
+}

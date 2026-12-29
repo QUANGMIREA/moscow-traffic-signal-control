@@ -1,0 +1,315 @@
+{
+  "report_generated_utc": "2026-10-28T19:35:48.257457+00:00",
+  "report_kind": "READ_ONLY_PREFLIGHT; NOT FINAL PROTOCOL APPROVAL",
+  "software": {
+    "python": "3.11.5",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "sumo": "Eclipse SUMO sumo 1.28.0",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "pettingzoo": "1.27.0",
+    "supersuit": "3.11.0",
+    "torch": "2.15.0",
+    "numpy": "2.4.6"
+  },
+  "file_fingerprints": {
+    "network": {
+      "path": "2026-10-28-02-48-30\\osm.net.xml.gz",
+      "exists": true,
+      "sha256": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a"
+    },
+    "routes_pilot": {
+      "path": "03_SUMO_Network\\validation\\moscow_test_routes.rou.xml",
+      "exists": true,
+      "sha256": "eeacad951495b341f1e451794ab96c3f94b113a80cac2872d2eab58ea1467672"
+    },
+    "signal_program": {
+      "path": "04_Experiments\\multi_agent_design\\multi_tls_smoke.add.xml",
+      "exists": true,
+      "sha256": "71421db37917c20a3f71ba3205f2370d08b2e305e5155be60cd0093a67c4565c"
+    },
+    "environment_source": {
+      "path": "tests\\multi_tls_parallel_env.py",
+      "exists": true,
+      "sha256": "47555c9ebc3f786fd014ae3db7d79b05c1dc7accd4ba7cf2ae7435ee3764c108"
+    },
+    "sb3_seed_wrapper": {
+      "path": "tests\\seeded_sb3_wrapper.py",
+      "exists": true,
+      "sha256": "7dde24ce5eb1be665900d6c052b355e224830949d4cd3694cb090249533c38d4"
+    },
+    "pressure_movements": {
+      "path": "04_Experiments\\multi_agent_design\\pressure_audit\\green_phase_movements.csv",
+      "exists": true,
+      "sha256": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea"
+    },
+    "neighbor_topology": {
+      "path": "04_Experiments\\multi_agent_design\\lane_level_neighbor_audit.csv",
+      "exists": true,
+      "sha256": "423fd56cff0292dece29b7f4725571781d0b88c93f3037a534927fbd582d8f85"
+    }
+  },
+  "signal_program": {
+    "status": "PASS",
+    "agents": {
+      "A2": {
+        "tls": "267758239",
+        "match": true,
+        "states": [
+          "GGGrrrr",
+          "yyyrrrr",
+          "rrrGGGG",
+          "rrryyyy"
+        ]
+      },
+      "A3": {
+        "tls": "267758240",
+        "match": true,
+        "states": [
+          "GGGrrrr",
+          "yyyrrrr",
+          "rrrGGGG",
+          "rrryyyy"
+        ]
+      },
+      "A4": {
+        "tls": "410985382",
+        "match": true,
+        "states": [
+          "GGGrrrr",
+          "Gyyrrrr",
+          "GrrGGGg",
+          "Grryyyy"
+        ]
+      }
+    }
+  },
+  "pressure_movement_audit": {
+    "status": "PASS",
+    "unique_movement_counts": {
+      "A2": 7,
+      "A3": 7,
+      "A4": 7
+    }
+  },
+  "checkpoints": {
+    "PPO-Q": {
+      "path": "04_Experiments\\multi_agent_design\\shared_ppo_q_pilot\\shared_ppo_q_smoke.zip",
+      "exists": true,
+      "expected_observation_dim": 18,
+      "expected_pilot_beta": 0.0,
+      "sha256": "29858d3d65241489a14b49f8012fc1eb3f7437e48bb17ead4f1383d8c8e7c8c6",
+      "metadata_note": "NOT_FOUND; historical training provenance incomplete",
+      "model": {
+        "observation_shape": [
+          18
+        ],
+        "action_n": 2,
+        "n_steps": 256,
+        "batch_size": 64,
+        "n_epochs": 10,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "parameter_count": 10947
+      },
+      "status": "PASS"
+    },
+    "PPO-QN": {
+      "path": "04_Experiments\\multi_agent_design\\shared_ppo_qn_pilot\\shared_ppo_qn_smoke.zip",
+      "exists": true,
+      "expected_observation_dim": 32,
+      "expected_pilot_beta": 0.0,
+      "sha256": "af814a81c6d3a2a9140ba0ad431e96d6d641d8e4edabdd452318e7b5f5664fb6",
+      "training_metadata": {
+        "train_seed": 42,
+        "total_timesteps": 6144,
+        "observation_dim": 32,
+        "include_neighbor_obs": true,
+        "pressure_beta": null
+      },
+      "training_metadata_sha256": "5d9df7e31e48b6bdeef76c1b55a6546d5e36ad9a2ca351952ef6bcb8f8fe172e",
+      "model": {
+        "observation_shape": [
+          32
+        ],
+        "action_n": 2,
+        "n_steps": 256,
+        "batch_size": 64,
+        "n_epochs": 10,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "parameter_count": 12739
+      },
+      "status": "PASS"
+    },
+    "PPO-QP": {
+      "path": "04_Experiments\\multi_agent_design\\shared_ppo_qp_pilot\\shared_ppo_qp_smoke.zip",
+      "exists": true,
+      "expected_observation_dim": 18,
+      "expected_pilot_beta": 0.1,
+      "sha256": "8582213640003a050dd6298077c9e29c313e9d20ab215725430d1821767a08f3",
+      "training_metadata": {
+        "train_seed": 42,
+        "total_timesteps": 6144,
+        "observation_dim": 18,
+        "include_neighbor_obs": false,
+        "pressure_beta": 0.1
+      },
+      "training_metadata_sha256": "1de6fed68416f10655080c4763fc2fa6cc84f0a150b50d7d0d7375a4c197b623",
+      "model": {
+        "observation_shape": [
+          18
+        ],
+        "action_n": 2,
+        "n_steps": 256,
+        "batch_size": 64,
+        "n_epochs": 10,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "parameter_count": 10947
+      },
+      "status": "PASS"
+    },
+    "PPO-QPN": {
+      "path": "04_Experiments\\multi_agent_design\\shared_ppo_qpn_pilot\\shared_ppo_qpn_smoke.zip",
+      "exists": true,
+      "expected_observation_dim": 32,
+      "expected_pilot_beta": 0.1,
+      "sha256": "27246334c74cb8ba2420feae8fe9c089060fb32ea63714946154514536a0cc45",
+      "training_metadata": {
+        "train_seed": 42,
+        "total_timesteps": 6144,
+        "observation_dim": 32,
+        "include_neighbor_obs": true,
+        "pressure_beta": 0.1
+      },
+      "training_metadata_sha256": "98fcb15e63103af9752167b0613bf94854119dea6edb707d77109cee386f3734",
+      "model": {
+        "observation_shape": [
+          32
+        ],
+        "action_n": 2,
+        "n_steps": 256,
+        "batch_size": 64,
+        "n_epochs": 10,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "parameter_count": 12739
+      },
+      "status": "PASS"
+    }
+  },
+  "formal_protocol_blockers": [
+    {
+      "id": "ACTION_VALIDITY",
+      "detail": "Current PPO uses ordinary Discrete(2); rejected early switches and forced max-green switches can mismatch sampled actions and executed actions. Design/verify consistent action-mask or decision semantics before formal training; do not claim already fixed."
+    },
+    {
+      "id": "DEMAND_SPLITS",
+      "detail": "Only one fixed pilot route file is established here. Multiple SUMO random seeds are not independent OD route-demand realizations. Build separately generated, versioned train/validation/test route files."
+    },
+    {
+      "id": "BASELINES",
+      "detail": "KEEP_ONLY and ALWAYS_SWITCH are pilot heuristics, not the protocol's tuned Fixed-Time and signed-phase Max-Pressure controllers."
+    },
+    {
+      "id": "METRIC_WINDOWS_AND_COHORT",
+      "detail": "Pilot measures 0-3600 s and clears to 4200 s; protocol proposes 300 s warm-up and a predeclared vehicle cohort. Freeze observation window, tripinfo inclusion and treatment of unfinished vehicles."
+    },
+    {
+      "id": "LOCAL_OBSERVATION_DEFINITION",
+      "detail": "Current 18D local state is queues + lane mask + phase + green timer + agent ID, whereas protocol v1.1 provisionally lists total/upstream/downstream lane counts. Explicitly reconcile and freeze the local-state definition; ensure neighbor features are genuinely additional information."
+    },
+    {
+      "id": "SCOPE_AND_REWARD_VALIDATION",
+      "detail": "Three TLS control two physical intersections (protocol originally targets 3-5); decide/document scope. Beta=0.1 is pilot-only; validate a common beta for QP and QPN without looking at final test results."
+    }
+  ],
+  "proposed_plan": {
+    "status": "DRAFT_NOT_FROZEN",
+    "stage": "formal_preflight_after_four_variant_pilot",
+    "network_scope": "3 controlled TLS (A2, A3, A4), 2 physical intersections (J3 and J4)",
+    "agents": {
+      "A2": "267758239",
+      "A3": "267758240",
+      "A4": "410985382"
+    },
+    "upstream_neighbors": {
+      "A2": [
+        "A3",
+        "A4"
+      ],
+      "A3": [
+        "A2"
+      ],
+      "A4": [
+        "A3"
+      ]
+    },
+    "variants": {
+      "PPO-Q": {
+        "neighbor": false,
+        "beta": 0.0
+      },
+      "PPO-QN": {
+        "neighbor": true,
+        "beta": 0.0
+      },
+      "PPO-QP": {
+        "neighbor": false,
+        "beta": "VALIDATION_SELECTED"
+      },
+      "PPO-QPN": {
+        "neighbor": true,
+        "beta": "SAME_AS_PPO_QP"
+      }
+    },
+    "time_step_s": 1,
+    "decision_interval_s": 5,
+    "min_green_s": 10,
+    "max_green_s": 30,
+    "pilot_training_timesteps": 6144,
+    "formal_training_timesteps": "TO_BE_BENCHMARKED_AND_FROZEN",
+    "pilot_pressure_beta": 0.1,
+    "candidate_training_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "candidate_validation_demand_ids": [
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "candidate_heldout_test_demand_ids": [
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "pilot_simulation_seeds_ALREADY_USED_FOR_DEVELOPMENT": [
+      123,
+      456,
+      789,
+      2027
+    ],
+    "pilot_model_training_seed_ALREADY_USED_FOR_DEVELOPMENT": 42,
+    "demand_split_warning": "Different SUMO --seed values applied to the SAME route file do NOT constitute distinct OD/turning-route demand realizations. Generate and archive separate route files with checksums before a final study.",
+    "warmup_s": "PENDING_PROTOCOL_ALIGNMENT (v1.1 proposes 300)",
+    "measurement_s": 3600,
+    "clearing_s": 600,
+    "primary_vehicle_cohort": "PENDING_DEFINE_BY_SCHEDULED_DEPARTURE",
+    "primary_metric": "PENDING_PREDECLARE_WITH_NONCOMPLETION_RULE",
+    "baseline_controllers": [
+      "Fixed-Time",
+      "Max-Pressure"
+    ],
+    "seed_lists_are_proposals_not_final_approval": true
+  },
+  "historical_training_source_hash_warning": "Current code checksums are captured now, but historical training-time source checksums were not recorded in all pilot checkpoint metadata. Do not claim that historical source and current source are identical."
+}

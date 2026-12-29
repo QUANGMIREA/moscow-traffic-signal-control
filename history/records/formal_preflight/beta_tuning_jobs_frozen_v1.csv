@@ -1,0 +1,19 @@
+job_id,variant,beta,training_seed,agent_timesteps,command
+ppo_qp_beta0.03_seed11,PPO-QP,0.03,11,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.03 --seed 11
+ppo_qp_beta0.03_seed22,PPO-QP,0.03,22,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.03 --seed 22
+ppo_qp_beta0.03_seed33,PPO-QP,0.03,33,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.03 --seed 33
+ppo_qpn_beta0.03_seed11,PPO-QPN,0.03,11,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.03 --seed 11
+ppo_qpn_beta0.03_seed22,PPO-QPN,0.03,22,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.03 --seed 22
+ppo_qpn_beta0.03_seed33,PPO-QPN,0.03,33,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.03 --seed 33
+ppo_qp_beta0.10_seed11,PPO-QP,0.10,11,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.10 --seed 11
+ppo_qp_beta0.10_seed22,PPO-QP,0.10,22,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.10 --seed 22
+ppo_qp_beta0.10_seed33,PPO-QP,0.10,33,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.10 --seed 33
+ppo_qpn_beta0.10_seed11,PPO-QPN,0.10,11,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.10 --seed 11
+ppo_qpn_beta0.10_seed22,PPO-QPN,0.10,22,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.10 --seed 22
+ppo_qpn_beta0.10_seed33,PPO-QPN,0.10,33,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.10 --seed 33
+ppo_qp_beta0.30_seed11,PPO-QP,0.30,11,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.30 --seed 11
+ppo_qp_beta0.30_seed22,PPO-QP,0.30,22,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.30 --seed 22
+ppo_qp_beta0.30_seed33,PPO-QP,0.30,33,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QP --beta 0.30 --seed 33
+ppo_qpn_beta0.30_seed11,PPO-QPN,0.30,11,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.30 --seed 11
+ppo_qpn_beta0.30_seed22,PPO-QPN,0.30,22,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.30 --seed 22
+ppo_qpn_beta0.30_seed33,PPO-QPN,0.30,33,57600,.\.venv\Scripts\python.exe tests\train_maskable_beta_probe.py --train-one --variant PPO-QPN --beta 0.30 --seed 33

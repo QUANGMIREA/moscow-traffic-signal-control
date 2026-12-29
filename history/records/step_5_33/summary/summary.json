@@ -1,0 +1,97 @@
+{
+  "status": "POSTHOC_DESCRIPTIVE_NOT_CONVERGENCE_PROOF",
+  "plan_sha": "3836bc490b9d9115a9a6993c25cb57f95e3ec9050751320763b65a809a474e1d",
+  "training_rows": 405,
+  "complete_episodes_per_model": 26,
+  "development_runs": 60,
+  "checkpoint_profiles": [
+    {
+      "steps": 0,
+      "runs": 10,
+      "eligible": 9,
+      "mean_lower_bound_s": 259.84569666666664,
+      "sd_lower_bound_s": 183.36076970676615,
+      "teleports_total": 104,
+      "unfinished_total": 417,
+      "mean_normalized_queue": 0.08028153069881463
+    },
+    {
+      "steps": 11520,
+      "runs": 10,
+      "eligible": 9,
+      "mean_lower_bound_s": 244.37344666666667,
+      "sd_lower_bound_s": 153.09800336904758,
+      "teleports_total": 73,
+      "unfinished_total": 361,
+      "mean_normalized_queue": 0.06001500142620224
+    },
+    {
+      "steps": 23040,
+      "runs": 10,
+      "eligible": 10,
+      "mean_lower_bound_s": 194.70753,
+      "sd_lower_bound_s": 2.3628059213413954,
+      "teleports_total": 0,
+      "unfinished_total": 0,
+      "mean_normalized_queue": 0.03739742741600607
+    },
+    {
+      "steps": 34560,
+      "runs": 10,
+      "eligible": 10,
+      "mean_lower_bound_s": 195.19744666666668,
+      "sd_lower_bound_s": 3.6697202756132445,
+      "teleports_total": 0,
+      "unfinished_total": 0,
+      "mean_normalized_queue": 0.03901454182573106
+    },
+    {
+      "steps": 46080,
+      "runs": 10,
+      "eligible": 9,
+      "mean_lower_bound_s": 196.23519666666667,
+      "sd_lower_bound_s": 6.300269684484516,
+      "teleports_total": 2,
+      "unfinished_total": 0,
+      "mean_normalized_queue": 0.03686889622045827
+    },
+    {
+      "steps": 57600,
+      "runs": 10,
+      "eligible": 10,
+      "mean_lower_bound_s": 194.98419666666666,
+      "sd_lower_bound_s": 3.5918875519876012,
+      "teleports_total": 0,
+      "unfinished_total": 0,
+      "mean_normalized_queue": 0.03686020993097959
+    }
+  ],
+  "limitations": [
+    "PPO reruns, not historical V2 trajectories.",
+    "PPO-QN selected retrospectively.",
+    "Development routes were used in V1 history; not independent external validation.",
+    "Only PPO has periodic greedy evaluation; training curves include exploration, not directly comparable convergence rates.",
+    "No held-out route XML opened; no model selection."
+  ],
+  "plots_uncertainty": "SD across training seeds; not confidence intervals.",
+  "file_sha256": {
+    "01_training_reward_RU.png": "7382e9e32243d650726f26cbd4ea8ff72850d8c0847d80663ac6e0697f4e7845",
+    "01_training_reward_RU.svg": "2fa95ac91ba677b7128142b6579211dda830eb752e788899dd989f9ab297846e",
+    "02_training_queue_RU.png": "aa9075d433308d19bd6b65809c8454d1fe00bfcb8a8419a7b0bcc4ecc5a5b1e8",
+    "02_training_queue_RU.svg": "0b4bef8c148100d747bb03c6092f69794a3e16ac736fe536697323d74573565b",
+    "03_ppo_development_performance_RU.png": "4878f6ed7b88e310ac25290e181b7381a92a08c40c0b405fb1f44f452959ede7",
+    "03_ppo_development_performance_RU.svg": "675e72af3a41f43dd78357be3c227727cd755a1557a52a6ef38715a1d9050748",
+    "04_ppo_development_reliability_RU.png": "2c7d8c0a0568c4e0a0f4c6f09a1ec2a8bcfc7af6c1d183aaee3ac87246d06198",
+    "04_ppo_development_reliability_RU.svg": "d8f0586ef8845e27d0a4402fb6dbeeb35803da3bb00dfca313191d42f4d688cf",
+    "05_ppo_losses_RU.png": "29b0cbce06d88dc7c393324e23ac95e2e5d2b155dd5470a1f5fe72ed58e64c0c",
+    "05_ppo_losses_RU.svg": "31d49e71e065bb0a6a77a6e65d6caaaf4099de2a97a547dd0cecef87b48dc02d",
+    "06_dqn_td_loss_RU.png": "bb9b0265e2cf430078a774d9252dbd3c84c19cf48355800f4be03e11e071acc0",
+    "06_dqn_td_loss_RU.svg": "09df49f5470cf5c0177b5529f0d5cbe8a0f1559f441229aacce2607d8f0261db",
+    "ppo_checkpoint_evaluation.csv": "655ab85bc8e7f20545a05171eef4961e2a0ebeb63843ac40f68e561ebb2c5fbf",
+    "ppo_checkpoint_summary.csv": "0bc1cb964a78a0343c1bb30abdcf636cad8236f1f2dac1debc4de4a1e66d1b6f",
+    "ppo_updates_all.csv": "d8d68594e65c86a6d49cf967252f99ef325d2bd32a23de833fa19aa51d64c1a0",
+    "training_all_episodes.csv": "f8feca5e1b557746a847fa2b4d2a86168edde8a78baafc854f08f51f3e689050",
+    "training_episode_summary.csv": "23263c2820561d86a4b91ca1357444656debe5ca6201f07f6c90e32d3fbef400",
+    "training_runtime_descriptive.csv": "c8a8042d9b0c79e017e9f47e4f13ee7ff8108414373a22950d420d56c6ebb4b0"
+  }
+}

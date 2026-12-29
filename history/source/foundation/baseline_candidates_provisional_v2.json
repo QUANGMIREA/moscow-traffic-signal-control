@@ -1,0 +1,639 @@
+{
+  "status": "PROVISIONAL_VALIDATION_SELECTION_NOT_FINAL_TEST",
+  "validation_demand_seeds": [
+    62001,
+    62002,
+    62003
+  ],
+  "sumo_seed": 2028,
+  "demand_scale": 4.0,
+  "episode_end_s": 4200,
+  "measurement_cohort": "ALL_COMPLETED_TRIPS_0_TO_4200_PROVISIONAL",
+  "eligible_if": "1312 arrived and 0 remaining and 0 teleport for EACH validation realization",
+  "selection_rule": "minimum mean waiting time within each eligible family, then mean travel time, then config ID",
+  "fixed_time_search": "adaptive supplementary grid informed by v1 validation failure, not preregistered",
+  "pressure_baseline_type": "signed-phase pressure proxy, not calibrated Max-Pressure",
+  "selected": {
+    "FIXED_TIME": {
+      "config_id": "FT_10_10",
+      "family": "FIXED_TIME",
+      "source_grid": "v2_ft_supplementary",
+      "eligible": true,
+      "green0_s": 10,
+      "green2_s": 10,
+      "hysteresis": null,
+      "mean_waiting_s": 27.702235772357724,
+      "mean_travel_s": 192.19232723577235,
+      "mean_time_loss_s": 72.52353658536585,
+      "min_arrived_4200": 1312,
+      "max_remaining_4200": 0,
+      "teleports_total": 0,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 25.536585365853657,
+          "travel_s": 188.9878048780488,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 32.81707317073171,
+          "travel_s": 201.3780487804878,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 24.753048780487806,
+          "travel_s": 186.2111280487805,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    "SIGNED_PHASE_MP": {
+      "config_id": "MP_H0p20",
+      "family": "SIGNED_PHASE_MP",
+      "source_grid": "v1",
+      "eligible": true,
+      "green0_s": null,
+      "green2_s": null,
+      "hysteresis": 0.2,
+      "mean_waiting_s": 24.551829268292682,
+      "mean_travel_s": 187.37169715447155,
+      "mean_time_loss_s": 67.70635162601626,
+      "min_arrived_4200": 1312,
+      "max_remaining_4200": 0,
+      "teleports_total": 0,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 22.639481707317074,
+          "travel_s": 184.3452743902439,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 27.913871951219512,
+          "travel_s": 194.8574695121951,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 23.102134146341463,
+          "travel_s": 182.9123475609756,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    }
+  },
+  "all_candidates": [
+    {
+      "config_id": "FT_10_10",
+      "family": "FIXED_TIME",
+      "source_grid": "v2_ft_supplementary",
+      "eligible": true,
+      "green0_s": 10,
+      "green2_s": 10,
+      "hysteresis": null,
+      "mean_waiting_s": 27.702235772357724,
+      "mean_travel_s": 192.19232723577235,
+      "mean_time_loss_s": 72.52353658536585,
+      "min_arrived_4200": 1312,
+      "max_remaining_4200": 0,
+      "teleports_total": 0,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 25.536585365853657,
+          "travel_s": 188.9878048780488,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 32.81707317073171,
+          "travel_s": 201.3780487804878,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 24.753048780487806,
+          "travel_s": 186.2111280487805,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_10_15",
+      "family": "FIXED_TIME",
+      "source_grid": "v2_ft_supplementary",
+      "eligible": false,
+      "green0_s": 10,
+      "green2_s": 15,
+      "hysteresis": null,
+      "mean_waiting_s": 140.70944811397533,
+      "mean_travel_s": 311.54603021366097,
+      "mean_time_loss_s": 192.75173089238137,
+      "min_arrived_4200": 949,
+      "max_remaining_4200": 363,
+      "teleports_total": 85,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 29.319359756097562,
+          "travel_s": 194.0342987804878,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 364.03688092729186,
+          "travel_s": 549.9894625922024,
+          "arrived_4200": 949,
+          "teleports_4200": 85
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 28.772103658536587,
+          "travel_s": 190.6143292682927,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_10_20",
+      "family": "FIXED_TIME",
+      "source_grid": "v2_ft_supplementary",
+      "eligible": false,
+      "green0_s": 10,
+      "green2_s": 20,
+      "hysteresis": null,
+      "mean_waiting_s": 99.37358684904416,
+      "mean_travel_s": 263.19184931883103,
+      "mean_time_loss_s": 144.35066199736323,
+      "min_arrived_4200": 740,
+      "max_remaining_4200": 572,
+      "teleports_total": 131,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 32.06935975609756,
+          "travel_s": 196.00838414634146,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 233.1581081081081,
+          "travel_s": 398.90405405405403,
+          "arrived_4200": 740,
+          "teleports_4200": 131
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 32.89329268292683,
+          "travel_s": 194.66310975609755,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_15_10",
+      "family": "FIXED_TIME",
+      "source_grid": "v2_ft_supplementary",
+      "eligible": false,
+      "green0_s": 15,
+      "green2_s": 10,
+      "hysteresis": null,
+      "mean_waiting_s": 158.47812082548194,
+      "mean_travel_s": 327.1958119907641,
+      "mean_time_loss_s": 206.9950064138291,
+      "min_arrived_4200": 919,
+      "max_remaining_4200": 393,
+      "teleports_total": 111,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 26.039634146341463,
+          "travel_s": 189.8330792682927,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 424.30250272034823,
+          "travel_s": 605.8313384113167,
+          "arrived_4200": 919,
+          "teleports_4200": 111
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 25.0922256097561,
+          "travel_s": 185.92301829268294,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_15_15",
+      "family": "FIXED_TIME",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": 15,
+      "green2_s": 15,
+      "hysteresis": null,
+      "mean_waiting_s": 151.06550969355845,
+      "mean_travel_s": 318.6127267041901,
+      "mean_time_loss_s": 198.99335942385864,
+      "min_arrived_4200": 832,
+      "max_remaining_4200": 480,
+      "teleports_total": 111,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 26.61280487804878,
+          "travel_s": 189.6829268292683,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 392.99759615384613,
+          "travel_s": 571.3701923076923,
+          "arrived_4200": 832,
+          "teleports_4200": 110
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 33.58612804878049,
+          "travel_s": 194.78506097560975,
+          "arrived_4200": 1312,
+          "teleports_4200": 1
+        }
+      ]
+    },
+    {
+      "config_id": "FT_15_25",
+      "family": "FIXED_TIME",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": 15,
+      "green2_s": 25,
+      "hysteresis": null,
+      "mean_waiting_s": 179.4707062818229,
+      "mean_travel_s": 346.36009544756644,
+      "mean_time_loss_s": 228.67917839668382,
+      "min_arrived_4200": 899,
+      "max_remaining_4200": 413,
+      "teleports_total": 209,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 28.432164634146343,
+          "travel_s": 191.2903963414634,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 323.78306878306876,
+          "travel_s": 501.8888888888889,
+          "arrived_4200": 945,
+          "teleports_4200": 89
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 186.1968854282536,
+          "travel_s": 345.90100111234705,
+          "arrived_4200": 899,
+          "teleports_4200": 120
+        }
+      ]
+    },
+    {
+      "config_id": "FT_20_10",
+      "family": "FIXED_TIME",
+      "source_grid": "v2_ft_supplementary",
+      "eligible": false,
+      "green0_s": 20,
+      "green2_s": 10,
+      "hysteresis": null,
+      "mean_waiting_s": 130.55941258973994,
+      "mean_travel_s": 294.7450063590548,
+      "mean_time_loss_s": 175.6217663017639,
+      "min_arrived_4200": 684,
+      "max_remaining_4200": 628,
+      "teleports_total": 143,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 26.923018292682926,
+          "travel_s": 189.93064024390245,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 337.6812865497076,
+          "travel_s": 506.76169590643275,
+          "arrived_4200": 684,
+          "teleports_4200": 143
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 27.07393292682927,
+          "travel_s": 187.54268292682926,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_20_20",
+      "family": "FIXED_TIME",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": 20,
+      "green2_s": 20,
+      "hysteresis": null,
+      "mean_waiting_s": 163.37989351360903,
+      "mean_travel_s": 332.8452743902439,
+      "mean_time_loss_s": 212.7200511443973,
+      "min_arrived_4200": 943,
+      "max_remaining_4200": 369,
+      "teleports_total": 97,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 26.055640243902438,
+          "travel_s": 189.67759146341464,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 435.2608695652174,
+          "travel_s": 618.9756097560976,
+          "arrived_4200": 943,
+          "teleports_4200": 97
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 28.823170731707318,
+          "travel_s": 189.8826219512195,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_25_15",
+      "family": "FIXED_TIME",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": 25,
+      "green2_s": 15,
+      "hysteresis": null,
+      "mean_waiting_s": 150.15983993527158,
+      "mean_travel_s": 314.1325161220593,
+      "mean_time_loss_s": 195.3275905589881,
+      "min_arrived_4200": 677,
+      "max_remaining_4200": 635,
+      "teleports_total": 138,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 30.258384146341463,
+          "travel_s": 194.25228658536585,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 390.615952732644,
+          "travel_s": 557.8670605612998,
+          "arrived_4200": 677,
+          "teleports_4200": 138
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 29.60518292682927,
+          "travel_s": 190.2782012195122,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "FT_25_25",
+      "family": "FIXED_TIME",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": 25,
+      "green2_s": 25,
+      "hysteresis": null,
+      "mean_waiting_s": 120.77554580569952,
+      "mean_travel_s": 283.3287326042837,
+      "mean_time_loss_s": 164.6450455656024,
+      "min_arrived_4200": 673,
+      "max_remaining_4200": 639,
+      "teleports_total": 147,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 30.089176829268293,
+          "travel_s": 193.0655487804878,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 303.71916790490343,
+          "travel_s": 467.73848439821694,
+          "arrived_4200": 673,
+          "teleports_4200": 147
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 28.51829268292683,
+          "travel_s": 189.18216463414635,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "MP_H0p00",
+      "family": "SIGNED_PHASE_MP",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": null,
+      "green2_s": null,
+      "hysteresis": 0.0,
+      "mean_waiting_s": 49.1742920745534,
+      "mean_travel_s": 212.48598321442398,
+      "mean_time_loss_s": 93.42263515568828,
+      "min_arrived_4200": 1176,
+      "max_remaining_4200": 136,
+      "teleports_total": 34,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 21.58765243902439,
+          "travel_s": 182.9611280487805,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 102.41921768707483,
+          "travel_s": 270.69727891156464,
+          "arrived_4200": 1176,
+          "teleports_4200": 34
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 23.516006097560975,
+          "travel_s": 183.79954268292684,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "MP_H0p05",
+      "family": "SIGNED_PHASE_MP",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": null,
+      "green2_s": null,
+      "hysteresis": 0.05,
+      "mean_waiting_s": 35.5973069105691,
+      "mean_travel_s": 199.96392276422765,
+      "mean_time_loss_s": 80.28459349593496,
+      "min_arrived_4200": 1312,
+      "max_remaining_4200": 0,
+      "teleports_total": 6,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 22.169969512195124,
+          "travel_s": 184.2637195121951,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 62.422256097560975,
+          "travel_s": 232.73018292682926,
+          "arrived_4200": 1312,
+          "teleports_4200": 6
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 22.19969512195122,
+          "travel_s": 182.89786585365854,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "MP_H0p10",
+      "family": "SIGNED_PHASE_MP",
+      "source_grid": "v1",
+      "eligible": false,
+      "green0_s": null,
+      "green2_s": null,
+      "hysteresis": 0.1,
+      "mean_waiting_s": 142.45258439072543,
+      "mean_travel_s": 313.96088978442845,
+      "mean_time_loss_s": 194.09333294709427,
+      "min_arrived_4200": 1013,
+      "max_remaining_4200": 299,
+      "teleports_total": 84,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 22.68140243902439,
+          "travel_s": 184.51981707317074,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 380.74037512339584,
+          "travel_s": 572.5587364264561,
+          "arrived_4200": 1013,
+          "teleports_4200": 84
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 23.9359756097561,
+          "travel_s": 184.80411585365854,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    },
+    {
+      "config_id": "MP_H0p20",
+      "family": "SIGNED_PHASE_MP",
+      "source_grid": "v1",
+      "eligible": true,
+      "green0_s": null,
+      "green2_s": null,
+      "hysteresis": 0.2,
+      "mean_waiting_s": 24.551829268292682,
+      "mean_travel_s": 187.37169715447155,
+      "mean_time_loss_s": 67.70635162601626,
+      "min_arrived_4200": 1312,
+      "max_remaining_4200": 0,
+      "teleports_total": 0,
+      "seed_results": [
+        {
+          "seed": 62001,
+          "waiting_s": 22.639481707317074,
+          "travel_s": 184.3452743902439,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62002,
+          "waiting_s": 27.913871951219512,
+          "travel_s": 194.8574695121951,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        },
+        {
+          "seed": 62003,
+          "waiting_s": 23.102134146341463,
+          "travel_s": 182.9123475609756,
+          "arrived_4200": 1312,
+          "teleports_4200": 0
+        }
+      ]
+    }
+  ],
+  "inputs_sha256": {
+    "v1": "f26bb3ff7e393516e0df90ba894c48dc0b3ab5640a1d92a10fc53256139f6d01",
+    "v2_ft_supplementary": "12cbc85970b5dba14351caf46151c5fec7e7eb821a4b18d9287b374f032e8586"
+  },
+  "caveats": [
+    "No held-out test route was accessed",
+    "Validation routes synthesized from source route templates, not independent observed OD",
+    "Warm-up and trip cohort are not finalized; revise selections if formal metric definition changes",
+    "Fixed-Time 10/10 was found in an adaptively expanded validation grid",
+    "Both candidates were evaluated using a single SUMO seed 2028 for each route"
+  ]
+}

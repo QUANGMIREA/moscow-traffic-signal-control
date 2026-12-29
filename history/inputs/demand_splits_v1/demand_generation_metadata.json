@@ -1,0 +1,34 @@
+{
+  "version": "pilot-bootstrap-v1",
+  "source_route": "03_SUMO_Network/validation/moscow_test_routes.rou.xml",
+  "source_sha256": "eeacad951495b341f1e451794ab96c3f94b113a80cac2872d2eab58ea1467672",
+  "method": "stratified bootstrap of full vehicle/route templates with replacement",
+  "stratum_seconds": 300.0,
+  "departure_jitter_seconds": 20.0,
+  "vehicles_before_scale": 328,
+  "scale_for_future_sumo_runs": 4.0,
+  "scope": "within-original-OD-distribution synthetic demand variability; not independent OD source",
+  "train_seed_values": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006,
+    51007,
+    51008
+  ],
+  "validation_seed_values": [
+    62001,
+    62002,
+    62003
+  ],
+  "test_seed_values": [
+    73001,
+    73002,
+    73003,
+    73004,
+    73005
+  ],
+  "caution": "Do not select model/beta using test simulations. Keep SUMO simulator seed separate from demand seed."
+}

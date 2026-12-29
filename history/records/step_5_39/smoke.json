@@ -1,0 +1,36 @@
+{
+  "excluded_from_research": true,
+  "cases": [
+    {
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 84001,
+      "scale": 4,
+      "footprint": 3,
+      "arrived": 1312,
+      "departed": 1312,
+      "teleports": 0,
+      "remaining": 0,
+      "fleet": 1312,
+      "cohort_size": 1200,
+      "cohort_completed": 1200,
+      "cohort_completion_pct": 100.0,
+      "all_completion_pct": 100.0,
+      "unfinished": 0,
+      "uninserted": 0,
+      "eligible": true,
+      "lower_bound_s": 191.14186999999998,
+      "waiting_s_IF_ELIGIBLE": 25.27,
+      "travel_s_IF_ELIGIBLE": 185.85083333333333,
+      "timeloss_s_IF_ELIGIBLE": 68.96176666666666,
+      "plan_sha": null,
+      "route_sha": "c114fab63c4af604161877340563259089bb9c099604902bb2b8a75d54558dcb",
+      "model_sha": "36d2d0babf8569562877620f2bd824364237cb71c8bed13642cd0bda234032c4",
+      "tripinfo_sha": "0d1a888fa89de86cfb2a3b3638731fd46ab0f771c875fda7f7948c096542efb9",
+      "mean_normalized_queue": 0.038085083370427826,
+      "arrived_3600": 1241,
+      "decision_ms_per_tick": 0.9810239289003048,
+      "wall_seconds": 18.873120600008406
+    }
+  ]
+}

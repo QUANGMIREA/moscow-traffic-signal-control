@@ -1,0 +1,11 @@
+﻿test_demand_seed,baseline,baseline_eligible,baseline_fleet_completed,baseline_teleports,baseline_waiting_s_IF_ELIGIBLE,baseline_censored_lower_bound_s,rl_variants,rl_training_seeds_per_variant,rl_eligible_runs_on_demand,rl_total_teleports_on_demand,rl_total_fleet_unfinished_on_demand,rl_20_runs_censored_lower_bound_mean_s,statistical_statement
+73001,FT_10_10,True,1312,0,25.605,194.27776333333333,4,5,20,0,0,193.826305,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73001,MP_H0p20,True,1312,0,25.154166666666665,193.36859666666666,4,5,20,0,0,193.826305,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73002,FT_10_10,True,1312,0,39.83166666666666,214.70915666666667,4,5,18,36,141,213.10303166666668,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73002,MP_H0p20,True,1312,0,30.996666666666666,201.43249,4,5,18,36,141,213.10303166666668,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73003,FT_10_10,True,1312,0,26.76,192.07045333333335,4,5,19,17,0,194.04937,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73003,MP_H0p20,True,1312,0,23.210833333333333,185.89462,4,5,19,17,0,194.04937,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73004,FT_10_10,True,1312,0,26.608333333333334,194.73698333333334,4,5,20,0,0,194.88298333333333,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73004,MP_H0p20,True,1312,0,24.295833333333334,190.55115,4,5,20,0,0,194.88298333333333,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73005,FT_10_10,False,1312,5,,225.31265666666667,4,5,17,52,115,213.00149,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.
+73005,MP_H0p20,True,1312,0,25.673333333333332,198.19932333333333,4,5,17,52,115,213.00149,Descriptive only. RL seeds repeat each demand; no waiting ranking if all-run gate fails.

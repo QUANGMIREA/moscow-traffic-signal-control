@@ -1,0 +1,47 @@
+{
+  "status": "POSTHOC_VALIDATION_62002_PHASE_MASK_MECHANISM_DESCRIPTIVE",
+  "beta": 0.03,
+  "train_seed": 11,
+  "validation_seed": 62002,
+  "sumo_seed": 2028,
+  "inputs_verified": {
+    "5.20o_summary_sha256": "bf3e834d7c180d71a300dbbb10c62c8eefc8614ee0e2959416ca2c7bec7ffcec",
+    "5.20n_input_file_sha256": {
+      "temporal_pair_summary.json": "24539a5b5ad2e3eb707188a845f910ff42198777513d8295572219b28872ffad",
+      "PPO-QP\\focus_edges_5sec.csv": "056919ff799032e586087f0259d54d6609c4d69cc63b0b11b2ad05720efda777",
+      "PPO-QP\\lanes_5sec.csv": "de5863271c2c866c061f0bea563dba397fe264e1d61c5837367b71dfdbf33f18",
+      "PPO-QP\\tls_5sec.csv": "29dc4be46e86b4c975d5996c8bfa021090e9c4f0e3cc9f94861e9e1b8b9a9f4b",
+      "PPO-QPN\\focus_edges_5sec.csv": "520771407f519deb71d6e36a427074056af5262a968e06326731e00ef5e28c07",
+      "PPO-QPN\\lanes_5sec.csv": "83acdb3023fdf64077b1ae364b9508f90f28ab35ad55b75e407623eb5b0709ea",
+      "PPO-QPN\\tls_5sec.csv": "d428953dc75b5271bf7a55f22ee6ad607701969573c9d4b37e4cb5419131e0ac",
+      "paired_focus_edges_300s_differences.csv": "f6c71f5badc1eb6266cda426d84a3703060c679b731731a5fb5d26f751dc15c2"
+    }
+  },
+  "first_observed_differences": {
+    "A2": {
+      "first_observed_phase_difference_s": 120,
+      "first_requested_action_difference_s": 120,
+      "first_different_action_when_both_masks_allow_both_s": 120
+    },
+    "A3": {
+      "first_observed_phase_difference_s": 15,
+      "first_requested_action_difference_s": 15,
+      "first_different_action_when_both_masks_allow_both_s": 15
+    },
+    "A4": {
+      "first_observed_phase_difference_s": 55,
+      "first_requested_action_difference_s": 55,
+      "first_different_action_when_both_masks_allow_both_s": 55
+    }
+  },
+  "frozen_beta_selection": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT",
+  "held_out_test_accessed": false,
+  "data_scope": "Only 840 end-of-5s snapshots x 3 controlled TLS, 26 monitored lanes and 8 selected edges.",
+  "interpretation_notes": [
+    "Requested action/mask applies to START of preceding 5s step, whereas phase and queue are sampled at END of step.",
+    "Accepted and forced counters are separate cumulative PhaseManager events, summarized by end-window differences.",
+    "A phase change in two consecutive 5s snapshots cannot resolve all intermediate transitions.",
+    "A policy divergence or queue increase is an association, not a causal explanation.",
+    "The selected 0.03/seed11 pair is retrospective and cannot be used to reselect beta."
+  ]
+}

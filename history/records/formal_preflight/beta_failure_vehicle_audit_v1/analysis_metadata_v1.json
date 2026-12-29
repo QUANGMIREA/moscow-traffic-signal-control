@@ -1,0 +1,23 @@
+{
+  "status": "POST_HOC_DIAGNOSTIC_ONLY_NO_BETA_RESELECTION",
+  "selected_beta": null,
+  "original_selection_status": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT",
+  "validation_demand_seed": 62002,
+  "validation_sumoseed": 2028,
+  "matched_variant_pairs": 9,
+  "failed_validation_runs": 10,
+  "cohort_size_each_run": 1200,
+  "total_all_demand": 1312,
+  "failed_pair_vehicle_records": 10800,
+  "recurrent_unfinished_vehicle_ids": 598,
+  "cohort_csv_sha256": "0c0fe308daad5d9d60608afee2996c604716ad4f19497cee34270a7d93cd52ae",
+  "frozen_selection_sha256": "2ae1267b209582821ede29afd4b94095cf0feab32b65d8abf674a3e594e74730",
+  "analysis_cautions": [
+    "Retrospective, descriptive only; does not establish causality.",
+    "Unfinished records use horizon minus route-scheduled departure as a lower bound, NOT waiting time.",
+    "No spatial link or junction attribution possible from summary and TripInfo alone.",
+    "QP/QPN differences may interact with beta, training seed, and hard-demand scenario.",
+    "Do not exclude validation62002, reselect beta, or view held-out test outcomes."
+  ],
+  "held_out_test_accessed": false
+}

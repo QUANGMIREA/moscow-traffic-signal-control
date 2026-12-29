@@ -1,0 +1,2325 @@
+{
+  "step": 43,
+  "design": "development only, paired 2x2",
+  "candidate": {
+    "family": "ABS",
+    "beta": 0.05,
+    "spillback_weight": 0.0
+  },
+  "schedules": {
+    "11": [
+      {
+        "episode": 0,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 1100001,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 1,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 1100002,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 2,
+        "demand_seed": 51004,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 1100003,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 3,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 1100004,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 4,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 1100005,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 5,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 1100006,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 6,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 1100007,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 7,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 1100008,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 8,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 1100009,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 9,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 1100010,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 10,
+        "demand_seed": 51005,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 1100011,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 11,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 1100012,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 12,
+        "demand_seed": 51001,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 1100013,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 13,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 1100014,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 14,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 1100015,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 15,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 1100016,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 16,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 1100017,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 17,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 1100018,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 18,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 1100019,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 19,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 1100020,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 20,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 1100021,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 21,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 1100022,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 22,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 1100023,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 23,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 1100024,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 24,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 1100025,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 25,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 1100026,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 26,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 1100027,
+        "planned_transitions": 1440
+      }
+    ],
+    "22": [
+      {
+        "episode": 0,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 2200001,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 1,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 2200002,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 2,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 2200003,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 3,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 2200004,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 4,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 2200005,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 5,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 2200006,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 6,
+        "demand_seed": 51004,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 2200007,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 7,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 2200008,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 8,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 2200009,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 9,
+        "demand_seed": 51001,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 2200010,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 10,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 2200011,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 11,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 2200012,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 12,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 2200013,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 13,
+        "demand_seed": 51005,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 2200014,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 14,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 2200015,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 15,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 2200016,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 16,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 2200017,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 17,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 2200018,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 18,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 2200019,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 19,
+        "demand_seed": 51001,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 2200020,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 20,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 2200021,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 21,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 2200022,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 22,
+        "demand_seed": 51005,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 2200023,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 23,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 2200024,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 24,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 2200025,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 25,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 2200026,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 26,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 2200027,
+        "planned_transitions": 1440
+      }
+    ],
+    "33": [
+      {
+        "episode": 0,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 3300001,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 1,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 3300002,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 2,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 3300003,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 3,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 3300004,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 4,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 3300005,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 5,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 3300006,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 6,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 3300007,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 7,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 3300008,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 8,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 3300009,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 9,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 3300010,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 10,
+        "demand_seed": 51001,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 3300011,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 11,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 3300012,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 12,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 3300013,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 13,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 3300014,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 14,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 3300015,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 15,
+        "demand_seed": 51005,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 3300016,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 16,
+        "demand_seed": 51004,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 3300017,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 17,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 3300018,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 18,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 3300019,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 19,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 3300020,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 20,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 3300021,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 21,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 3300022,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 22,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 3300023,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 23,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 3300024,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 24,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 3300025,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 25,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 3300026,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 26,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 3300027,
+        "planned_transitions": 1440
+      }
+    ],
+    "44": [
+      {
+        "episode": 0,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 4400001,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 1,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 4400002,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 2,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 4400003,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 3,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 4400004,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 4,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 4400005,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 5,
+        "demand_seed": 51005,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 4400006,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 6,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 4400007,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 7,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 4400008,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 8,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 4400009,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 9,
+        "demand_seed": 51004,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 4400010,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 10,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 4400011,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 11,
+        "demand_seed": 51001,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 4400012,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 12,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 4400013,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 13,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 4400014,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 14,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 4400015,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 15,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 4400016,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 16,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 4400017,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 17,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 4400018,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 18,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 4400019,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 19,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 4400020,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 20,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 4400021,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 21,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 4400022,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 22,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 4400023,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 23,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 4400024,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 24,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 4400025,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 25,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 4400026,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 26,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 4400027,
+        "planned_transitions": 1440
+      }
+    ],
+    "55": [
+      {
+        "episode": 0,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 5500001,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 1,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 5500002,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 2,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 5500003,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 3,
+        "demand_seed": 51003,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 5500004,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 4,
+        "demand_seed": 51006,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 5500005,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 5,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 5500006,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 6,
+        "demand_seed": 51002,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 5500007,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 7,
+        "demand_seed": 51001,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 5500008,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 8,
+        "demand_seed": 51002,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 5500009,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 9,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 5500010,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 10,
+        "demand_seed": 51005,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 5500011,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 11,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 5500012,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 12,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 5500013,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 13,
+        "demand_seed": 51004,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 5500014,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 14,
+        "demand_seed": 51002,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+        "route_sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+        "sumo_seed": 5500015,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 15,
+        "demand_seed": 51004,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 5500016,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 16,
+        "demand_seed": 51005,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 5500017,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 17,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 5500018,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 18,
+        "demand_seed": 51001,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 5500019,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 19,
+        "demand_seed": 51006,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 5500020,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 20,
+        "demand_seed": 51006,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+        "route_sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+        "sumo_seed": 5500021,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 21,
+        "demand_seed": 51003,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 5500022,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 22,
+        "demand_seed": 51004,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 5500023,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 23,
+        "demand_seed": 51001,
+        "scale": 4,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+        "route_sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+        "sumo_seed": 5500024,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 24,
+        "demand_seed": 51003,
+        "scale": 6,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+        "route_sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+        "sumo_seed": 5500025,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 25,
+        "demand_seed": 51005,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+        "route_sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+        "sumo_seed": 5500026,
+        "planned_transitions": 2160
+      },
+      {
+        "episode": 26,
+        "demand_seed": 51004,
+        "scale": 2,
+        "route": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+        "route_sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+        "sumo_seed": 5500027,
+        "planned_transitions": 1440
+      }
+    ]
+  },
+  "route_sets": [
+    {
+      "demand_seed": 51001,
+      "scale": 2,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+      "sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "planned_vehicles": 656,
+      "cohort": 600
+    },
+    {
+      "demand_seed": 51001,
+      "scale": 4,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+      "sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "planned_vehicles": 1312,
+      "cohort": 1200
+    },
+    {
+      "demand_seed": 51001,
+      "scale": 6,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml",
+      "sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "planned_vehicles": 1968,
+      "cohort": 1800
+    },
+    {
+      "demand_seed": 51002,
+      "scale": 2,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+      "sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "planned_vehicles": 656,
+      "cohort": 600
+    },
+    {
+      "demand_seed": 51002,
+      "scale": 4,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+      "sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "planned_vehicles": 1312,
+      "cohort": 1200
+    },
+    {
+      "demand_seed": 51002,
+      "scale": 6,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml",
+      "sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "planned_vehicles": 1968,
+      "cohort": 1800
+    },
+    {
+      "demand_seed": 51003,
+      "scale": 2,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+      "sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "planned_vehicles": 656,
+      "cohort": 600
+    },
+    {
+      "demand_seed": 51003,
+      "scale": 4,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+      "sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "planned_vehicles": 1312,
+      "cohort": 1200
+    },
+    {
+      "demand_seed": 51003,
+      "scale": 6,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml",
+      "sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "planned_vehicles": 1968,
+      "cohort": 1800
+    },
+    {
+      "demand_seed": 51004,
+      "scale": 2,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+      "sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "planned_vehicles": 656,
+      "cohort": 600
+    },
+    {
+      "demand_seed": 51004,
+      "scale": 4,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+      "sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "planned_vehicles": 1312,
+      "cohort": 1200
+    },
+    {
+      "demand_seed": 51004,
+      "scale": 6,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml",
+      "sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "planned_vehicles": 1968,
+      "cohort": 1800
+    },
+    {
+      "demand_seed": 51005,
+      "scale": 2,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+      "sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "planned_vehicles": 656,
+      "cohort": 600
+    },
+    {
+      "demand_seed": 51005,
+      "scale": 4,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+      "sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "planned_vehicles": 1312,
+      "cohort": 1200
+    },
+    {
+      "demand_seed": 51005,
+      "scale": 6,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml",
+      "sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "planned_vehicles": 1968,
+      "cohort": 1800
+    },
+    {
+      "demand_seed": 51006,
+      "scale": 2,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+      "sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "planned_vehicles": 656,
+      "cohort": 600
+    },
+    {
+      "demand_seed": 51006,
+      "scale": 4,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+      "sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "planned_vehicles": 1312,
+      "cohort": 1200
+    },
+    {
+      "demand_seed": 51006,
+      "scale": 6,
+      "source": "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml",
+      "sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "planned_vehicles": 1968,
+      "cohort": 1800
+    }
+  ],
+  "expected_models": 10,
+  "expected_new_evals": 900,
+  "reused": [
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85001",
+      "result_sha": "2e1658e46e0e4d67c64412925e4ff05def085272161dc4b200ff8a679bd6e735",
+      "trip_sha": "e878d91633b50f4009f802e63515a58e9a598ca687055989393b7c31fb7bf524",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85002",
+      "result_sha": "08e6a4d5b8c3c577a7132a6c7c758686996a8895fe887ee5033ebf0edd9d4df8",
+      "trip_sha": "931236ad05e9359f045be9e385abeedb539721da003114010e6f4356a9f659bc",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85003",
+      "result_sha": "1e7df7191051e31477e7f0f5deb4d908cb69ec536e76ce071062cbec01f7ef4c",
+      "trip_sha": "69d8cdb266ec18f3261f6258d17d0146fb26a092d5aee401091cf9a2c96bf777",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85004",
+      "result_sha": "4fdc23c3b6a9a8f02b31525dc8a87479ce742ffccb01dcd2a1a5deb7b43ead9d",
+      "trip_sha": "e60ba55debea36f22a9f18d93618716679543dd0a6e289709ef1d4cc786cf03e",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85005",
+      "result_sha": "717adfcb6eae7201f375d8d533b9b9fdf805c6eda027d1ca10e575760804e52b",
+      "trip_sha": "f0c2f1c0f4c40db9ca0af29341a4b807d116738857e32145b9e0adfec18cdcd1",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85006",
+      "result_sha": "0d617bdf6218b4413af0ad2b3b03cf870d94d48f1e552aeaf1a2ad7097d2b518",
+      "trip_sha": "44a1cc1d87ec460d938c611fe3124ba103fc7b028963a7711c162490deb26cfa",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85007",
+      "result_sha": "1b5261c0e3f6700c173f1d868a7b77609aeff464d7132f7ffd0a22ac0c9fac08",
+      "trip_sha": "50ac127795b579317610f83c20ad509bb26c5ed818a6a07f27c9f4a2b4e7e8b3",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85008",
+      "result_sha": "15413082932d46adb799f72f37535808629045c86db9916288c562d40f68894e",
+      "trip_sha": "04106c7074dd17055435abee5909294283c239b0a66615138b3ef06c3ca83842",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85009",
+      "result_sha": "30c9f6470eaf6778b2e0aeaf89fb0a5a219c42fa51bd38e0c9eb20ed8e122a33",
+      "trip_sha": "641063c81906e2da91c446d51cc3da063474498da219be0c218daa609e61e4dc",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 11,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s11_d85010",
+      "result_sha": "afd3b11d7c811af27df6e4d33ba2c6202f9b8b03dcb843f98989b8425c1228e4",
+      "trip_sha": "1102744d32ca93ad489bf64e65418b8773e5b7f9691b24c0cfcb3f4e71872e82",
+      "model_sha": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85001",
+      "result_sha": "ead653deeb5d4c9b3a2bfc7217b39ecfd412af76d5eee19c09554f0eff8c6ab6",
+      "trip_sha": "2ff333eb6c447f301fb12a8de47603d83d1fcf2a94a8415e1e3b7c3d520f0ce6",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85002",
+      "result_sha": "6b34b2372d8b21ee2ae2f78df6072ba95bb6701c3ce6c64df119fd1eafe33a48",
+      "trip_sha": "1a4772829c8a7a0901255fb0bb74d09f23099f9f520e0f30494fd4a01d5f80d4",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85003",
+      "result_sha": "f7f16130c9f5193544cca1e163cebb17e346d9801192a789f38092dd9ba8a2c7",
+      "trip_sha": "db61cc92c9608fdcceb3b4aa3d826b52e10d37e06301640535aadf86d0050f45",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85004",
+      "result_sha": "5aafdf5e55d84971ae23abab1a5380701a13b3ee21e75b830985d2c138706db3",
+      "trip_sha": "1136e8b416545e2822d2751c257da5d8a2eaa5f54ec793c5161db545c44096d8",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85005",
+      "result_sha": "abe5122091bbe808f5469c03950a9e99f9db26a7741cc419c55e3e30bd8c153a",
+      "trip_sha": "7a4215e5d07953271b0a08a549462dc977f80c4fa82397e223943fe099df64c0",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85006",
+      "result_sha": "8adc5ee25034bd4c263d0a8ce9f24680cee172ee6e72800137913e8ecd439684",
+      "trip_sha": "f3b5c29a82f53a1d166e9dc5323995f9cbcc4de88715a3b269bcf12d717340c3",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85007",
+      "result_sha": "9bab7e90ebfb84234a80419a7a26cb07c2298d9ea40ada9cf13ab1289fd149c7",
+      "trip_sha": "41ba620331a37ca3859b569fad314752e6132b6eca3273e18dae041408f0ccbd",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85008",
+      "result_sha": "6016c5f42fcc46371ba88cc2045abfa007726967e9a87b948ef873e455ac1a54",
+      "trip_sha": "e3594f8a9bd1ced24022ea7e075abb321601d01653e7bc9f8603231788b69ae2",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85009",
+      "result_sha": "19d3aa0a25c1cf9b68dcf1cb1135deab3104113c1d454c2e560b7fa485244593",
+      "trip_sha": "c76c5fa3e132590aa27c1f0e8cb798f16f256e8d89e11eb80e6fe7a748594454",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 22,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s22_d85010",
+      "result_sha": "a1e917bfa60e93e8a5767ccc546ad8e4ea790c1fad652878717a0a33df2deb3f",
+      "trip_sha": "af903eab26d7758bea64f6cf9c25298cace2317c710eb753baa3a593f83e4fac",
+      "model_sha": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85001",
+      "result_sha": "ce900e6e130cf3467b21fd8f7e56142da34c868f0f658e1ac09804e59e133779",
+      "trip_sha": "f7f79902b7a6060d286aab277fd634b42e237fd087a10bf4362f735ebe84b24e",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85002",
+      "result_sha": "f56d3cd1eee609fdc0b416509d1d6b1656b717fd20cf2de3a3ec559fbae2965f",
+      "trip_sha": "453d1a5387070284d45dc3cfdbfde73cf5da3c05b6a9badb17e7d2e7c877ad17",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85003",
+      "result_sha": "542db758df7457c818cef41b4e9402813e620b8ca625b846b2fea602f0e92b30",
+      "trip_sha": "9be886f7b04d15d9d5ac0253c909e5be39d446255ae5ea7b6325812a06a521be",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85004",
+      "result_sha": "218960f0f254e9cb6fbdc2f6823cfd13b27b62d6e3e2c7bb10ffb0238bcbdac2",
+      "trip_sha": "3a39a82db99218ac1ca15d409eb3d70b46bccbfd3bf674d231a9373d4d896962",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85005",
+      "result_sha": "906eb64722f74a4ca1f5b066f8667baa649ea2cd87de68bf0cfd510543ab45a1",
+      "trip_sha": "5f323582d9dabbf580e28dbf586de517679b131bfc945a928f3f8159b2ec1fbe",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85006",
+      "result_sha": "6a8990db09f22ed88cb0092988139397fdc996bde01addc0944401b05dbffd5e",
+      "trip_sha": "575fe7e1a71d58362e8f3180f714ad0fedaf11487e8243c76cefaabc29e31258",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85007",
+      "result_sha": "82848449e26191df2ab45d6364315456f44895867aa31f0d32c8da55e7c43c47",
+      "trip_sha": "294d5c117b4c327dfc520d8bee2126eaf6ad611190e6960731a03e952aeea495",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85008",
+      "result_sha": "9536c8e7c6d4bfdb40f119295b7e4ec0b1411a5f50a699be1a2acd22eaf809f3",
+      "trip_sha": "6cdedd66790db8a9513e57a1c5280310e0c3839dc65a71d9238f4e3982f54435",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85009",
+      "result_sha": "b63200c6de079edbcd5485152f51d04baa4e9429bb8589d3f8e173c5a42764f1",
+      "trip_sha": "23d7f69c7dcc79cb5155bb813eecee7176b27e7b90f823155fcf2daa26c66b4f",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 33,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s33_d85010",
+      "result_sha": "510b14fb89b7509312e5a90a56058270f4dc49140c19b4af323719d94ea9d664",
+      "trip_sha": "e6e89a02f632a90f3ecbad76d51deef5a0dc3a3a46a8e8672c0e47bc08632003",
+      "model_sha": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85001",
+      "result_sha": "25a2efb6eeb47698ee6d162032d5c6519329f48995801b225e05a33c78c28641",
+      "trip_sha": "837e110ccf4d0e7562b1b63b834027efe9753d62df3591dbcc14066807d02938",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85002",
+      "result_sha": "77ab2417331c5e0fc5f5aee49c42371301a9238527d0ed7b6ff7b21ceafe2bbd",
+      "trip_sha": "b769a24ee8c6af1ea1e6942642692a5d92cfab092da629822c4991d75dbf045f",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85003",
+      "result_sha": "0595cd5119fad88700785ae6e381eeacfb5184245727387a89e320517bc562e8",
+      "trip_sha": "21b1418bd47e1d4ae643134de2452e6cd73a6ca9cf74f0e9b79d2997d014826f",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85004",
+      "result_sha": "aa7891205a29b5670f93808275719f75673c55aa86f1f242571ac5c23e50c665",
+      "trip_sha": "a4c37e5aac7f01f25a6ff197b2145b3a1efbf314ee763241b138521eb95746c3",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85005",
+      "result_sha": "17959d7544ab43269584ec64b0a933789866e5cb5e2ec58dbec145eb6c09bf69",
+      "trip_sha": "75013d39887d5ce64bfa4e98c8c535094605bc746520b02976568138cb1698fb",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85006",
+      "result_sha": "e64443ecceef03ffa6f323b08c634abc936cad4197409df58678f04eef468076",
+      "trip_sha": "dd02c547c0f029c5f64e96fc0c7054b11380cd63ad851718cfb3c0c73cfe54be",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85007",
+      "result_sha": "d03d1f564f704cdfc783f576e72893a114d11ea087cc37958d5e45cde401e089",
+      "trip_sha": "361fb094f98736aa3434862ec4bec4f919c342d5a5e08c493376eb80e4b363c9",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85008",
+      "result_sha": "a794451b39fdbce7bb2ba9f53bc72bd8544eb2b126b07333ba2a1cd96d0eaadb",
+      "trip_sha": "e37ace9c23d7912b1c38c220af4e96ca85d4ab49408b22a26ee9ac4c40045a67",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85009",
+      "result_sha": "0b328211ceb7ed30c43c10dd63852e217d9139de5445fa6c620b45941a02cf23",
+      "trip_sha": "7cdc0fad31b54f6305e25e45264aa924b3ed623f7e9b9e11a89c7e3a37858b8f",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 44,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s44_d85010",
+      "result_sha": "142268c6b8de9bbe118814cefec01260ee1a2f4eb81890001b451fea23ac0f7c",
+      "trip_sha": "ea917477cbde37a75de6d6ef7149c7d7358eb8c59de3546c01199f54fa305b68",
+      "model_sha": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85001",
+      "result_sha": "80df32591590f2d23bf8a0a0fe326ab883aff532d1021c0e77aa449a64dd3ff3",
+      "trip_sha": "631ec1ecdbbe6a2b2f7dd34786f4e3a7392c1fece9d5be5153242d7525829c23",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85002",
+      "result_sha": "085ae6c5a04b6dcb485ed4abc268fddca27ff429564d9dab0369a1496727f21d",
+      "trip_sha": "0d785fb47f37637d0b5112513e14a82015691b06cf5939a1856a7753b6c81a39",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85003",
+      "result_sha": "029ecf66d0cae38856b0d081577c1fe6dec512a2abd1894da50e0969af0e0cd0",
+      "trip_sha": "6e9842ab7a09b2b2af7ecf5d4a49d0516fce347b667a753889cbce1a744fef82",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85004",
+      "result_sha": "403c6b1abc9e3db4fc7df733ec16b3d0a3337ad9c7222a33420846fe3fb1d2bb",
+      "trip_sha": "6d2508739791e21de37b1561e063c1dafbdb06c2a6e87e65fc57e2a87e1701f0",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85005",
+      "result_sha": "ab96eab3955fb1be502ce28265d2087585f56540e0a656216df8bb20d0a69ca6",
+      "trip_sha": "68cf41f2361ee5d17b93b118dece2eb8f10eb406fcfe3a18f686eaea12d5b1ae",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85006",
+      "result_sha": "bf0426ad7f80329c1c59bd135aff29332e55ec96adb9a9b0472c330e34b14a51",
+      "trip_sha": "ff6311945f51dd879f084dcf98fa2ed8d4b28aba955104c00abccdc8c0f83a28",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85007",
+      "result_sha": "b5fb054c4951c00523c15ce70f4c7a8e4a345fc72175c52bed306c284e5673dd",
+      "trip_sha": "905c62a9f281ede18bfd57198e51399854563c4d81ac2649831b3af438dbf194",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85008",
+      "result_sha": "a2be7378c2207b47a0cd0a98265053e70e569ee54c84c237d5ca8dd5a0221dfb",
+      "trip_sha": "4a479b3897787fd0acb3d3e51ec9a9fe37db483bb7ba2e85d08eb8d345895273",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85009",
+      "result_sha": "93992033cd171ad39ae23d287d66c3b1deff33142dc45cd054f236966940ed20",
+      "trip_sha": "51fe9949f5694c7b7cbfff8cc168efd883c0c6b8db421ee0f34d27075aa98464",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "A",
+      "seed": 55,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/signed_b0.00_l0.00_s55_d85010",
+      "result_sha": "b81f72dbaee2192b54e0986ae8be986c2ffda2cd232313bb093b208cecc586cd",
+      "trip_sha": "e746b6a117d6eac45d847dd416e1c7c7979464e11842cd4222c292761d497df6",
+      "model_sha": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85001",
+      "result_sha": "a3bcfbd442a4fdf2bec48ac7ff6cb4604e226a0e842aea8dbd6310c10752cd85",
+      "trip_sha": "c9bdc419043c5357390a67ebab6f28b52f86bd329ddfb62aaa461ee604d4f795",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85002",
+      "result_sha": "f158e097d15ccee658c4176486fc32fdf18988b2d752ef7d71a4b1cb078ac2f1",
+      "trip_sha": "89e0fd681f5731ad840145cfbbd4448e5fb5e08101a9b5461525efeedcc81eb1",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85003",
+      "result_sha": "a8fdf6f1c3dd5b5adaed4c887b99658b3ceb7da72af285d1fb3fbe864d92b1fe",
+      "trip_sha": "5c3409c72c2738051450d8dbf12b0cb78221b11c27f96c78d7490debd486612f",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85004",
+      "result_sha": "b6b4dd784c5b553a2e54575d35185966223c84da7fc3ffc01ac869cf94fb6a9a",
+      "trip_sha": "032366cdf3e1979a6114a6a1a440e6dd10b8c3ca7fdd9b632ead98cd8d802cab",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85005",
+      "result_sha": "74620a168bdf5a577c7f3c2d3a456c11135c2c30097d2728eb42f9a239ea36bd",
+      "trip_sha": "dc225a54aa6cda5ea6eca6d7aad7be756d62c1e22703e81158e98f0b437d18e9",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85006",
+      "result_sha": "b2099f3ccf7dc92fa951fa2d1e142c9a49c26091cc0759a3c6d7c871417c925f",
+      "trip_sha": "332f292857f84c53e50cf51bfa073c8a38c4e70f0dd4008b839004f0e3e96f83",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85007",
+      "result_sha": "0bd7527c6206a1a7a0941c521feb6ed77a7f23d75f5c844f25775ae904da4fed",
+      "trip_sha": "7ae2cd2866a5dad0245002404c59f2d7f1adab0d352d8b90db5b8a6f0921dfb4",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85008",
+      "result_sha": "04f41ed83d867003efc8c6622d9916592a4b19701b5f48d498b300a9311ad624",
+      "trip_sha": "1bc32a46003ae62979d019acc8bf91eeaafcd19c8b394b68741bfa806b00fdb8",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85009",
+      "result_sha": "99829880dab39814f50789212329a8f1015e80af1600902fb812046964c70baf",
+      "trip_sha": "be97d2751321dc105a4a758ceb3e7d5312c07e9ae5e1497753ecb73fa046af34",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 11,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s11_d85010",
+      "result_sha": "734966dea19526ce10dab77fde2260070bbfa79aa8afdaecc52da589cd1bfeae",
+      "trip_sha": "8c850afeb884c63c247a15a49d8b4b33eaa14607c081ae3f8febf9db41fb1b7f",
+      "model_sha": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85001",
+      "result_sha": "d25855b53628bbcae58543d7e88fa89aeca791024c5af2aa2ed2512140b914d3",
+      "trip_sha": "513d7e83c185569dddbaac32776eabc8a2783ba04adfb1e2b9b4948c37a3104e",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85002",
+      "result_sha": "4e4642a8266e269f811c44cf11d9b447411f7d8bf71b6c3942337b4707fcff0d",
+      "trip_sha": "a089ce7a803670cd1fde4c46e6c459eb42597bb0b83f64d789cb57e9a6bf93e9",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85003",
+      "result_sha": "a9561569dcdf36b1992110373dde5ad96e3c6bc77bf40558cec97c5cb9223001",
+      "trip_sha": "ac48ad7f52edc56648a02844b0ace9a43617ab342b932742b0f290f26168b2ce",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85004",
+      "result_sha": "98fe4a8d8d0155ff9930ea2752564046cc244df1526b3fb31fead62c039f3dbc",
+      "trip_sha": "e09a669a1c0761218bf5857d2481b800bf76c366214f8aab5f3347a85d9cd3a0",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85005",
+      "result_sha": "5c792928a00064b6bafa97546034c8eba6347f04d25822a8317c86eb12edaab0",
+      "trip_sha": "8653185f7d983c64e6df88e866a5dd83a6a4fc07928ed2e3b8a407a1e254a744",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85006",
+      "result_sha": "6a53ea25179bc5e9b2f1052ea3e85910f4af79b7abc41a240f477367e20b6ed0",
+      "trip_sha": "f60c77b202ed4c31ae4f47fb049243af7a251aaa15d801b55d4f27fc4cb8bbad",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85007",
+      "result_sha": "95b026e13c0a279f06b3684bdecd33962eb207215d1fc6d49fdcdabf1bc9825b",
+      "trip_sha": "b6647211a15f93a4b50fd5a67fc3aa0197f998ecc11ec92e1e384e7de48153fc",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85008",
+      "result_sha": "54fe8314835b9654274393bfa3256176f2c1a8b35d292fc50cbfa27c21c14ea3",
+      "trip_sha": "f785ff15982469ece32cc0cb76bfaa6f34c6af2c123d0313614a4644727ddddf",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85009",
+      "result_sha": "466d69f216b8f05cc2b4527432b542e0704cf8dc0511fe0148c42451ec46fc88",
+      "trip_sha": "a7a1db1e13fa4defb9c59a8a368cf9f01a791f7401f97f45a06fd390ae138a0f",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 22,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s22_d85010",
+      "result_sha": "063a7296e549dc845bc934d7343c25ada7d98a8f204c522e6ddaf1316c934fb7",
+      "trip_sha": "f9ee32c3968d37fe70aff9f70f236fd1734e01e71f7a1dc7d893b8bb9c0c06b6",
+      "model_sha": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85001",
+      "result_sha": "2e077791f34d4d053a3ca5dd4b7cc88cbb01e3fb37859eb7d5cddae02e854818",
+      "trip_sha": "39c3789c90ad31dd34e37b2516e7579516fc363bde984b6bd09ae7dbf2a749da",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85002",
+      "result_sha": "16c5c9dc6db0e43a0e5b14d1b096a960c510a279b1e6b4b1e27bfa28a2ad124a",
+      "trip_sha": "cec66a9a2fb18a1057904061fa6a8abb714b1bb0fb707e65da997f1cd63e65c9",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85003",
+      "result_sha": "53d0bdc512414c835f7d9c0991181a222d72e64a62c8f6febce8d5f4a647a2d3",
+      "trip_sha": "d2ef532e197702c4498167e7cd16f00a4115935d182ec1f0b0d6b18ff475718c",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85004",
+      "result_sha": "78ab7055e78aebd486a4af474e8572a5acfb3b0085882565283fb1682fd89562",
+      "trip_sha": "6d1b003f85890156d5566c9ae88a2f2ffa4b2c9b83de9507616377eb8d70aad1",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85005",
+      "result_sha": "c2e9205fb12e13da3b9782cf09f52c14c1eac05b71d9182e1861be8bf82a9b60",
+      "trip_sha": "a038cf1d755cece57de66d5163d5fa941a7de3e119c536255181f00b1041852f",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85006",
+      "result_sha": "6be6d88041b58bbb027bfa31f89e434e1b14f0233a1aefffcaa24ebca4db4c76",
+      "trip_sha": "be3f0a1ab1cebf8d93f4a4deeea2c6bd812c9c048971888f5e7f2d388ae68731",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85007",
+      "result_sha": "0c5938ebab15f155e25a4e6da95049c2c24575c433ec026fed368c330d613080",
+      "trip_sha": "e2dddff079f541b27a55bafa598a888df77598df67ce0e71805576c3eb24b068",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85008",
+      "result_sha": "8c428a82f0593ad66a1a967b825c7a572619970684f1f8f720e3334a4c8b807c",
+      "trip_sha": "38fa2f1363981423e4d8db2b6858a27e4b44e08cbcc47a1ec886001a11b67108",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85009",
+      "result_sha": "a2bde19a915a423a5a86ecabe9a160ba48bc1a4e42d406fdd32bffc9f7eef051",
+      "trip_sha": "f2ebb51de708e2c57bd43a4f9c913fac1cfdcda6b9e9e3a1924126b2271d1227",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 33,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s33_d85010",
+      "result_sha": "857d227db636441b0a4aef1fe162513084302d5a16e47a8e1de97bc35ca2dbf9",
+      "trip_sha": "260718075874b031ee0c3cc8cf01510bfed958a97438b01dd81bebf9b5e4107c",
+      "model_sha": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85001",
+      "result_sha": "1c7ec033fcfbe2212dcfe86adff82d335388c8e7628af05341b2346f2adbf934",
+      "trip_sha": "cdbef1a2de056d2d77d79eeeba2229ce98f900acd8c7bc70609e108bd57a3e6c",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85002",
+      "result_sha": "3399cc2de7928c8291e1573fe2f2ee7f0e0e86661912f4a2b67de07f7b2cdd9b",
+      "trip_sha": "9a850ab6119c679d91449eff7bd4c8e45522ce13557c371e8c7fae6f1195d690",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85003",
+      "result_sha": "f64f47a912209650a8d8ec0d5830cf45fa4effd089e42c00c92f47e5e73055e6",
+      "trip_sha": "6e7764a10e4e7a28f0a49e67f2b1d4de666835c31d968d03e50cb36389180359",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85004",
+      "result_sha": "fbec2ecf1b38f6187a7c896466586dc8dfb420795061a418e042508c485f258b",
+      "trip_sha": "00a1dc49e1649a46047d07f46eec4d12e7cfd4a47834099e90fbb3885c3c4760",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85005",
+      "result_sha": "5d71e1790b4bf7238903369ccfbdbc8d6021b5ae8b4c4dad644020ebb0dcda77",
+      "trip_sha": "0c171e9f61ecb0645a25ffe4c665c7d4b7438577757c603b5d82a5bcf1df472a",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85006",
+      "result_sha": "e4035f67d51ac6ea1b89e4ff98be4397955da3bafea4cfa5c5387fc4767a3559",
+      "trip_sha": "99911aeb8d8b510304be1a280540db8a57ba9a39f1fea384baf31721b65e9ca7",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85007",
+      "result_sha": "d9f9d0610b90084a788e029d5de033012c9940014eb1c9a3ae461ad043299974",
+      "trip_sha": "2460972803f761e3c89c4f704643ee92ca973a6f72bc7b8f7a6bc80ff4bf422a",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85008",
+      "result_sha": "3489bb0969e20fb4568428cdd0ab2dbfc47de3150a22e173ceadfda58a7b71ac",
+      "trip_sha": "4eb589f8aab930f8e8705c6df9cb5d5d471e7903cc95dc142fbc094369783bad",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85009",
+      "result_sha": "22109b9b7c06f69b1636d66849d49452c42709ed7327aed485f51c6bac23fb11",
+      "trip_sha": "873d27e266f77b61bdd51ca675dc8fae7dde996b45197476300b1367463aa881",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 44,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s44_d85010",
+      "result_sha": "943f293592ba5dde126d49c5b60c3fa6678c4e4ace7ad360fc76f740b6af3a9c",
+      "trip_sha": "899f8b3078a12eb0686550c634ef42470ca177a6c46423799ddb3790a22176b3",
+      "model_sha": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85001,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85001",
+      "result_sha": "6c3e1903691fb85e245df79f5f9c013cc8332d6dbfe406fbc20fc8b0715cdb23",
+      "trip_sha": "aea558bc65713cf0f226b8d2e2ba4f18ca6c98d8f8d8f71dc4adb2d50e245845",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85002,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85002",
+      "result_sha": "b601a83789175735707bf255db5dbcff7b03fd82863299805228a74e81f4532b",
+      "trip_sha": "ce1f6bd99f156c131557ac28e7db681df74e17e2773232af7eb3ca8b7bed3501",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85003,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85003",
+      "result_sha": "0d9bb852039367b921d08dc3626c26b94d7388e9eec364c399cd75afaa74495c",
+      "trip_sha": "8f80a2c3aeb5a100e7141d9beebbe9fdd1bc28ec277d6a55ec7e4a9270379b9f",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85004,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85004",
+      "result_sha": "96c905a5286b720bcb0db95625f7cfd96d0345ae4bf904a95388ed3bae1d6397",
+      "trip_sha": "c60769c9ccfdbcfbc7a0fefc44c853847aab531da11b344efed85c89c21593d0",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85005,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85005",
+      "result_sha": "c8401a2e43a5f3f11a8db98bf129dca23c1edadbad52fec9e1ed77dcbaac3e39",
+      "trip_sha": "d734927d06f13800f15115ac9008cfb184d62ef6c237a3aeae6e6480ee06f9b3",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85006,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85006",
+      "result_sha": "9650c89a59ce2cc56e44149b55bdaf471b36fff75c0ff71539ee970462791522",
+      "trip_sha": "600b6da9507ac9636899f5868b95a81e9078a250a7451f3f9c8a4c254351418c",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85007,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85007",
+      "result_sha": "88ec43f552d59dad0284441d78a2c5491db5db4c1e5861dd0a3e028f43b8f37a",
+      "trip_sha": "aab9dd184e9718f1d72f7d6881a3cce3de9f307be43a03f2e1504c151f0055c5",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85008,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85008",
+      "result_sha": "937d652b9cdac58ed232e3fe92412f6d287f41f6f872a7b7b8b8ddc5dae59105",
+      "trip_sha": "2cdee39367ce6a76d064665ade00c5423a771f37fb4fea0a5969802ce9905d38",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85009,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85009",
+      "result_sha": "2464836def1c636287427ccd087bad20cd554b87afe0f067894723f99654176d",
+      "trip_sha": "5ece6935e7d24903d15cbc21a31e9c1219f481d06ea5920491447a0e5563e920",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    },
+    {
+      "arm": "B",
+      "seed": 55,
+      "demand": 85010,
+      "source": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/completed/ABS_b0.05_l0.00_s55_d85010",
+      "result_sha": "0f49f98a08947edf57e069cdbea8ccc2b4678df4aad6b6242ac1977a75cfcb03",
+      "trip_sha": "c915f929089e1fe00c6c8a8911aead43e0913f4e9997eba45ad4a17f7be8f297",
+      "model_sha": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084"
+    }
+  ],
+  "inputs": {
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51001.rou.xml": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51002.rou.xml": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51003.rou.xml": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51004.rou.xml": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51005.rou.xml": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+    "03_SUMO_Network/demand_splits_v1/train/moscow_train_demand_seed51006.rou.xml": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+    "04_Experiments/multi_agent_design/multi_tls_smoke.add.xml": "71421db37917c20a3f71ba3205f2370d08b2e305e5155be60cd0093a67c4565c",
+    "04_Experiments/multi_agent_design/pressure_audit/green_phase_movements.csv": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed11/model.zip": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed22/model.zip": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed33/model.zip": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed44/model.zip": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed55/model.zip": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f",
+    "04_Experiments/multi_agent_design/v3_scalability_SUPPLEMENTARY_v1/expanded.add.xml": "6cd5fc7ce0985ae321cd5b838ee7fa4c2430e33f020495c4fe663cd207f54b04",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85001.rou.xml": "78b4b1a7ff2e088a450ce1302a93995261f6ef9e7f76ab2314f297395a745a88",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85002.rou.xml": "3bb2ca56a2a0e86b29f47faa9e34c8e6a346ab21046b801b4ec6d25b96c00062",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85003.rou.xml": "ba19742edfff5b221051477749f06aeb8a7866b20fc2cffae9e1ba66859d15ce",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85004.rou.xml": "12653224815b8c1974d01d166ea9b437c9ff1072b76de277a4054542f6dbd972",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85005.rou.xml": "3adc981d199223a49a7d1c0ff15c3edad4a44d139845fdbccc27950b08d2be80",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85006.rou.xml": "1aa2cebd8c38c9053f0fe54dd78c77b815f1b634b8d9141c459a411b461070d7",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85007.rou.xml": "4b0410f6600b33e3c793ef925dfe36bebd1bb4e3da47945a7853368e59e71041",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85008.rou.xml": "e6168656710f29c0ba71e6c131a8a562c1f94736157bae1e449de28c32f69a5b",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85009.rou.xml": "11613f9b97d97c27af126e07d7bf2112d6353343593dd135873c56ba02157f8a",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/inputs/routes/dev_85010.rou.xml": "e316e94cecb8e2e3fb65d5ecc482cd2b838c2fc82801aae9564cd10fd4e17e69",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s11/artifact/model.zip": "bd534093fb060f56274ef54a4c97e324fa462f119b10f04554251447532afdbd",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s22/artifact/model.zip": "99589ab5085850545c50d9664fa78089d1793e223c113e8b6e36953593a6afac",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s33/artifact/model.zip": "ab31dd0b8ab899e264eb73769c7c28dc13d0ff3bb4b1532ebcc8f9428e0a441d",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s44/artifact/model.zip": "eab5e9a1b28ca736f0bf0f6f75d394e39b4eacccbb2e143902abf6a375f567e6",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/models/ABS_b0.05_l0.00_s55/artifact/model.zip": "c699b59736220aedd318188ffd29d470a5e86ffeea079c5ad7252300e0fe5084",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/summary/reward_selection.json": "e9fb014735031c98375dcabe4e57d03f545dbeb62a22c6fb20c72f471e5af0bf",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/summary/summary.json": "940150e77d184fcc67dffab25cb5876d5d0a13ed5a242b90fdbc71ac109e0eda",
+    "2026-10-28-02-48-30/osm.net.xml.gz": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+    "tests/step_5_42_reward_optimization.py": "9c2fbbab701471639fc149e52cfdc060214034bba9365639c253fde2ea416cca",
+    "tests/step_5_43_multi_demand.py": "7a5c53ecbd7a574f5a01a4a7311f7ac248514be80aa2a6a92f9a5dc68217f03d",
+    "tests/teacher_revision_later.py": "491ebc88f3488a2da59349da487524e828ee72a915a7ee52a503ba8c28b60860",
+    "tests/teacher_revision_reward.py": "dd7bfd6eb07bf5d90a1da9384824299e9aaa854124717d49f64b3750d312eef1",
+    "tests/v2_maskable_experiment.py": "16666d298b66eaa589106b1efcb729e41a775ff5210c70dad4155f93e90a245c"
+  }
+}

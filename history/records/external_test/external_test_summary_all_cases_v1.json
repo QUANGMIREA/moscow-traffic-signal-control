@@ -1,0 +1,278 @@
+{
+  "status": "HELDOUT_TEST_ALL_CASES_NO_POST_HOC_SELECTION",
+  "frozen_evaluation_plan_sha256": "af4ddfc610708369dd1b82b4a59ee4dc5fcb2fc4cce69f704446f622cde22dea",
+  "runs": 100,
+  "eligible_all_arms_blocks": 19,
+  "arms": [
+    {
+      "variant": "PPO-Q",
+      "runs": 25,
+      "eligible": 24,
+      "teleports": 17,
+      "all_demand_unfinished": 0,
+      "cohort_unfinished": 0,
+      "mean_cohort_completion_fraction_ALL_RUNS": 1.0,
+      "mean_fleet_completion_fraction_ALL_RUNS": 1.0,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s_ALL_RUNS": 198.26560266666667,
+      "mean_cohort_waiting_s_ONLY_IF_ALL_25_ELIGIBLE": null
+    },
+    {
+      "variant": "PPO-QN",
+      "runs": 25,
+      "eligible": 24,
+      "teleports": 6,
+      "all_demand_unfinished": 0,
+      "cohort_unfinished": 0,
+      "mean_cohort_completion_fraction_ALL_RUNS": 1.0,
+      "mean_fleet_completion_fraction_ALL_RUNS": 1.0,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s_ALL_RUNS": 197.300436,
+      "mean_cohort_waiting_s_ONLY_IF_ALL_25_ELIGIBLE": null
+    },
+    {
+      "variant": "PPO-QP",
+      "runs": 25,
+      "eligible": 23,
+      "teleports": 59,
+      "all_demand_unfinished": 256,
+      "cohort_unfinished": 256,
+      "mean_cohort_completion_fraction_ALL_RUNS": 0.9914666666666667,
+      "mean_fleet_completion_fraction_ALL_RUNS": 0.9921951219512195,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s_ALL_RUNS": 211.621536,
+      "mean_cohort_waiting_s_ONLY_IF_ALL_25_ELIGIBLE": null
+    },
+    {
+      "variant": "PPO-QPN",
+      "runs": 25,
+      "eligible": 23,
+      "teleports": 23,
+      "all_demand_unfinished": 0,
+      "cohort_unfinished": 0,
+      "mean_cohort_completion_fraction_ALL_RUNS": 1.0,
+      "mean_fleet_completion_fraction_ALL_RUNS": 1.0,
+      "mean_restricted_scheduled_to_arrival_LOWER_BOUND_s_ALL_RUNS": 199.90296933333335,
+      "mean_cohort_waiting_s_ONLY_IF_ALL_25_ELIGIBLE": null
+    }
+  ],
+  "paired_blocks": [
+    {
+      "training_seed": 11,
+      "test_demand_seed": 73001,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.7808333333333302
+    },
+    {
+      "training_seed": 11,
+      "test_demand_seed": 73002,
+      "all_four_eligible": false,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": null
+    },
+    {
+      "training_seed": 11,
+      "test_demand_seed": 73003,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": 1.3024999999999984
+    },
+    {
+      "training_seed": 11,
+      "test_demand_seed": 73004,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -1.837499999999995
+    },
+    {
+      "training_seed": 11,
+      "test_demand_seed": 73005,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": 1.7824999999999989
+    },
+    {
+      "training_seed": 22,
+      "test_demand_seed": 73001,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -2.6258333333333326
+    },
+    {
+      "training_seed": 22,
+      "test_demand_seed": 73002,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -5.259999999999998
+    },
+    {
+      "training_seed": 22,
+      "test_demand_seed": 73003,
+      "all_four_eligible": false,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": null
+    },
+    {
+      "training_seed": 22,
+      "test_demand_seed": 73004,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -1.9600000000000009
+    },
+    {
+      "training_seed": 22,
+      "test_demand_seed": 73005,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -4.215833333333336
+    },
+    {
+      "training_seed": 33,
+      "test_demand_seed": 73001,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.9366666666666639
+    },
+    {
+      "training_seed": 33,
+      "test_demand_seed": 73002,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -1.4799999999999969
+    },
+    {
+      "training_seed": 33,
+      "test_demand_seed": 73003,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": 4.046666666666667
+    },
+    {
+      "training_seed": 33,
+      "test_demand_seed": 73004,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.6816666666666684
+    },
+    {
+      "training_seed": 33,
+      "test_demand_seed": 73005,
+      "all_four_eligible": false,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": null
+    },
+    {
+      "training_seed": 44,
+      "test_demand_seed": 73001,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.8141666666666652
+    },
+    {
+      "training_seed": 44,
+      "test_demand_seed": 73002,
+      "all_four_eligible": false,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": null
+    },
+    {
+      "training_seed": 44,
+      "test_demand_seed": 73003,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.8625000000000007
+    },
+    {
+      "training_seed": 44,
+      "test_demand_seed": 73004,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": 1.1416666666666693
+    },
+    {
+      "training_seed": 44,
+      "test_demand_seed": 73005,
+      "all_four_eligible": false,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": null
+    },
+    {
+      "training_seed": 55,
+      "test_demand_seed": 73001,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.8566666666666691
+    },
+    {
+      "training_seed": 55,
+      "test_demand_seed": 73002,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -9.59249999999999
+    },
+    {
+      "training_seed": 55,
+      "test_demand_seed": 73003,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": 2.2525000000000013
+    },
+    {
+      "training_seed": 55,
+      "test_demand_seed": 73004,
+      "all_four_eligible": true,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": -0.25166666666666515
+    },
+    {
+      "training_seed": 55,
+      "test_demand_seed": 73005,
+      "all_four_eligible": false,
+      "interaction_waiting_s_IF_ALL_FOUR_ELIGIBLE_DESCRIPTIVE": null
+    }
+  ],
+  "failures": [
+    {
+      "run_id": "ppo_q_v2_seed22_test73003",
+      "variant": "PPO-Q",
+      "training_seed": 22,
+      "test_demand_seed": 73003,
+      "arrived": 1312,
+      "teleports": 17,
+      "fleet_unfinished": 0,
+      "cohort_completed": 1200
+    },
+    {
+      "run_id": "ppo_qn_v2_seed44_test73005",
+      "variant": "PPO-QN",
+      "training_seed": 44,
+      "test_demand_seed": 73005,
+      "arrived": 1312,
+      "teleports": 6,
+      "fleet_unfinished": 0,
+      "cohort_completed": 1200
+    },
+    {
+      "run_id": "ppo_qp_v2_seed11_test73002",
+      "variant": "PPO-QP",
+      "training_seed": 11,
+      "test_demand_seed": 73002,
+      "arrived": 1171,
+      "teleports": 24,
+      "fleet_unfinished": 141,
+      "cohort_completed": 1059
+    },
+    {
+      "run_id": "ppo_qp_v2_seed33_test73005",
+      "variant": "PPO-QP",
+      "training_seed": 33,
+      "test_demand_seed": 73005,
+      "arrived": 1197,
+      "teleports": 35,
+      "fleet_unfinished": 115,
+      "cohort_completed": 1085
+    },
+    {
+      "run_id": "ppo_qpn_v2_seed44_test73002",
+      "variant": "PPO-QPN",
+      "training_seed": 44,
+      "test_demand_seed": 73002,
+      "arrived": 1312,
+      "teleports": 12,
+      "fleet_unfinished": 0,
+      "cohort_completed": 1200
+    },
+    {
+      "run_id": "ppo_qpn_v2_seed55_test73005",
+      "variant": "PPO-QPN",
+      "training_seed": 55,
+      "test_demand_seed": 73005,
+      "arrived": 1312,
+      "teleports": 11,
+      "fleet_unfinished": 0,
+      "cohort_completed": 1200
+    }
+  ],
+  "decision": "NO MODEL, SEED, BETA, OR METRIC SELECTION",
+  "limitations": [
+    "V2 design informed by inspected V1 validation",
+    "beta=0.10 is post hoc fixed, not V1 optimal",
+    "5 demand routes; 25 cells/arm are not 25 independent demand replicates",
+    "All-run metrics primary; waiting only when all runs eligible",
+    "3 TLS at 2 physical junctions"
+  ]
+}

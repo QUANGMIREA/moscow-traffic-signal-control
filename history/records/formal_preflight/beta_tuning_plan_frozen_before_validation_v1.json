@@ -1,0 +1,98 @@
+{
+  "status": "FROZEN_BETA_TUNING_PLAN_BEFORE_VALIDATION_NOT_FINAL_EXPERIMENT_PROTOCOL",
+  "frozen_at_utc": "2026-10-28T20:54:17.390241+00:00",
+  "scope": "Train-only beta-probe training; validation-only beta selection; no held-out test use",
+  "variants": [
+    "PPO-QP",
+    "PPO-QPN"
+  ],
+  "beta_grid": [
+    0.03,
+    0.1,
+    0.3
+  ],
+  "common_beta_rule": "Select exactly ONE positive beta for both PPO-QP and PPO-QPN",
+  "training_seeds": [
+    11,
+    22,
+    33
+  ],
+  "train_demand_seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006,
+    51007,
+    51008
+  ],
+  "validation_demand_seeds": [
+    62001,
+    62002,
+    62003
+  ],
+  "validation_sumo_seed": 2028,
+  "training_budget": {
+    "agent_transitions_per_model": 57600,
+    "joint_decision_ticks_per_model": 19200,
+    "rollout_count": 75,
+    "rollout_agent_transitions": 768,
+    "optimizer_epochs_per_rollout": 10,
+    "estimated_minibatch_gradient_steps_per_model": 9000,
+    "complete_3600s_episodes_per_model": 26,
+    "partial_last_episode_agent_transitions": 1440,
+    "total_model_training_runs": 18,
+    "total_agent_transitions_over_beta_grid": 1036800,
+    "same_policy_for_three_tls": true,
+    "train_demand_rotation": "seed-deterministic, balanced 8-route cycle; matched per training seed across arms/betas",
+    "full_training_checkpoint_rule": "LAST checkpoint only; no validation-based early stopping"
+  },
+  "validation_grid": {
+    "evaluation_cases": "3 beta x 2 variants x 3 training seeds x 3 validation demands",
+    "expected_validation_runs": 54,
+    "time_end_seconds": 4200,
+    "warm_up_seconds": 300,
+    "cohort_scheduled_depart_seconds": "[300, 3600)",
+    "cohort_source": "route XML vehicle ID and scheduled depart; SUMO scale 4.0 copies",
+    "per_run_eligibility": "1312/1312 vehicles arrived, none remaining, zero teleports",
+    "ineligible_handling": "Never rank on mean waiting of completed trips if any test run has noncompletion or teleports",
+    "selection": "For each beta, require all 18 validation runs (2 pressure arms x 3 train seeds x 3 validation demand realizations) eligible. Among eligible betas choose minimum unweighted mean of per-run, route-cohort waiting time across the 18 runs; tie-break by route-cohort travel time, then smaller beta. If zero candidates are eligible STOP AND DOCUMENT; do not rank censored waiting or consult held-out test.",
+    "simulation_seed_policy": "same SUMO seed 2028 for every paired validation route/policy",
+    "required_secondary_metrics": [
+      "cohort completion rate",
+      "all-demand arrival count",
+      "remaining/uninserted",
+      "teleport count",
+      "censored restricted scheduled-to-arrival duration",
+      "travel time",
+      "time loss"
+    ]
+  },
+  "experiment_limitations": [
+    "Bootstrap traffic demands are not independent field-measured OD samples",
+    "Training reward is an absolute pressure-imbalance penalty, not phase-signed MP",
+    "Pressure-arm beta selection uses validation and may overfit three validation realizations",
+    "Study controls three TLS at only two physical intersections",
+    "Final seed count, PPO-Q/QN runs, local observation definition and test log plan are not yet frozen",
+    "Do not interpret correlated agent timesteps as independent model training replicates"
+  ],
+  "sha256_train_sources": {
+    "trainer": "b9f2798ff6af59831c57108042e757a7b00b7049ad2d0df1faa0bdcfb8d266e7",
+    "environment": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+    "vec_env": "f1299431e284e84647228c7ba5ede231afe2fe460948b9163dbe55f4a0731a1d",
+    "demand_manifest": "31f938f6f299bc09fa9f2d900594557056b6099aff2eb59840e7c7af93835c45"
+  },
+  "sha256_train_routes": {
+    "51001": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+    "51002": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+    "51003": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+    "51004": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+    "51005": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+    "51006": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+    "51007": "8813dacc3f9d708065169940ddf5c218cf5c4e276e0cf55730eccdb5af99a0f2",
+    "51008": "f60ae8a179cd15cd931879d54cc27de791a5bb37c9e43dca34d77930450977d5"
+  },
+  "test_route_xml_read": false,
+  "validation_route_xml_read": false
+}

@@ -1,0 +1,335 @@
+{
+  "status": "COMPLETE",
+  "unit": "net occupied vehicle length / lane length, dimensionless fraction",
+  "api": "traci.lane.getLastStepOccupancy",
+  "sumo_version": "1.28.0",
+  "scope": "Lane, neither LaneArea nor InductionLoop queried",
+  "source_urls": [
+    "https://github.com/eclipse-sumo/sumo/blob/v1_28_0/src/libsumo/Lane.cpp",
+    "https://github.com/eclipse-sumo/sumo/blob/v1_28_0/src/microsim/MSLane.cpp"
+  ],
+  "actual_calibration": [
+    {
+      "api": "traci.lane.getLastStepOccupancy",
+      "sumo_version": "SUMO 1.28.0",
+      "lane": "e0_0",
+      "lane_length_m": "100.0",
+      "vehicle_count": "0",
+      "vehicle_ids": "",
+      "vehicle_lengths_m": "",
+      "vehicle_front_positions_m": "",
+      "raw_occupancy": "0.0",
+      "physical_length_ratio": "0.0",
+      "expected_if_percent": "0.0",
+      "corrected_blocked": "0",
+      "corrected_spillback": "0.0",
+      "legacy_spillback": "0.0"
+    },
+    {
+      "api": "traci.lane.getLastStepOccupancy",
+      "sumo_version": "SUMO 1.28.0",
+      "lane": "e1_0",
+      "lane_length_m": "100.0",
+      "vehicle_count": "1",
+      "vehicle_ids": "v1",
+      "vehicle_lengths_m": "5.0",
+      "vehicle_front_positions_m": "7.0",
+      "raw_occupancy": "0.05",
+      "physical_length_ratio": "0.05",
+      "expected_if_percent": "5.0",
+      "corrected_blocked": "0",
+      "corrected_spillback": "0.0",
+      "legacy_spillback": "0.0"
+    },
+    {
+      "api": "traci.lane.getLastStepOccupancy",
+      "sumo_version": "SUMO 1.28.0",
+      "lane": "e2_0",
+      "lane_length_m": "100.0",
+      "vehicle_count": "1",
+      "vehicle_ids": "v2",
+      "vehicle_lengths_m": "50.0",
+      "vehicle_front_positions_m": "52.0",
+      "raw_occupancy": "0.5",
+      "physical_length_ratio": "0.5",
+      "expected_if_percent": "50.0",
+      "corrected_blocked": "0",
+      "corrected_spillback": "0.0",
+      "legacy_spillback": "0.0"
+    },
+    {
+      "api": "traci.lane.getLastStepOccupancy",
+      "sumo_version": "SUMO 1.28.0",
+      "lane": "e3_0",
+      "lane_length_m": "100.0",
+      "vehicle_count": "1",
+      "vehicle_ids": "v3",
+      "vehicle_lengths_m": "80.0",
+      "vehicle_front_positions_m": "82.0",
+      "raw_occupancy": "0.8",
+      "physical_length_ratio": "0.8",
+      "expected_if_percent": "80.0",
+      "corrected_blocked": "1",
+      "corrected_spillback": "0.0",
+      "legacy_spillback": "0.0"
+    },
+    {
+      "api": "traci.lane.getLastStepOccupancy",
+      "sumo_version": "SUMO 1.28.0",
+      "lane": "e4_0",
+      "lane_length_m": "100.0",
+      "vehicle_count": "1",
+      "vehicle_ids": "v4",
+      "vehicle_lengths_m": "95.0",
+      "vehicle_front_positions_m": "97.0",
+      "raw_occupancy": "0.95",
+      "physical_length_ratio": "0.95",
+      "expected_if_percent": "95.0",
+      "corrected_blocked": "1",
+      "corrected_spillback": "0.1499999999999999",
+      "legacy_spillback": "0.0"
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/FINAL_HANDOFF/tests/teacher_revision_reward.py",
+      "line": 54,
+      "text": "occupancies = (traci.lane.getLastStepOccupancy(lane) for lane in self.downstream_lanes[agent])"
+    },
+    {
+      "path": "04_Experiments/multi_agent_design/v4_teacher_revision_v1/FINAL_HANDOFF/tests/step_5_45_mp_decisions.py",
+      "line": 97,
+      "text": "occ = min(1.,max(0.,traci.lane.getLastStepOccupancy(lane)/100.))"
+    },
+    {
+      "path": "tests/v2_downstream_env.py",
+      "line": 73,
+      "text": "lane: float(traci.lane.getLastStepOccupancy(lane)) for lane in lanes"
+    },
+    {
+      "path": "tests/trace_validation_62002_temporal.py",
+      "line": 210,
+      "text": "occ = float(traci.lane.getLastStepOccupancy(lane))"
+    },
+    {
+      "path": "tests/test_v2_offline_integration.py",
+      "line": 49,
+      "text": "getLastStepOccupancy=lambda lane: OCC[lane],"
+    },
+    {
+      "path": "tests/teacher_revision_reward.py",
+      "line": 54,
+      "text": "occupancies = (traci.lane.getLastStepOccupancy(lane) for lane in self.downstream_lanes[agent])"
+    },
+    {
+      "path": "tests/teacher_revision_occupancy_report.py",
+      "line": 89,
+      "text": "'-g','!**/v5_occupancy_correction_v1/**',r'getLastStepOccupancy', '.'],"
+    },
+    {
+      "path": "tests/teacher_revision_occupancy_report.py",
+      "line": 345,
+      "text": "'api':'traci.lane.getLastStepOccupancy','sumo_version':'1.28.0',"
+    },
+    {
+      "path": "tests/step_5_47_occupancy_audit.py",
+      "line": 68,
+      "text": "raw = traci.lane.getLastStepOccupancy(lane)"
+    },
+    {
+      "path": "tests/step_5_47_occupancy_audit.py",
+      "line": 74,
+      "text": "rows.append({'api':'traci.lane.getLastStepOccupancy','sumo_version':version[1],"
+    },
+    {
+      "path": "tests/step_5_47_occupancy_audit.py",
+      "line": 191,
+      "text": "raw = [traci.lane.getLastStepOccupancy(lane) for lane in lanes]"
+    },
+    {
+      "path": "tests/step_5_45_mp_decisions.py",
+      "line": 97,
+      "text": "occ = min(1.,max(0.,traci.lane.getLastStepOccupancy(lane)/100.))"
+    },
+    {
+      "path": "tests/step_5_36_scalability.py",
+      "line": 71,
+      "text": "o+=list(compute_downstream_features(lanes,{l:traci.lane.getLastStepOccupancy(l) for l in lanes},{l:traci.lane.getLastStepHaltingNumber(l) for l in lanes},self.dc))"
+    },
+    {
+      "path": "tests/occupancy_corrected_v5.py",
+      "line": 51,
+      "text": "occ = [traci.lane.getLastStepOccupancy(lane) for lane in lanes]"
+    },
+    {
+      "path": "tests/occupancy_corrected_v5.py",
+      "line": 61,
+      "text": "raw = [traci.lane.getLastStepOccupancy(lane) for lane in lanes]"
+    },
+    {
+      "path": "tests/occupancy_corrected_v5.py",
+      "line": 74,
+      "text": "raw = [traci.lane.getLastStepOccupancy(lane) for lane in topology[agent]['outgoing']]"
+    }
+  ],
+  "historical": {
+    "5.42_proxy_rows": 1800,
+    "5.42_proxy_zero_rows": 1800,
+    "5.42_proxy_max": 0.0,
+    "5.44_exact_metric_columns": [
+      "departed",
+      "arrived",
+      "teleports",
+      "remaining",
+      "cohort_completed",
+      "cohort_completion_pct",
+      "all_completion_pct",
+      "unfinished",
+      "uninserted",
+      "eligible",
+      "lower_bound_s",
+      "waiting_s_IF_ELIGIBLE",
+      "travel_s_IF_ELIGIBLE",
+      "timeloss_s_IF_ELIGIBLE",
+      "arrived_3600",
+      "mean_normalized_queue"
+    ],
+    "5.44_paired_comparisons": [
+      {
+        "variant": "SP_b0.00_l0.10",
+        "reference": "signed_b0.00_l0.00",
+        "pairs": 100,
+        "exact_traffic_matches": 100,
+        "tripinfo_hash_matches": 0
+      },
+      {
+        "variant": "SP_b0.00_l0.30",
+        "reference": "signed_b0.00_l0.00",
+        "pairs": 100,
+        "exact_traffic_matches": 100,
+        "tripinfo_hash_matches": 0
+      },
+      {
+        "variant": "ABS-SP_b0.05_l0.10",
+        "reference": "ABS_b0.05_l0.00",
+        "pairs": 100,
+        "exact_traffic_matches": 100,
+        "tripinfo_hash_matches": 0
+      }
+    ],
+    "5.44_native_runs": 200,
+    "5.45_native_replays": 30,
+    "5.46_native_runs": 120,
+    "5.46_rl_runs": 180
+  },
+  "5.45_rebinned_trace": {
+    "source": "5.45 legacy trajectories; occupancy reconstructed only",
+    "sampled_lane_rows": 4838400,
+    "fraction_lane_rows_ge_0_8": 0.0066459986772486775,
+    "maximum_reconstructed_raw_occupancy": 1.3188367247769672,
+    "original_clip_ceiling_hits": 0,
+    "by_footprint_scale": [
+      {
+        "footprint": "3TLS",
+        "scale": 4,
+        "n": 579600,
+        "fraction_ge_0_8": 0.00664423740510697,
+        "max_raw": 0.8605851979345956
+      },
+      {
+        "footprint": "3TLS",
+        "scale": 5,
+        "n": 579600,
+        "fraction_ge_0_8": 0.008140096618357488,
+        "max_raw": 0.8605851979345956
+      },
+      {
+        "footprint": "3TLS",
+        "scale": 6,
+        "n": 579600,
+        "fraction_ge_0_8": 0.010926501035196688,
+        "max_raw": 0.8605851979345956
+      },
+      {
+        "footprint": "7TLS",
+        "scale": 4,
+        "n": 1033200,
+        "fraction_ge_0_8": 0.0042905536198219124,
+        "max_raw": 1.3184118886201717
+      },
+      {
+        "footprint": "7TLS",
+        "scale": 5,
+        "n": 1033200,
+        "fraction_ge_0_8": 0.005447154471544716,
+        "max_raw": 1.3188367247769672
+      },
+      {
+        "footprint": "7TLS",
+        "scale": 6,
+        "n": 1033200,
+        "fraction_ge_0_8": 0.006961866047231901,
+        "max_raw": 1.317745310743658
+      }
+    ],
+    "precision": "limited by decimal serialization in archived trace"
+  },
+  "5.38_relabelled_32d_replay": [
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/focus_edges_300s_by_policy.csv",
+      "sha256": "4fd8ed24e07cf938ccf6ba408d3bbeeee9bc8ed2fa300299150df875d10c1015",
+      "corrected": "legacy_538_relabelled/focus_edges_300s_by_policy.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/paired_focus_edges_300s_differences.csv",
+      "sha256": "179007feb473f056e382ed009126e28cfb9874eb1b091f068311c601549b6374",
+      "corrected": "legacy_538_relabelled/paired_focus_edges_300s_differences.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/PPO-QP/focus_edges_5sec.csv",
+      "sha256": "212ee786b33ce1febf4f236893fff39932a67432f0242db078d547d04c05f27b",
+      "corrected": "legacy_538_relabelled/PPO-QP/focus_edges_5sec.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/PPO-QP/lanes_5sec.csv",
+      "sha256": "14f956d3c09f64475c171400b100755f5df1b5ae0e9f21952155a58af552d2fb",
+      "corrected": "legacy_538_relabelled/PPO-QP/lanes_5sec.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/PPO-QP/tls_5sec.csv",
+      "sha256": "a89cccc9a0960cebcce8aec363b508cf80e575086ef413be117719fe62e250a3",
+      "corrected": "legacy_538_relabelled/PPO-QP/tls_5sec.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/PPO-QPN/focus_edges_5sec.csv",
+      "sha256": "1d8ae88a7464e58bcf091e9345f5cbfd2632062fb51dd8975fd2f969ce20dcd3",
+      "corrected": "legacy_538_relabelled/PPO-QPN/focus_edges_5sec.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/PPO-QPN/lanes_5sec.csv",
+      "sha256": "52d86424424de76f438b9a31a6874dcd5e0533dc119e3921b12cc706ea583802",
+      "corrected": "legacy_538_relabelled/PPO-QPN/lanes_5sec.csv"
+    },
+    {
+      "source": "04_Experiments/multi_agent_design/formal_preflight/beta_temporal_replay_v1/pair_beta0.10_seed11/PPO-QPN/tls_5sec.csv",
+      "sha256": "9d2dc2df115dc48f2aeca4bf9aa3395a8d25a2a254512671248176ec4da74740",
+      "corrected": "legacy_538_relabelled/PPO-QPN/tls_5sec.csv"
+    }
+  ],
+  "affected_checkpoint_files": 200,
+  "historical_hashes_verified": {
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/source_manifest.sha256": "a129777288fdcbcce68809af21530d8695dfb29a86fbfc0bb842636659609b5f",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/Teacher_Revision_539_546_Summary.zip": "478ac2de020adaa510fa3f482145cd6c92cbe6bc76bb18bfadd221aceb0e0164",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/plan.json": "b78ab48c4d8fe308d9c8a4311987ecf56566035988090aace0d6129b85f93950",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_42/summary/reward_components.csv": "80c870d4bece10d50cbda05ad8ffcc24cf2856a9e85fe5dc3c922169bff2e5b0",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_44/summary/all_runs.csv": "99c4649205e13b2e969f6bbea455d56f20cb98ef4b1cee57bcd0b5f0849dbf76"
+  },
+  "pilot_plan_sha": "926e5e0624b23ed424a87524798cbba8d4085b905d3c4f222731423fd4c61472",
+  "pilot_cases": 18,
+  "pilot_verification": {
+    "verified_cases": 18,
+    "tripinfo_and_raw_occupancy_recomputed": true,
+    "raw_sampling": "36D every lane-agent substep, second field is enclosing decision start; 40D once per decision"
+  },
+  "training_steps": 0
+}

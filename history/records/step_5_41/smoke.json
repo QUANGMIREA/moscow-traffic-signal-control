@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "attempts": [
+    "staging/smoke_Q-learning-QN_k56fgj7d",
+    "staging/smoke_DQN-QN_75mk6hak"
+  ]
+}

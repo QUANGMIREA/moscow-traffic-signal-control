@@ -1,0 +1,44 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "models": 20,
+  "demand_routes": 16,
+  "frozen_unique_source_files": 18,
+  "development_runs": 40,
+  "development_eligible": 38,
+  "heldout_runs": 100,
+  "heldout_eligible": 94,
+  "heldout_all_four_eligible_blocks": 19,
+  "baseline_runs": 10,
+  "baseline_eligible": 9,
+  "manifest_files": 1174,
+  "frozen_training_plan_sha256": "8290e8126bb80625460c0904666526159a9d74ddc1cb8b451d25843e99b1241b",
+  "frozen_external_plan_sha256": "af4ddfc610708369dd1b82b4a59ee4dc5fcb2fc4cce69f704446f622cde22dea",
+  "baseline_precommit_sha256": "74a555e29a0da7725e16c70fdbdc429f09dd1cabafc419c20056e57fe0977754",
+  "historical_runtime": {
+    "cv2_fix_applied": false,
+    "cv2_numpy_abi_warning_seen_in_windows_smoke": true,
+    "executable": ".\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "gymnasium": "1.4.0",
+      "numpy": "2.4.6",
+      "opencv-contrib-python": null,
+      "opencv-python": "4.8.1.78",
+      "opencv-python-headless": null,
+      "pettingzoo": "1.27.0",
+      "sb3-contrib": "2.9.2",
+      "stable-baselines3": "2.9.2",
+      "torch": "2.10.0",
+      "traci": "1.28.0"
+    },
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.5",
+    "python_no_user_site": null,
+    "user_site_visible": true
+  },
+  "limitations": [
+    "Offline: no model deserialization, inference, training or SUMO rerun.",
+    "Runtime counters (including teleports) are checked for consistency, not independently regenerated from simulation.",
+    "Manifest is current snapshot, not historical proof of all inputs.",
+    "Literature/indexing not audited."
+  ]
+}

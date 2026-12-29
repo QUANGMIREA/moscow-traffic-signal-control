@@ -1,0 +1,2623 @@
+{
+  "status": "SUPPLEMENTARY_EXPANDED_CONTROL_FOOTPRINT_NOT_NEW_ROAD_NETWORK",
+  "v2_reference": {
+    "status": "SUPPLEMENTARY_POSTHOC_SENSITIVITY_NOT_INDEPENDENT_CONFIRMATION",
+    "original_training_plan_sha": "8290e8126bb80625460c0904666526159a9d74ddc1cb8b451d25843e99b1241b",
+    "original_test_plan_sha": "af4ddfc610708369dd1b82b4a59ee4dc5fcb2fc4cce69f704446f622cde22dea",
+    "step_5_34_plan_sha": "1db27abc034444ff89d14335cff7b97e0ad2b8183a4eca3923e3da01c0020be6",
+    "original_models": {
+      "ppo_qn_v2_seed11": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887",
+      "ppo_qn_v2_seed22": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a",
+      "ppo_qn_v2_seed33": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80",
+      "ppo_qn_v2_seed44": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140",
+      "ppo_qn_v2_seed55": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f",
+      "ppo_qpn_v2_seed11": "9c126f7a75a13c23ac77c01c2f75ffe5c86785de9c43656fa822f022c6e2fa18",
+      "ppo_qpn_v2_seed22": "3c417d09b979522955de9892e875869af9e1694358acd33110d76e03c06dcf23",
+      "ppo_qpn_v2_seed33": "8e8279d453141e96fcac14995ae73260461261affe05f098eca01f6c6a3da6f7",
+      "ppo_qpn_v2_seed44": "31ebed6fc1226f83925b9d1b079b345e890d78247981601336a4e2cad70c95e7",
+      "ppo_qpn_v2_seed55": "24dbe0e43a3cd16064f61fa3570606535fccf702a40d58f4bd40b002ee86d7e6"
+    },
+    "sources": {
+      "baseline_controllers.py": "a0e863d232cf745492fd2fa6c023e041dfd5789f30b28044ab0cf48dc7278e10",
+      "step_5_34_rl_baselines.py": "8721ecea4751feeef30668577dbafcbd2dbf8728e1ada829ebe45a9e498757eb",
+      "step_5_35_sensitivity.py": "1dc452870b9398e1560104fecc017567f9863ed5a369ed0f7d7651948b5dc6d4"
+    },
+    "runtime": {
+      "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+      "sumo": "Eclipse SUMO sumo 1.28.0\n Build features: Windows-10.0.17763 AMD64 MSVC 19.51.36256.0 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen\n Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de\n\nEclipse SUMO sumo 1.28.0 is part of SUMO.\nThis program and the accompanying materials\nare made available under the terms of the Eclipse Public License v2.0\nwhich accompanies this distribution, and is available at\nhttp://www.eclipse.org/legal/epl-v20.html\nThis program may also be made available under the following Secondary\nLicenses when the conditions for such availability set forth in the Eclipse\nPublic License 2.0 are satisfied: GNU General Public License, version 2\nor later which is available at\nhttps://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html\nSPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later\n",
+      "packages": {
+        "numpy": "2.4.6",
+        "torch": "2.10.0",
+        "gymnasium": "1.4.0",
+        "pettingzoo": "1.27.0",
+        "traci": "1.28.0",
+        "stable-baselines3": "2.9.2",
+        "sb3-contrib": "2.9.2"
+      }
+    },
+    "network_sha": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+    "additional_sha": "71421db37917c20a3f71ba3205f2370d08b2e305e5155be60cd0093a67c4565c",
+    "movement_sha": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "betas": [
+      0.0,
+      0.03,
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "new_betas": [
+      0.03,
+      0.05,
+      0.2,
+      0.3
+    ],
+    "scales": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "dev_demands": [
+      51007,
+      51008
+    ],
+    "density_demands": [
+      73001,
+      73002,
+      73003,
+      73004,
+      73005
+    ],
+    "training_steps": 57600,
+    "training_scale": 4,
+    "eval_seed": 2028,
+    "horizon": 4200,
+    "eval_reward_beta": 0.0,
+    "hyperparameters": {
+      "lr": 0.0003,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "batch": 64,
+      "epochs": 10,
+      "rollout_per_agent": 256,
+      "architecture": [
+        36,
+        64,
+        64,
+        2
+      ],
+      "cpu_threads": 1
+    },
+    "baselines": {
+      "FT": [
+        10,
+        10
+      ],
+      "MP_hysteresis": 0.2
+    },
+    "beta_cases": [
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.03,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.05,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.1,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.2,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 11,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 22,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 33,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 44,
+        "demand": 51008
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51007
+      },
+      {
+        "study": "beta",
+        "beta": 0.3,
+        "scale": 4,
+        "method": "PPO-N",
+        "seed": 55,
+        "demand": 51008
+      }
+    ],
+    "density_cases": [
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 2,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 3,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 4,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 5,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004
+      },
+      {
+        "study": "density",
+        "beta": 0.0,
+        "scale": 6,
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005
+      }
+    ],
+    "limitations": [
+      "Neighbor observations always on for beta study; only beta varies.",
+      "Beta evaluated on two historical development demands; no selection on 730xx.",
+      "Demand shift is zero-shot: fixed policies trained at scale 4, no retraining or tuning at other scales.",
+      "Density study compares PPO-QN, FT and MP; Q-learning/DQN already compared at scale 4 in step 5.34.",
+      "Five reused 730xx demand templates, not fresh independent confirmation.",
+      "Different demand levels have different cohorts; compare controllers within scale.",
+      "No statistical significance or optimal beta claim."
+    ]
+  },
+  "topology": {
+    "A2": {
+      "tls": "267758239",
+      "states": [
+        "GGGrrrr",
+        "yyyrrrr",
+        "rrrGGGG",
+        "rrryyyy"
+      ],
+      "yellow": [
+        4.0,
+        4.0
+      ],
+      "xy": [
+        763.38,
+        797.73
+      ],
+      "neighbors": [
+        "A5",
+        "A3"
+      ],
+      "incoming": [
+        "138601284#0_0",
+        "138601284#0_1",
+        "244701570_0",
+        "244701570_1",
+        "244701570_2"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "138601284#0_0",
+            "101925153_0"
+          ],
+          [
+            "138601284#0_0",
+            "1052523129#0_0"
+          ],
+          [
+            "138601284#0_1",
+            "101925153_1"
+          ]
+        ],
+        "2": [
+          [
+            "244701570_0",
+            "1052523129#0_0"
+          ],
+          [
+            "244701570_1",
+            "1052523129#0_1"
+          ],
+          [
+            "244701570_2",
+            "101925153_1"
+          ],
+          [
+            "244701570_2",
+            "1052523129#0_2"
+          ]
+        ]
+      },
+      "outgoing": [
+        "101925153_0",
+        "101925153_1",
+        "1052523129#0_0",
+        "1052523129#0_1",
+        "1052523129#0_2"
+      ]
+    },
+    "A3": {
+      "tls": "267758240",
+      "states": [
+        "GGGrrrr",
+        "yyyrrrr",
+        "rrrGGGG",
+        "rrryyyy"
+      ],
+      "yellow": [
+        4.0,
+        4.0
+      ],
+      "xy": [
+        735.0,
+        755.97
+      ],
+      "neighbors": [
+        "A6",
+        "A2"
+      ],
+      "incoming": [
+        "101925153_0",
+        "101925153_1",
+        "1052523128#0_0",
+        "1052523128#0_1",
+        "1052523128#0_2"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "101925153_0",
+            "1055298407#0_0"
+          ],
+          [
+            "101925153_1",
+            "426769025_1"
+          ],
+          [
+            "101925153_1",
+            "426769025_2"
+          ]
+        ],
+        "2": [
+          [
+            "1052523128#0_0",
+            "1055298407#0_0"
+          ],
+          [
+            "1052523128#0_0",
+            "426769025_0"
+          ],
+          [
+            "1052523128#0_1",
+            "426769025_1"
+          ],
+          [
+            "1052523128#0_2",
+            "426769025_2"
+          ]
+        ]
+      },
+      "outgoing": [
+        "1055298407#0_0",
+        "426769025_0",
+        "426769025_1",
+        "426769025_2"
+      ]
+    },
+    "A4": {
+      "tls": "410985382",
+      "states": [
+        "GGGrrrr",
+        "Gyyrrrr",
+        "GrrGGGg",
+        "Grryyyy"
+      ],
+      "yellow": [
+        5.0,
+        5.0
+      ],
+      "xy": [
+        523.25,
+        421.91
+      ],
+      "neighbors": [
+        "A8",
+        "A3"
+      ],
+      "incoming": [
+        "-246742093#14_0",
+        "1408710808#0_0"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "1408710808#0_0",
+            "1408710808#1_0"
+          ],
+          [
+            "1408710808#0_0",
+            "246742093#0_0"
+          ],
+          [
+            "1408710808#0_0",
+            "35037099_1"
+          ]
+        ],
+        "2": [
+          [
+            "-246742093#14_0",
+            "1408710808#1_0"
+          ],
+          [
+            "-246742093#14_0",
+            "246742093#0_0"
+          ],
+          [
+            "-246742093#14_0",
+            "35037099_0"
+          ],
+          [
+            "-246742093#14_0",
+            "35037099_1"
+          ],
+          [
+            "1408710808#0_0",
+            "246742093#0_0"
+          ]
+        ]
+      },
+      "outgoing": [
+        "1408710808#1_0",
+        "246742093#0_0",
+        "35037099_0",
+        "35037099_1"
+      ]
+    },
+    "A5": {
+      "tls": "267758015",
+      "states": [
+        "GGGGrrr",
+        "yyyyrrr",
+        "rrrrGGG",
+        "rrrryyy"
+      ],
+      "yellow": [
+        4.0,
+        4.0
+      ],
+      "xy": [
+        801.21,
+        773.88
+      ],
+      "neighbors": [
+        "A2",
+        "A6"
+      ],
+      "incoming": [
+        "356731351#0_0",
+        "356731351#0_1",
+        "356731351#0_2",
+        "426769023_0",
+        "426769023_1"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "356731351#0_0",
+            "1415080195_0"
+          ],
+          [
+            "356731351#0_0",
+            "244701570_0"
+          ],
+          [
+            "356731351#0_1",
+            "244701570_1"
+          ],
+          [
+            "356731351#0_2",
+            "244701570_2"
+          ]
+        ],
+        "2": [
+          [
+            "426769023_0",
+            "1415080195_0"
+          ],
+          [
+            "426769023_1",
+            "244701570_1"
+          ],
+          [
+            "426769023_1",
+            "244701570_2"
+          ]
+        ]
+      },
+      "outgoing": [
+        "1415080195_0",
+        "244701570_0",
+        "244701570_1",
+        "244701570_2"
+      ]
+    },
+    "A6": {
+      "tls": "267758016",
+      "states": [
+        "GGGrrrr",
+        "yyyrrrr",
+        "rrrGGGG",
+        "rrryyyy"
+      ],
+      "yellow": [
+        4.0,
+        4.0
+      ],
+      "xy": [
+        775.81,
+        731.23
+      ],
+      "neighbors": [
+        "A3",
+        "A5"
+      ],
+      "incoming": [
+        "1358280827#0_0",
+        "1358280827#0_1",
+        "426769025_0",
+        "426769025_1",
+        "426769025_2"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "1358280827#0_0",
+            "25207989#0_0"
+          ],
+          [
+            "1358280827#0_0",
+            "426769023_0"
+          ],
+          [
+            "1358280827#0_1",
+            "426769023_1"
+          ]
+        ],
+        "2": [
+          [
+            "426769025_0",
+            "25207989#0_0"
+          ],
+          [
+            "426769025_1",
+            "25207989#0_1"
+          ],
+          [
+            "426769025_2",
+            "25207989#0_2"
+          ],
+          [
+            "426769025_2",
+            "426769023_1"
+          ]
+        ]
+      },
+      "outgoing": [
+        "25207989#0_0",
+        "25207989#0_1",
+        "25207989#0_2",
+        "426769023_0",
+        "426769023_1"
+      ]
+    },
+    "A7": {
+      "tls": "267758014",
+      "states": [
+        "GrrGg",
+        "yrryy",
+        "rGGrr",
+        "ryyrr"
+      ],
+      "yellow": [
+        4.0,
+        4.0
+      ],
+      "xy": [
+        1243.61,
+        1468.05
+      ],
+      "neighbors": [
+        "A5",
+        "A2"
+      ],
+      "incoming": [
+        "-188119523_0",
+        "1409118321_0",
+        "22745504#0_0"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "-188119523_0",
+            "-22745504#2_0"
+          ],
+          [
+            "-188119523_0",
+            "35044091_0"
+          ],
+          [
+            "22745504#0_0",
+            "35044091_0"
+          ]
+        ],
+        "2": [
+          [
+            "1409118321_0",
+            "-22745504#2_0"
+          ],
+          [
+            "1409118321_0",
+            "35044091_0"
+          ]
+        ]
+      },
+      "outgoing": [
+        "-22745504#2_0",
+        "35044091_0"
+      ]
+    },
+    "A8": {
+      "tls": "410992738",
+      "states": [
+        "Gr",
+        "yr",
+        "rG",
+        "ry"
+      ],
+      "yellow": [
+        5.0,
+        5.0
+      ],
+      "xy": [
+        561.71,
+        399.17
+      ],
+      "neighbors": [
+        "A4",
+        "A6"
+      ],
+      "incoming": [
+        "246742092_0",
+        "35037099_0"
+      ],
+      "phase_pairs": {
+        "0": [
+          [
+            "246742092_0",
+            "1567519104_0"
+          ]
+        ],
+        "2": [
+          [
+            "35037099_0",
+            "1567519104_0"
+          ]
+        ]
+      },
+      "outgoing": [
+        "1567519104_0"
+      ]
+    }
+  },
+  "source_hashes": {
+    "step_5_36_scalability.py": "d648ed5db89adbb0a8cea61130985cf55294fc77792670364e5789777f58edae",
+    "step_5_35_sensitivity.py": "1dc452870b9398e1560104fecc017567f9863ed5a369ed0f7d7651948b5dc6d4",
+    "multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+    "shared_masked_vec_env.py": "f1299431e284e84647228c7ba5ede231afe2fe460948b9163dbe55f4a0731a1d",
+    "v2_downstream_core.py": "8ce986c20e54c360d229712e19942b247bdf54be465bee5b77b75373c8672443",
+    "generate_demand_splits.py": "b9c3a44fa43bf379e14601d6dc24889ef800fd2381f97f0c317dd63cc70d55b6"
+  },
+  "variants": [
+    "PPO-Q",
+    "PPO-QN"
+  ],
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "obs_dim": 40,
+  "agent_transitions": 134400,
+  "decision_ticks": 19200,
+  "scale": 4,
+  "cases": [
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 11,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 22,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 33,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 44,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-Q",
+      "seed": 55,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 11,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 11,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 22,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 22,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 33,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 33,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 44,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 44,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 55,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "PPO-QN",
+      "seed": 55,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "FT",
+      "seed": 0,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "FT",
+      "seed": 0,
+      "demand": 51008
+    },
+    {
+      "footprint": 7,
+      "method": "MP",
+      "seed": 0,
+      "demand": 51007
+    },
+    {
+      "footprint": 7,
+      "method": "MP",
+      "seed": 0,
+      "demand": 51008
+    }
+  ],
+  "neighbor_rule": "two nearest controlled TLS by Euclidean distance, ties by agent ID",
+  "reward": "negative normalized queue; beta=0",
+  "baseline": "FT 10/10; signed MP hysteresis 0.20; no retuning",
+  "notes": [
+    "same road network, larger controlled footprint; not city-wide scalability",
+    "equal simulation decision budget; more agent transitions at 7 TLS",
+    "7-TLS input differs from V2, no transfer of old PPO weights"
+  ],
+  "additional_sha": "6cd5fc7ce0985ae321cd5b838ee7fa4c2430e33f020495c4fe663cd207f54b04"
+}

@@ -1,0 +1,11 @@
+﻿run_id,variant,beta,training_seed,validation_demand_seed,arrived,unfinished_all_demand,cohort_completed,cohort_unfinished,teleports,remaining,restricted_scheduled_to_arrival_s_DESCRIPTIVE
+ppo_qpn_beta0.03_seed11_validation62002,PPO-QPN,0.03,11,62002,993,319,881,319,90,319,989.1061
+ppo_qpn_beta0.03_seed22_validation62002,PPO-QPN,0.03,22,62002,954,358,842,358,96,358,839.4261
+ppo_qpn_beta0.03_seed33_validation62002,PPO-QPN,0.03,33,62002,980,332,868,332,76,332,730.4144
+ppo_qp_beta0.10_seed11_validation62002,PPO-QP,0.10,11,62002,741,571,629,571,117,571,1087.4986
+ppo_qp_beta0.10_seed22_validation62002,PPO-QP,0.10,22,62002,1312,0,1200,0,16,0,426.0844
+ppo_qpn_beta0.10_seed33_validation62002,PPO-QPN,0.10,33,62002,1072,240,960,240,67,240,746.1361
+ppo_qp_beta0.30_seed11_validation62002,PPO-QP,0.30,11,62002,1312,0,1200,0,7,0,279.8144
+ppo_qp_beta0.30_seed22_validation62002,PPO-QP,0.30,22,62002,1300,12,1188,12,19,12,364.2419
+ppo_qpn_beta0.30_seed11_validation62002,PPO-QPN,0.30,11,62002,741,571,629,571,117,571,1087.4986
+ppo_qpn_beta0.30_seed33_validation62002,PPO-QPN,0.30,33,62002,791,521,679,521,133,521,1028.1786

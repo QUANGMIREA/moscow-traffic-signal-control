@@ -1,0 +1,934 @@
+{
+  "evaluation": {
+    "action_interval_seconds": 5,
+    "all_cases": 100,
+    "analysis_unit": "5 heldout route seeds; training seeds are repeated models on each route; avoid pseudo-replication",
+    "arm_waiting_summary_gate": "Report arm-level mean waiting ONLY if all 25 runs of that arm eligible",
+    "arms": [
+      "PPO-Q",
+      "PPO-QN",
+      "PPO-QP",
+      "PPO-QPN"
+    ],
+    "cohort_scheduled_departure_window": "[300,3600)",
+    "confidence_claims": "No unqualified statistical significance from 25 dependent cells or censored waiting",
+    "deterministic_masked_inference": true,
+    "failure_handling": "Do not delete, rerun with different settings, drop, or replace failed outcomes",
+    "horizon_seconds": 4200,
+    "no_completed_only_ranking": true,
+    "paired_2x2_waiting_interaction": "descriptive only in complete blocks; never replace full-grid failures",
+    "primary_outcomes_all_runs": [
+      "fleet_completion_fraction",
+      "cohort_completion_fraction",
+      "teleport_count",
+      "not_arrived_at_horizon",
+      "cohort_restricted_scheduled_to_arrival_LOWER_BOUND_s"
+    ],
+    "route_defined_cohort_size": 1200,
+    "simulator_seed": 2028,
+    "test_demand_seeds": [
+      73001,
+      73002,
+      73003,
+      73004,
+      73005
+    ],
+    "total_fleet": 1312,
+    "training_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "waiting_travel_timeloss_s_IF_ELIGIBLE": "Only if arrived 1312/1312, remaining 0, departed 1312/1312, 0 teleports, cohort arrived 1200/1200"
+  },
+  "expected_runs": [
+    {
+      "job_id": "ppo_q_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed11_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 11,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed11_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 11,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed11_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 11,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed11_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 11,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed11_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 11,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed22_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 22,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed22_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 22,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed22_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 22,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed22_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 22,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed22_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 22,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed33_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 33,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed33_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 33,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed33_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 33,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed33_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 33,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed33_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 33,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed44_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 44,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed44_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 44,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed44_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 44,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed44_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 44,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed44_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 44,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed55_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 55,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed55_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 55,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed55_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 55,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed55_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 55,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_q_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_q_v2_seed55_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 55,
+      "variant": "PPO-Q"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed11_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 11,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed11_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 11,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed11_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 11,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed11_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 11,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed11",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed11_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 11,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed22_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 22,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed22_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 22,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed22_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 22,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed22_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 22,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed22",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed22_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 22,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed33_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 33,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed33_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 33,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed33_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 33,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed33_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 33,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed33",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed33_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 33,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed44_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 44,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed44_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 44,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed44_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 44,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed44_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 44,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed44",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed44_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 44,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed55_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 55,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed55_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 55,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed55_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 55,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed55_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 55,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qn_v2_seed55",
+      "pressure_beta": 0.0,
+      "run_id": "ppo_qn_v2_seed55_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 55,
+      "variant": "PPO-QN"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed11_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 11,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed11_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 11,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed11_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 11,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed11_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 11,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed11_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 11,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed22_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 22,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed22_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 22,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed22_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 22,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed22_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 22,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed22_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 22,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed33_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 33,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed33_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 33,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed33_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 33,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed33_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 33,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed33_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 33,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed44_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 44,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed44_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 44,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed44_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 44,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed44_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 44,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed44_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 44,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed55_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 55,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed55_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 55,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed55_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 55,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed55_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 55,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qp_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qp_v2_seed55_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 55,
+      "variant": "PPO-QP"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed11_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 11,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed11_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 11,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed11_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 11,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed11_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 11,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed11",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed11_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 11,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed22_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 22,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed22_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 22,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed22_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 22,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed22_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 22,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed22",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed22_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 22,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed33_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 33,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed33_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 33,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed33_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 33,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed33_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 33,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed33",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed33_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 33,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed44_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 44,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed44_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 44,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed44_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 44,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed44_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 44,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed44",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed44_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 44,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed55_test73001",
+      "test_demand_seed": 73001,
+      "training_seed": 55,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed55_test73002",
+      "test_demand_seed": 73002,
+      "training_seed": 55,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed55_test73003",
+      "test_demand_seed": 73003,
+      "training_seed": 55,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed55_test73004",
+      "test_demand_seed": 73004,
+      "training_seed": 55,
+      "variant": "PPO-QPN"
+    },
+    {
+      "job_id": "ppo_qpn_v2_seed55",
+      "pressure_beta": 0.1,
+      "run_id": "ppo_qpn_v2_seed55_test73005",
+      "test_demand_seed": 73005,
+      "training_seed": 55,
+      "variant": "PPO-QPN"
+    }
+  ],
+  "external_test_outcomes_read_during_freeze": false,
+  "frozen_utc": "2026-10-29T23:46:09.299417+00:00",
+  "protocol": "V2_FULL_FACTORIAL_EXTERNAL_TEST_POST_HOC_DESIGN",
+  "provenance": {
+    "dependency_source_sha256": {
+      "build_policy_independent_cohorts.py": "ca8a1633edd23e5bc423644f102e94617a265e5e5a1683e496e66b39c0d29869",
+      "multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+      "shared_masked_vec_env.py": "f1299431e284e84647228c7ba5ede231afe2fe460948b9163dbe55f4a0731a1d",
+      "v2_development_closeout.py": "bb10e69465d53959d4393f9aa90d5bae3bcf157d1519cfb905899b0faf3f4dd7",
+      "v2_downstream_env.py": "cc7063b82c20fa820e77143f6996d792bbba7c690ce585bcf9eda846d548d8b5",
+      "v2_external_test_freeze.py": "88e935104c418f6051959919f37f33f62a802a4fc2b212bccbb68b61eb3b2898",
+      "v2_external_test_grid.py": "0b3d1c774ee7fe7f629eb2ae8c0c30f748757c88bcb1362cd67cfaa5000e816a",
+      "v2_formal_development_grid.py": "d55001dfd7177def0b6a844c2230c458b84d94956135b40abeb3467d1b43eac3",
+      "v2_formal_freeze.py": "4d08197a2bb408d0d767fa363b155b712548091c1440c4dbdd63d30fee44313f",
+      "v2_formal_train_grid.py": "48ce32726fce8a0c3424f2c380a3175f48b1c13541878b3557dfd78715e22fe2",
+      "v2_maskable_experiment.py": "16666d298b66eaa589106b1efcb729e41a775ff5210c70dad4155f93e90a245c"
+    },
+    "frozen_manifest_sha256": "31f938f6f299bc09fa9f2d900594557056b6099aff2eb59840e7c7af93835c45",
+    "frozen_training_plan_sha256": "8290e8126bb80625460c0904666526159a9d74ddc1cb8b451d25843e99b1241b",
+    "model_checkpoint_sha256": {
+      "ppo_q_v2_seed11": "36d2d0babf8569562877620f2bd824364237cb71c8bed13642cd0bda234032c4",
+      "ppo_q_v2_seed22": "470c0f663356c5bdb458db7dd19ffa1bdac82b196a646b60c481975f19188ddc",
+      "ppo_q_v2_seed33": "507099f2c27f4901d958e5ca9d50b59a0de6c0a0c0ebf0645004620fa1f798b4",
+      "ppo_q_v2_seed44": "1990e46baa40b138afa8225497353361d066498a87418920aa0d99e0fd1924c9",
+      "ppo_q_v2_seed55": "148d6d514245634f3c62e2eb65b9cd076312b1d9428d9453c451f261ab3d3c5b",
+      "ppo_qn_v2_seed11": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887",
+      "ppo_qn_v2_seed22": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a",
+      "ppo_qn_v2_seed33": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80",
+      "ppo_qn_v2_seed44": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140",
+      "ppo_qn_v2_seed55": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f",
+      "ppo_qp_v2_seed11": "f34c983f7a105b085efeefa8e203af5c7b799494dd8f3346638114b9cdf22061",
+      "ppo_qp_v2_seed22": "8ee548d1e76721f205d0d36f293b810635a40c8fdc1741de6d747a43faeb8f47",
+      "ppo_qp_v2_seed33": "8e3b7c9cf16bc477a9bfc80c667d541d9592a620d5e1d4758728ab16d0b0ff93",
+      "ppo_qp_v2_seed44": "94d6a098c1e036e7cc49eadeeee5c0008f4218df435bf46ede243c3f7640ad0b",
+      "ppo_qp_v2_seed55": "aef0ab22ff6ec2c0d126c5e55a1385236ba2e8cc9c0bb173dffcf65ffcaeeba3",
+      "ppo_qpn_v2_seed11": "9c126f7a75a13c23ac77c01c2f75ffe5c86785de9c43656fa822f022c6e2fa18",
+      "ppo_qpn_v2_seed22": "3c417d09b979522955de9892e875869af9e1694358acd33110d76e03c06dcf23",
+      "ppo_qpn_v2_seed33": "8e8279d453141e96fcac14995ae73260461261affe05f098eca01f6c6a3da6f7",
+      "ppo_qpn_v2_seed44": "31ebed6fc1226f83925b9d1b079b345e890d78247981601336a4e2cad70c95e7",
+      "ppo_qpn_v2_seed55": "24dbe0e43a3cd16064f61fa3570606535fccf702a40d58f4bd40b002ee86d7e6"
+    },
+    "test_routes_DECLARED_IN_MANIFEST_NOT_OPENED": [
+      {
+        "declared_expected_vehicles": 1312,
+        "declared_route_sha256": "9b904b9bd3714046cd6e1898d214ab67c66b9241149c61d142ca250fac88bc60",
+        "demand_seed": 73001,
+        "manifest_basename": "moscow_test_demand_seed73001.rou.xml"
+      },
+      {
+        "declared_expected_vehicles": 1312,
+        "declared_route_sha256": "4213d931db4900bd724604b379015e63393d47d82353cedc90ef673f56046f4e",
+        "demand_seed": 73002,
+        "manifest_basename": "moscow_test_demand_seed73002.rou.xml"
+      },
+      {
+        "declared_expected_vehicles": 1312,
+        "declared_route_sha256": "46d8e02151fd700c5e5c1646d4dd5eda5b5a464ed6947637bff3a050028e9754",
+        "demand_seed": 73003,
+        "manifest_basename": "moscow_test_demand_seed73003.rou.xml"
+      },
+      {
+        "declared_expected_vehicles": 1312,
+        "declared_route_sha256": "45bf55d787d3168679b45df052e1206350f98fa6f199e5d3dd34a42a3e142244",
+        "demand_seed": 73004,
+        "manifest_basename": "moscow_test_demand_seed73004.rou.xml"
+      },
+      {
+        "declared_expected_vehicles": 1312,
+        "declared_route_sha256": "c664d73cc1feef752df6d0efa6bbf7acbbba40bd99b2599f518dbe2d59c90bdc",
+        "demand_seed": 73005,
+        "manifest_basename": "moscow_test_demand_seed73005.rou.xml"
+      }
+    ],
+    "v2_development_closeout_sha256": "9d4a297f5877a04e69d34e51d672ce43720aa00ad7a268e1c6e50628ec7ea05c",
+    "v2_development_summary_sha256": "3aa5e0717206e91ac532b970b87f182f463aef42cada15dbaa7e3e0d6eddae13"
+  },
+  "revision": 1,
+  "scientific_limits": {
+    "do_not_reselect": "No checkpoint, seed, policy, beta or evaluation metric may be selected after test",
+    "historical_development": "V2 development 51007/51008 not independent of V1 training",
+    "not_a_v1_selected_beta": "beta 0.10 fixed post hoc; V1 no common beta eligible",
+    "post_hoc_v2_design": "Inspected V1 validation 620xx inspired V2; disclose this in all reporting",
+    "spatial_scope": "three TLS A2/A3/A4 at two physical intersections"
+  },
+  "status": "FROZEN_EVALUATION_CODE_AND_METRICS_BEFORE_FIRST_730XX_ROUTE_READ",
+  "test_route_xml_read_during_freeze": false
+}

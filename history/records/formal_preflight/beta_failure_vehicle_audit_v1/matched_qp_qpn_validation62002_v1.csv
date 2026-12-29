@@ -1,0 +1,10 @@
+﻿beta,training_seed,validation_demand_seed,QP_eligible,QPN_eligible,QP_arrived_all_1312,QPN_arrived_all_1312,QP_teleports,QPN_teleports,both_completed_cohort,QP_only_completed_cohort,QPN_only_completed_cohort,neither_completed_cohort,mean_QPN_minus_QP_restricted_s_DESCRIPTIVE
+0.03,11,62002,True,False,1312,993,0,90,881,319,0,0,778.82917
+0.03,22,62002,True,False,1312,954,0,96,842,358,0,0,633.5075
+0.03,33,62002,True,False,1312,980,0,76,868,332,0,0,521.59583
+0.10,11,62002,False,True,741,1312,117,0,629,0,571,0,-877.05333
+0.10,22,62002,False,True,1312,1312,16,0,1200,0,0,0,-220.11167
+0.10,33,62002,True,False,1312,1072,0,67,960,240,0,0,539.03333
+0.30,11,62002,False,False,1312,741,7,117,629,571,0,0,807.68417
+0.30,22,62002,False,True,1300,1312,19,0,1188,0,12,0,-155.09583
+0.30,33,62002,True,False,1312,791,0,133,679,521,0,0,816.94833

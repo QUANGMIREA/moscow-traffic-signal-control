@@ -1,0 +1,4150 @@
+{
+  "step": 40,
+  "design": "retrospective",
+  "seed": 2028,
+  "horizon": 4200,
+  "bootstrap_seed": 20261207,
+  "bootstrap_replicates": 20000,
+  "new": [
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "Q-learning-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 11,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 22,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 33,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 44,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73001,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73002,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73003,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73004,
+      "scale": 6,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 2,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 3,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 5,
+      "footprint": 3
+    },
+    {
+      "method": "DQN-QN",
+      "seed": 55,
+      "demand": 73005,
+      "scale": 6,
+      "footprint": 3
+    }
+  ],
+  "reused": [
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed11_test73001",
+      "result_sha": "ae249e41915dfe387ae50d8954a7ef7257b59836499bbd577ff2583b90f701b4",
+      "trip_sha": "232ea4632bd0b0ae1f9886779aa00459323c8c7704fe1eb4eb550d0b85fa2f61"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed11_test73002",
+      "result_sha": "6f6ffca44b7184b911f6eb4aa93c6ffdb924006f0061396760c4acff7d9d5d56",
+      "trip_sha": "f6323f5162e4a4f48627b5173f899e50f555ed6d47294b3e9680c74ae535fb6c"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed11_test73003",
+      "result_sha": "a8c40863eeb0aa69c8ff63f8ce167ed73849e4a8c3be80448ee2296ae5339311",
+      "trip_sha": "0a77b7d9cad86a376af7319f5783bacf3963f9d198fd0125793141a7619e44a6"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed11_test73004",
+      "result_sha": "1dce24ade1c1d970db8ab6b6e82e522aa48012c7d38212ad7cde81243b21e0ac",
+      "trip_sha": "878df89bb08f7e1043ac27946404495556e12839b7c78c558da7af27c7e17ebc"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed11_test73005",
+      "result_sha": "3441653050b9e268625c43678f88153b2d0487d2c89037f17046a0f773bbc202",
+      "trip_sha": "a02ea03b24ed6a8dc23f9b564acd45dcb4a31d5ec64e735ad856965f3a298f1e"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed22_test73001",
+      "result_sha": "6ddec8f0190a5e1643204322cdb9ee9f9e0426330ec8a168d48455d443a4821a",
+      "trip_sha": "40a3d53e6ca3a302eab31f8e222c9553e06b538315d45e988f24ba945f1cd2ca"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed22_test73002",
+      "result_sha": "58e250de5d98d9a0a188e007a6bbe2474e6b19ae175f54342c52cd4fefbe550a",
+      "trip_sha": "65d52d94937ad46b17c45cce955842686ed3993c77685b76854fed27df925cfd"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed22_test73003",
+      "result_sha": "db04ffc378bc13d39d30cc37cf0ad274d6651cc2667e72b310abc687fb884de0",
+      "trip_sha": "411d3a0f67068b74801842cd71026e5328d518191aaa4cd5036a33b3276b3e91"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed22_test73004",
+      "result_sha": "d69c6cd379f9a81de0247e8758e7374566d1cd73d7ed6a7e727c62779e25792f",
+      "trip_sha": "c2943886f92fc4129652fb7a519ad6a594b308b45205233e8481cf93d5014a75"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed22_test73005",
+      "result_sha": "91ae44ac7c09b02d715829993116451186771f395e2b24f50c4ee22bfd32cc23",
+      "trip_sha": "9f036e6a48bd9e0ebfc7dfad547705afd5d2d8ec29983f737e204f0380ee0a07"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed33_test73001",
+      "result_sha": "b3bfd32dfc5b361dc66bc8aaa1e9f204a4fc026317105dd3c90fada460eeadf8",
+      "trip_sha": "4e8d2f6a0fb3c8db20e64a18098b23417c27d28ced887951fa08bb47864f7036"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed33_test73002",
+      "result_sha": "c92224e4e5c551c8d2f39f80000a66ee4ba2ecee6cadef0938d767f81474104c",
+      "trip_sha": "800541957602d8ecf7b41ef418ea5f9be0992a7f3bdd4c33d4097fd176302289"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed33_test73003",
+      "result_sha": "3dd0b4eb0a80752c010c73a23e539c530d191d113c7c59e7b39d286c6a354ecf",
+      "trip_sha": "14c308693802ad2257cd2afcfe0046bd3b6f1f176d19025fd0aa588ba614a21d"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed33_test73004",
+      "result_sha": "3405849d256540692954f8aa6d7ec54db4567723391e7d4d3ef9e55bff5e93a1",
+      "trip_sha": "89ba83f7bcf9e147f63a4b293339b70357d61b4c3afb3f9f6430c46a684b613b"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed33_test73005",
+      "result_sha": "e5c402cfec2902fb982c0ef0f910716af2f9c37d825e96ef2235d5129af7b255",
+      "trip_sha": "407db541cdf4f4a107b414dc155874fac77be64d6f28fbc27e007918961fe177"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed44_test73001",
+      "result_sha": "a73d7b934b1030222cb4a104cf9c6fc63d18ae94fd812317b006de1223c59702",
+      "trip_sha": "2cc93c336825762ccf9e0d5de9c9d324c8d133929ca702a71e70911bf713db08"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed44_test73002",
+      "result_sha": "a019d1792ce3b22045ae49af670dd8ee4a1401a90ed520a17f130b61b516c1c1",
+      "trip_sha": "d41ea01738e07e735955b94b8b79cd25bbff20aed80961dc50cbdb1635398924"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed44_test73003",
+      "result_sha": "3a460db12846a196586a7f3cde92c6f8395bf0541b3e450941859d6d4b215771",
+      "trip_sha": "0460d47162a55ab154cd116cd2bd215ffc24d82d373daaf47a7f8a5efb4a56dc"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed44_test73004",
+      "result_sha": "e5be7b25f0195308e008647be4b8f4bcb96a68bc296350323a995a94f31d653f",
+      "trip_sha": "3b232180df407d79f59b583d808d347636f0c3d7ad69ddc637e6629370c5a98c"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed44_test73005",
+      "result_sha": "838d6510b195ab15c2f469b5c8eae7fed0d92da1177bf701475adaecd4676583",
+      "trip_sha": "ec3ec1e08e15c4a882982d6b088b96e47854b53cc544914f23df727172be3f04"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed55_test73001",
+      "result_sha": "5135a52a41658a378b68bb54323ad0dda34d469ade7b1ef954c47b93ba7be858",
+      "trip_sha": "617c829b5ec35c9d671b1d2075b6fb2cce05452c69b1d6bdebc2bf13683d2471"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed55_test73002",
+      "result_sha": "e3e5d64db2796cbaae1337282b8d0319576848d24ee1c8bcd693e40a9752c483",
+      "trip_sha": "589e80944cb16920ebc247a0671485ed3e2eeb501529cf9d50013a3ff73d9169"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed55_test73003",
+      "result_sha": "bef84f95960dbf30f23c087c70d488430c401483071b0f986d04051995dc94c9",
+      "trip_sha": "866231994a4e0c579992f77424d2964bfc5d0e51e95a850ace0d185551877e92"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed55_test73004",
+      "result_sha": "408ffff944cd6aca230530183f3d6dca9852877f05eb07026066c61aa9e6888d",
+      "trip_sha": "13693b18e6c326cf3e38e6c6f0771f1371f861f5f362f7c5a8185b8d3e25f6c2"
+    },
+    {
+      "case": {
+        "method": "Q-learning-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/Q-learning-QN_seed55_test73005",
+      "result_sha": "2b9dd985c8315b63cd2b9a28a2376f2ce6fbd8a25da6d717dd8a1c16309127e3",
+      "trip_sha": "2bd23c1409c979f087bfdc8966e91bd0b3378ce04b0571ec86904a8b5ecd5723"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed11_test73001",
+      "result_sha": "d62c72c44ea89cea010ea2c952d643b5d25ecc95bc9fc2c69129823d0bc7bc72",
+      "trip_sha": "0690fdd9dbcb6eed729ec3646195252783506b82a751a72c6322e5684191742b"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed11_test73002",
+      "result_sha": "c4b40c8fd710cc06aade2a4c3cab860808021562bbc23c08bc0bd95179186830",
+      "trip_sha": "a28df137e4404ccd1698fed0eec2ce546282c3a3f9dd4d563a36dfd50894737d"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed11_test73003",
+      "result_sha": "9946d2f8e4e9dccc765986c39065b5215f3a215fd655b4bb3aeb13dc0daa4bbf",
+      "trip_sha": "ab587a47f655202df87aa40c1cda8f182caff59bfa7792aba88ac3aeb585de21"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed11_test73004",
+      "result_sha": "8f3668581bcd70c361672d6fd7167a6a34a5262417f8ca0f72cf719c28aedbf9",
+      "trip_sha": "4d1c31bdaf05bcb4e3cd609bd18c809c33dd778f14f96ec643bd8edebfc03067"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed11_test73005",
+      "result_sha": "3d02557a28cfe48c825f61350511e650d15a749e65bbe15f80d0da4709dddcdc",
+      "trip_sha": "a91da22378e0a8cdf153ea46dce8e34f809ae6c7e2004624fbfb54af17d0ccec"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed22_test73001",
+      "result_sha": "d6614b9e8ada583de4694b59856f5b6dbcfd543786205d9f7ef2545f0a5a75c1",
+      "trip_sha": "737eba579e9373725ef54bbc56ed8de88094bf7972868b134358647b60934e82"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed22_test73002",
+      "result_sha": "362306fa159625fcbc2c45f31b38b56f69514a07f12ea6580155931541625a02",
+      "trip_sha": "c935e76c57c82cdc32b45bfa1bda2d24f62b172c9a793922258ccf45659ea7bf"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed22_test73003",
+      "result_sha": "017bf938806d2f20b144a5de8d9e0f522077c019892f70e0579294fbfdbc1863",
+      "trip_sha": "9a5f9f53554681813417bd5c326bfe1299f8965fdbfed4ebcc5746cb1f340128"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed22_test73004",
+      "result_sha": "1290b1e467b2b7c4d6a89400d4930d86e33c7f485d354c0a993e47de2ee7531b",
+      "trip_sha": "cb7690b61d3783dda9dfc7c50a2bed5b7d05a42719a1cae12dfaf197e0c1a41a"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed22_test73005",
+      "result_sha": "1f76c39498f53f55ab3310fa646aaac38a58b607c0a0b67ff246f7afb34308c2",
+      "trip_sha": "2704bfaebbd54d3dc95b958c7098442ee1cdaff747559473fff36f23140bbe82"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed33_test73001",
+      "result_sha": "15f54e2bc8cf0f945ba475695e97012bfc7c65b07e5410039a14f7252ad9bab6",
+      "trip_sha": "b32a6c97a552e1b4909e2b83586c6b671744e9c2a72af27285788967b0be3267"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed33_test73002",
+      "result_sha": "172568d440d7ccff36af6a0f70fd24c0c2ff7ba57dc77a8ba8ca53fdcf3b1a7c",
+      "trip_sha": "bf509a8a14e3881997eb558983ce5c8f32f5321f4986e735b8ca4ddc6b03e919"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed33_test73003",
+      "result_sha": "f1baa5821302fd55b0b656c458cf5f6e2ef7cd3ee4e4d5bf0b8950688136a058",
+      "trip_sha": "e4f57cc08a4380447e7ae72c7170a525559b787617d2f436a4933063c9a8cc37"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed33_test73004",
+      "result_sha": "27a81eef943aba9871b811e92644a3f944f3696471a5d0f7a6bc8b0bada8d187",
+      "trip_sha": "f80321b7ba815bb84e8c03a74b9c4b63674108cd7b6caceb2b3932cbf92b252e"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed33_test73005",
+      "result_sha": "167b53911e23c30fa67175510d11432ab294808e64566be463dd0ea9b4c23303",
+      "trip_sha": "96c956af857075fafaa2388f8297f0d2ccb65e41954dca7019fd1eebf317a09b"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed44_test73001",
+      "result_sha": "a3fdb691d797053672db8b4076d3a2d54c235ba256c31dd01360ce7bd8a38c65",
+      "trip_sha": "32de601d19f668f5139d748e839cc719dbd0c86c427a4fcd7a8a220ce64c85df"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed44_test73002",
+      "result_sha": "676ad512e89ad9fcb83cf96eaf5c2916185e984796a70a894f0376aa7db82f94",
+      "trip_sha": "954bb774eeeab654d1b812f3a2441f1728b7171e0aff2604c4f42918f531ff04"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed44_test73003",
+      "result_sha": "470e1de7886d4f56ebd0127497109d31c5a5f4c799fe1dd634fb59222fa56b69",
+      "trip_sha": "db144cf54e7818b62d1355d632baa43c37487ae93302e6fb90e735990438a9fc"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed44_test73004",
+      "result_sha": "51442c832cc9043976e12bb33d976e97baa93d302d5b0b407016398dab5fd940",
+      "trip_sha": "6a9a4821a2d2e34505334f2b035b99f111b43311002f9bb03becff691cae9e34"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed44_test73005",
+      "result_sha": "673fc405dfd7428b0f0b755aa198307079de63fc9ee72471de9133b5b7866a1c",
+      "trip_sha": "20e11b48e6ee7fb09b1c5a121bdd03fb4ea67ca7f1b1f23e948973502e2096b3"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed55_test73001",
+      "result_sha": "6f21809f7795910d82c6ddb2b41aa79004fde44664bd2fd6535d58988a787c46",
+      "trip_sha": "00cf775ab1fa385f0daec9ee50d07fa2c1ddd397fa137c69ab3cfe0316cdaa45"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed55_test73002",
+      "result_sha": "821af040e6ccbb42cbe3bcc42a9135343caf598ff9daba765ceb9c7f85fc3222",
+      "trip_sha": "b0db3be3f9319228a4329903a1aecb34f4034267cc5ed4d2670f031d8c45adad"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed55_test73003",
+      "result_sha": "cce45caeee9018f669316fbe3056087de1059395b00ab2cb02f3d5237facd978",
+      "trip_sha": "dc004af428809e70950b55ef9d553f3547a22f67de54ae1ea70577a594314ef4"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed55_test73004",
+      "result_sha": "88de5bd41a7a691e46f1d64e8787886e409043169ec0c2a93e47217c5f9ee89c",
+      "trip_sha": "852dd038bcaca056b663030b567d576f8092844c152d557ba3b4720f4bf53cdb"
+    },
+    {
+      "case": {
+        "method": "DQN-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/evaluation/DQN-QN_seed55_test73005",
+      "result_sha": "e4658ac47d6789617657cf73ff62e71d1a20f6db1f0110da3fd7800a7e955d8e",
+      "trip_sha": "b318d68404a9b8902bf9ad5be9b3459af3923d164edaa738b3f845f6b9d5441c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed11_d73001",
+      "result_sha": "42074cf698210d3363f9ab300808e23cfd63e71a36165681e562b06ce71ef6c7",
+      "trip_sha": "1188b5172c86f35116a7cc24c64a3ee8e625a701072059e8a4cdbd6c8e006e3a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed11_d73002",
+      "result_sha": "dd44233a7a90cb95ee203fb88ba5a29bc5a76276bdd04965736af8bceaebf790",
+      "trip_sha": "e966c8d4c7f6abee41b7ef0850c839bb29e7832c33bb7a440477f9b8fee48468"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed11_d73003",
+      "result_sha": "88d827c8336696407aa83d48d0fef383d0ad00d983d98187ae145b005a7be9b1",
+      "trip_sha": "5bdd147bbc7b93b782e6c3cc875e58096c268c5b9aa7d9a48dc366233bf09648"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed11_d73004",
+      "result_sha": "a154f492bc4a88b8630cff5eff363e866694bb301ca376909b34bacf8d444f9e",
+      "trip_sha": "85d93d74a5a38150ebd3bc067c8dae03f790318f99eb5c69a0b87bbc2c0f359b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed11_d73005",
+      "result_sha": "e5d6eb539671ff5dd84369047ac791c66061cdb923b81ada17971e75f68e9a89",
+      "trip_sha": "1151fa1a634018b0378f0ac05fe5323437cb08697e141ffc3f8aa8c8389dae00"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed22_d73001",
+      "result_sha": "a1a3816723b886e0d0855ca03cc44836fee04626bf9771813863d4af151ef1bc",
+      "trip_sha": "fbd2fe57f481dd7352c905ba21dcb98feb929b71bc7f88504b1359d33939a544"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed22_d73002",
+      "result_sha": "d68216be1fa97fad8fd1d39cac99cac31ba171a456a9a1c0f6da781fbe58aa36",
+      "trip_sha": "cbb68312f3d82ece7c10ad8108c632b28f4b865f97e0b4ccaaa61e86e1ab2adc"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed22_d73003",
+      "result_sha": "5e9fdc3bc2134ff7096f06f155993e5e27714797b554475d679aaf806bf5109b",
+      "trip_sha": "dad352b34aa79ec78d6dfc8694fe7bcd8f4b6267b6e4a436a73959a78d494806"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed22_d73004",
+      "result_sha": "b74a7da02498aeb46c45bfd30974d9d5005920d967604e2d5ba468e22a30b2ab",
+      "trip_sha": "8f857667d82e6f609db6306976121807af70513f5ebf733ede050fd93ec2031f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed22_d73005",
+      "result_sha": "8fbf37e08b00f04cf2dbc69bae44ea6c5953be2369a11b655380bd8d9ba73e64",
+      "trip_sha": "ec87c1f9f86869421986521db2af25d6c0637b9870687feaf8b5d409c6fabe97"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed33_d73001",
+      "result_sha": "a0164d94d04f627bf3f29c227a7a4c957f13c3d84974b49e51d48b1246bdfdce",
+      "trip_sha": "28b2ec180a0ff4cb87387ad23acd01c8924263ba7bec9f6ac1e7377167b34df3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed33_d73002",
+      "result_sha": "f3cb11ac9d4af0b4357235d24dcf51b3aff9eac082517683f026b00f7e465831",
+      "trip_sha": "726cb7fb0d4ca4e5978af17c2b8d18226de44d9b5a21551daa6b0a280309fc63"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed33_d73003",
+      "result_sha": "240566c939234cc3f644166f95740186b365db30a837076cb63062eeb01d8d72",
+      "trip_sha": "613bb7967c8cdc6a0d9c32d31c78252a1913bf85fbe3d8c6d8611fb04f9cd83d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed33_d73004",
+      "result_sha": "6fcff8c18ac04ce7f8bd8905d448a4dfe124785c578559466289cd7fb5c5969e",
+      "trip_sha": "cdf6beaa27b0bc0c81a24bfd608c79674335fae827f3ecca94e87e89a589cfe5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed33_d73005",
+      "result_sha": "3dbd63494ee25e1ac2dd36908f314fa9b3edf905bfc7e08374d53dee74ee2b02",
+      "trip_sha": "412f0dcb60b4ed74cd99114e98d282d62f3a1d68c2ad9bed59e8168b66f16127"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed44_d73001",
+      "result_sha": "533a8adeeccb7c552ab0161be7acb67de12b8d85148564c7a5fe00630a5b3736",
+      "trip_sha": "652543c504a25d34eb391dfbccb767dd734dca19e01d3bb701709bc81fc9c2f8"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed44_d73002",
+      "result_sha": "ea31a8a4e93387233efdd2582d72b543aaed35e8461191273aa2faf291a912c4",
+      "trip_sha": "1c831fc22adece6c6a362d5fc3f8243cff8d8e29c47b30f63655752e2ade18c0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed44_d73003",
+      "result_sha": "4d0bbe5cad72a312f9c2f1929b949186ea61e7fc3fae622fdad25d69321a161e",
+      "trip_sha": "2f8c3b3cdf8d29fd4015e85194d7693b548a98f8c1b1217e34e513cb1dd70c24"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed44_d73004",
+      "result_sha": "4ed06e316b04b24521c27c7a2a7e80b53211b6d5f022e28b4998c1e355f031a3",
+      "trip_sha": "50a2fa291c329b2771ace3e2f3e4741a022503453fc08d8bd8211b178dfc27c5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed44_d73005",
+      "result_sha": "13fa8a9a1a5893448e4b2a7de95fa246dc724dbddebffe967efca61b9b3dbfc9",
+      "trip_sha": "7abe552d060cff4c15f1710820a965b8ccbce83f07576eb74f9b2ba99ee469b0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed55_d73001",
+      "result_sha": "b55ae2bbd317a92adcf6dc0a0c246d7f86543bbe648b153d623c333f2102c5b0",
+      "trip_sha": "2dd70f692fdb6e47f77838ec23fd29db5ab254deb4213d964d4efa5f2ffffd4f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed55_d73002",
+      "result_sha": "802d6be60bf8cef5d0426bebf5b4d7f5a2480176b58b716264ce71a7ae10b326",
+      "trip_sha": "ace62c75ef3ab7c20f405957decaf4446cbe42f24cc610f642bb5b4e3fca13a9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed55_d73003",
+      "result_sha": "0e4eb87ba7f5b29489b7769a97dc9e3a5f7a4925499a79c6fbcedf68cea38fbf",
+      "trip_sha": "566b96c4f6bdab8005b90bc20534e4ad801e0bf17d830f0feb0f6c8788b9dab1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed55_d73004",
+      "result_sha": "96eba89be6314dad17aba34fe7b00796203a5f02adb8c9201d6797f6f73d2b64",
+      "trip_sha": "e7fd1b3fa8149879cf8313191fa81ad83d5125914c776e3996c4da561e1d2bc1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_PPO-QN_seed55_d73005",
+      "result_sha": "c71c7afd2f89ced88c3379a23b2977559907e0ce0681c873cfbc267499b14347",
+      "trip_sha": "575e7eb5c289946bcb656d84345e9ea9fb61cabff079a1a80e3121dec91b9287"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_FT_seed0_d73001",
+      "result_sha": "154c5fb94684cbd979e9d0a0a96fce5cd840baeeb98647b49986376d1ae44b46",
+      "trip_sha": "4664634937e447cb6f29de3a9423778d2338b9d292f1e6900a642caafb62daa3"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_FT_seed0_d73002",
+      "result_sha": "79cc8f8ccce981aee35b5fa9f62f275e544bde9004ff12a05c610882e115b606",
+      "trip_sha": "5c5a92df9b979379acb4e311b74d87a0e98d943a87cec660ed017445c66bb7b1"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_FT_seed0_d73003",
+      "result_sha": "9b3c049b0284e8dbaf15bb7c11e806430605fad822dfef09cf8a176beaac6692",
+      "trip_sha": "ef5aab506a27d615d98db088d0a1fa16fa39e0d92c94cef5e6f799666e6f6da7"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_FT_seed0_d73004",
+      "result_sha": "ed9bb947835bbfa31495ebb1ed7872a73522b074e49fb0a7d1e4eaa00c88db78",
+      "trip_sha": "6af69d4dd4424d0aa8d44bbaf632f25a85cd80a0f65e94b180f0f53bd05114ae"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_FT_seed0_d73005",
+      "result_sha": "c996fdc5f3a6cf6239dc516d05b3503d3fbaf3b31698b3e60fce0b85a005ee08",
+      "trip_sha": "a6718ebdc2539c8efe1dfc382a080ada7410c91e799b2cabefa1aa3999363eea"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_MP_seed0_d73001",
+      "result_sha": "3abc34f94831464b4e2eb84a3d4dfd6185ed663c014f593d3e434fe54befbf57",
+      "trip_sha": "242bfeed32aad6980dbe18bfed2e2a2e165cb16e55f3cac8f5351436fb98cca7"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_MP_seed0_d73002",
+      "result_sha": "f96019145e94fe272c5ef83997ac771e03fe0e45be8e43220266ba462565359d",
+      "trip_sha": "2c37ebf1e3eb791f68880918c6edcde82c65f9bf59219642ca0e529f8672136d"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_MP_seed0_d73003",
+      "result_sha": "97ab361f41c00ae9d6c49dc766f602f948ca4f05707b15e69c7331820141edf3",
+      "trip_sha": "b625b31c0e32ad0e34343369735ddb99372a221b35e945bd2cbba625d483cf85"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_MP_seed0_d73004",
+      "result_sha": "c1eb526baa8b222fc4096eed08b3129f957ee6971c6fb727bd15a0a5b1b63e4d",
+      "trip_sha": "74f5211f7d5277e0dd85f4e0196e3c3dd411319e0aead504d8d2afbb2bf19cd7"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 2,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale2_MP_seed0_d73005",
+      "result_sha": "d2a0706820921da405fdb39557248f70cb3ace0eea5820bc8ea8487c70dfb68b",
+      "trip_sha": "12aa628bb71973a4369e360d9c681e9d4d9684b807274c2ef97ac33aa21c8f45"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed11_d73001",
+      "result_sha": "f9351606aec911b117ba3afd3cfe347e59d35f00e600b9198f521d218097f40e",
+      "trip_sha": "ea486df0cac43b0a9f9e06d9bb4260a47e6b8f99c5bb173bf57761b4a97b7f93"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed11_d73002",
+      "result_sha": "9d91d066f93572bc33e0b8d31e11ea30a48383619a17e67bc7e3834dc3701d1e",
+      "trip_sha": "52208f5e5006bbf43b20792f8ece644f93ca858bc089d990ef64717de3ab4dfd"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed11_d73003",
+      "result_sha": "d4574cd12c4256aecaf56e5ddbf0bb06fb6817306586d127526a4bf7c0a6e195",
+      "trip_sha": "5855e8be7a173b468e1f97b5951ce209a334d1d70fa571182f5721d5b691e87f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed11_d73004",
+      "result_sha": "8413141fa9fcec6d6f65d023917964afd4f7a815fcda44e142376504795ba38b",
+      "trip_sha": "b5ad17202fb5abe72373d10494b7d1aa30bc3fb45d1d0859864e272950565799"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed11_d73005",
+      "result_sha": "a96e7af0087b0a42748597bdd50a28b1df9217bd7d6a13e15c8f20130cccb5bf",
+      "trip_sha": "b22859cb9c6f08b4ef41a277325496e479041cc8d8a89ae60a61dfb441fc7759"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed22_d73001",
+      "result_sha": "9c48308d2f5c5cccc7e4cee90119ab43cb77c073622c66880f8d010820a18bee",
+      "trip_sha": "ba7355ac4ecef171eb469261104a90940725ef00292c66be250df02e95ace395"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed22_d73002",
+      "result_sha": "2b6fa88b95e950976fa60f26f5fb63c26e259db469c3d7b503ee95e88d1eca58",
+      "trip_sha": "29a06942fb607741ac7aea63884719b3b854e40dd1894a99eae58c6092d550a5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed22_d73003",
+      "result_sha": "91a83385b285c082f39169b383dc08ff43bc43ff27da623af547e1dd6516714a",
+      "trip_sha": "b35d1a2c6b4cc145e2ec22a059354f84a3da03cd0207e8e1e51e89b614d62f90"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed22_d73004",
+      "result_sha": "526ac2b8a61641f5072655fe160db88b6e3c6708207caa758bdaf3bf1950cd63",
+      "trip_sha": "453d8456aa54f6aae9d9fed6f9f5785214695e180156a208277411e0c25d7a4b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed22_d73005",
+      "result_sha": "ca5e5880429b9838fc4abd87642ca52e6506338fbcfb1e02327624f4826e9a64",
+      "trip_sha": "aba946b60912bf389c2091bfde0788bdba1573aa2229b41f375fe4eba1a80063"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed33_d73001",
+      "result_sha": "a8de21e342dd99723e4c91a17283814a67401339261956ca9d38efb741f15722",
+      "trip_sha": "1e916dbfd87d291fb4e6f8891e578e4c32879b1fa1ec644f4be9740055122aa6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed33_d73002",
+      "result_sha": "c7fa531b86932573943d1cf0b3c49166c90e4a6406cb3c480ad270bfbf81c6e4",
+      "trip_sha": "7e9916a730b45b8c386d6283892637da615513dfbd5539bfe220e548041a6e0e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed33_d73003",
+      "result_sha": "2488714854ea84e8d75d9c4d4388a5fc9825f68a79064336c8771894626d9201",
+      "trip_sha": "0f6ba90129bc253948369d272e76c920d5e5f8659559765634230ff17b572d9c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed33_d73004",
+      "result_sha": "9f385f13604daf30cea06b184f592df3865ec49ef15d03277f0a486522281c64",
+      "trip_sha": "f86f9fb0465bbfd17576bdf2b7fb48c6830ae3369263ccd47a5250d340d2079e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed33_d73005",
+      "result_sha": "b02aa3eccd019c3b61a3d58f08b44d0b183e7bbcb10e80233e5a56ded5ded91b",
+      "trip_sha": "2741b25d32b8e7dfb1b68759f71c1cc023af9f8fc6c78673260ef224b03c16d6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed44_d73001",
+      "result_sha": "a3644159b5c5ad563acd15610d70e655a802f890d64939af942f4ba32d9ee0de",
+      "trip_sha": "ecc6a2e59331435f705c0772816dce07d14ea93edcc21fe3a49b7138b777f816"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed44_d73002",
+      "result_sha": "528ac62bd83f9624d5e058760abf44839bfc122e438c10113c22b410b893d932",
+      "trip_sha": "763538e2c71f6ee685241e9bb4d7a7ca2cad9cdf3988a1efb0df2caf4d7c19f8"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed44_d73003",
+      "result_sha": "00a2211cb8b7effb67eef0d99d0ff3079f913d8e93961fd6432e8051c84dbea9",
+      "trip_sha": "ef36a7aa5e4bbdd94870c1829a9e1b4ead712cda76755f673fefb39f9b612833"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed44_d73004",
+      "result_sha": "ad3e742c8cb04234d1b6f09bf6572f191a501d09a4bb56bced389b8cd1229647",
+      "trip_sha": "8da770c587678a43a5f55a93a6dbd2db8568b89a899e64f91f82c8a9b3bcaa07"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed44_d73005",
+      "result_sha": "e779dbb012525612e818b17755a8afb1c163897b83823394e606bef18b4a1ae8",
+      "trip_sha": "a72bb38bfa870d500d99d89e79bf150d5a9b87614ffa22f9ab7d1148af212cfa"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed55_d73001",
+      "result_sha": "477037cf112640105fbc034f4b648909dd2cae0a7e1d658d33b348fced229f9f",
+      "trip_sha": "f193d8882d24bf70ef23f53c5b4b6d04a8c2d78e4938e7e151c9f7e28ff26213"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed55_d73002",
+      "result_sha": "093d8a300a5b31464de38abec1bc6a3ad8f585ccc98fe5ff2c0e39a533cd4a2e",
+      "trip_sha": "4790726bb10ec4ad67b877c34b92247db73873b06be33a653ff6815e5f72c011"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed55_d73003",
+      "result_sha": "5cadc8d17771a906ac19004b40014cbd3feb458bca748836487d761934eb5c25",
+      "trip_sha": "2d8ad0f4126d8d5c4336c70aa5bd5b5d5b872d8b8d2f487f210ea95443e9feea"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed55_d73004",
+      "result_sha": "58953f5520350adedf826e4f15a017bebfa00ee178b569c141a366cf3c4ff484",
+      "trip_sha": "f44c8c7126906d18715bab84bb1866a872982f8a442f22062360ddf111eb91ba"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_PPO-QN_seed55_d73005",
+      "result_sha": "3e2d386578c12f009f2fe364960de7204f27a18b5019163a68746c8ff51d8bb7",
+      "trip_sha": "403417142ae0eca9bf0dadf1cb4da741b133a14913da71868f023d744cac317a"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_FT_seed0_d73001",
+      "result_sha": "def8047d865288311a351053bbee69777eb1b02e2169b015916d7fb1c30da23c",
+      "trip_sha": "67b2c43d542ac8e567bce446f27046d052f9db69fee180b6e34e514660eed69c"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_FT_seed0_d73002",
+      "result_sha": "29ae3c394b5389d88d7ffeff3a0ee0d67c059005b3324643240182020dea35f9",
+      "trip_sha": "ab8bade84bc1c13efdb2b39927073252f4c411d63638726b06891d04e610b4de"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_FT_seed0_d73003",
+      "result_sha": "c9c4625e31068a928135154e398a71169103a328aff7f56dc1d62f5e1b4fcd90",
+      "trip_sha": "e6be5480139c4b1d8d83ac8694cd0875cd13fa5f89e64d43fc2a2da0e66419cc"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_FT_seed0_d73004",
+      "result_sha": "2ebdd7bbc665e0997fdd775839283901c3e88f116ff1e488e6ab8ac4adbd3c36",
+      "trip_sha": "1a6e4e60280d1698e65a7decfa62ba34497da61074ed981fdb3f2e358e1f4111"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_FT_seed0_d73005",
+      "result_sha": "c24ad746981e63c2751ef7f57ee74446fad75c7a4e875054a24da51ee1edada2",
+      "trip_sha": "54b1570cfe1ec0d12ebf0d07b888e34c9a09bdb60f3f891ccfa2479224cb0c97"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_MP_seed0_d73001",
+      "result_sha": "b4e6a5ddac0c2621dd71555dbc4fbdf5dcc434c60f6fde498d124f3332be9207",
+      "trip_sha": "0d630cca89e7c092166b579cc225ee4d1e9724c988a6f149768f92e04218f747"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_MP_seed0_d73002",
+      "result_sha": "667381e1375c4b6f40a12458bde4e868a2e2f6d9d61a7808b04aca96a64c499f",
+      "trip_sha": "24b96dbba7cb231527997c9a7656519130e27ba2a30cc0cf1763e3117199906e"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_MP_seed0_d73003",
+      "result_sha": "676553a963a01c7ffd1bd6fecea3ff6bbcc6b3387b0e18628bfce58d78bb53bc",
+      "trip_sha": "5ac0e998c372797982b148f525c53f55eca32a66a3fa2aaebdf7e4deb2a60aef"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_MP_seed0_d73004",
+      "result_sha": "ceb8fb713d7cbe37d66534a0ef5bf9576761de681e966c11a1c70aee12130fa5",
+      "trip_sha": "3efd86bd95f5b9225707fd5b8cee842a2a9f3ed9d30b001864ba92c68d45450e"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 3,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale3_MP_seed0_d73005",
+      "result_sha": "62a2dea81e226b825161a4703410a68bbc445cd9779da109917b7ef1e7b82fa7",
+      "trip_sha": "052e1d5f4fccbd0f0228d484c31a8f913652c439c99651eeffe3d8b594eb2e04"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed11_d73001",
+      "result_sha": "6ea4fd7d47807f40c0ce930f46864020ea9f19a5eeeab697b4f2d094d72e4f6b",
+      "trip_sha": "b538d4d069979ad82ab0254d659422cd413018c9f3c1b6767b3e9a787b790adc"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed11_d73002",
+      "result_sha": "c733081f43d70ca54c3329dd80b325e44d898291ce007d651009701c43acf6d7",
+      "trip_sha": "cd2ffb245c20ba8693cddc057fe1686e5796e50c231ecf2d1e66fae4f8ebc944"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed11_d73003",
+      "result_sha": "ea05db2f2d6473523dd5847ddb0b0c0f8c651984c95e813a05478ec1559150fc",
+      "trip_sha": "4a02912d379dc90bbbe412c9840b9e3d2fc9113eb7f952a3b3ae43abb0695c7c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed11_d73004",
+      "result_sha": "48ab0d7c009d54472a3ada48999f4a537932416b9d093e685c0ef1b07a468724",
+      "trip_sha": "0a5425236c5c6c3292ec899ed403e3c9649daf9a80e622413c94ac685e3f36a6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed11_d73005",
+      "result_sha": "db76a1a77f1aa402dfbe6ca5ed1aa83c1a294084e6402ccf91ce22b98de40f9b",
+      "trip_sha": "d61a5acc233ab427d83a24704ee47a71b2dde225aabfb24d75918f648ed23886"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed22_d73001",
+      "result_sha": "a29b375bace481a1d7b68746b33e34c47bc7461ee147ca502b00e111c9c899cb",
+      "trip_sha": "bbefcc062be8d68b5e459005fd7dce9f998c7eb926f2719b68c51b7a270ecb11"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed22_d73002",
+      "result_sha": "aa38f7a25ea31b51ff885e793b19c7ebabe68e7ef6f1f6c5da2f34581da0ef6e",
+      "trip_sha": "27e25c7cf5795d5200bb8b0ce23a329ae35047f1d7988fb01bfe6a8801319f7f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed22_d73003",
+      "result_sha": "73eadad18b865f4e2d4b1f2e1e91d1435bb0fb6b32b27c987999ab8e971d3902",
+      "trip_sha": "987b479cd2b2cfb2f6740e5f927861426b29f223d8dc5371b3f0bd8fc49f714e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed22_d73004",
+      "result_sha": "b797b546bdb1943c96915e47c902d2b53c5ff90a7c5e5e4c411c31c1525406bf",
+      "trip_sha": "a93c4903b97648fc7eb21e5e9f95bbac799f83fe23f2427c655d01f9fcd957df"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed22_d73005",
+      "result_sha": "98f8c3f9f755f87673869809543c21ee5cf048f3f6a1a97deb00d319d4e44953",
+      "trip_sha": "8c9d42a73d86544b7a6bdb123114170d9d65694394515a365b7e41a563005d7d"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed33_d73001",
+      "result_sha": "1c23616a860fce0a15b9068469357712b085597589114de7c688bf56e30dff3f",
+      "trip_sha": "0afc531e896722b386639159a84493f3495598274bc374b8f4c143e0fd6b5a7b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed33_d73002",
+      "result_sha": "942510909d678632c63caee5b9445dc26bc286c062c75223fd37aa0cc9b6f302",
+      "trip_sha": "2dd4007b800abe6e903a628d4aaae767d616f705ca6aa289d4862470463d0040"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed33_d73003",
+      "result_sha": "7a2147124a5674837ca3ecacb4f63173f073996b3ca0916607f4451b4acb094e",
+      "trip_sha": "9ed6150366bdeb95cbb90c01558427a75fff7eb1fb7ed211750c2d7ea852b992"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed33_d73004",
+      "result_sha": "e4d9dafcce8cc3a42b1ee4830d355342a5db010c13456c55f0661b2758fdad96",
+      "trip_sha": "15e8501b5f47475f784b02911d2b832f2bae8a194f20c545591b50edb4511723"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed33_d73005",
+      "result_sha": "296b899967b310ccfdf388615787b9455cf2423b4506717c8c44118991ca5649",
+      "trip_sha": "413d4c756591132a9987826df8d27d287fb4fe8ed2b25cec41e1fd17f34310b9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed44_d73001",
+      "result_sha": "71440a5b37c1f0d709c5fed1e6f0fa2b9b42846829080eb598ee2683bab57018",
+      "trip_sha": "348509e03db56d90aa00300fceb179ee8a8841363f7af9bd26424876f70c4f57"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed44_d73002",
+      "result_sha": "7e4d8cae781cf231898b4e68ba0c9e887cdc9fc05fc8f2776f9f368a994abde4",
+      "trip_sha": "f54d72ee53a3e5bc746e93c7de08b7195d96b93e4a56c30fd35fbf61d06884e1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed44_d73003",
+      "result_sha": "c7fd3573f698dd71da19ecf82a7cc9c93abb5125f872783156bac7eea316c1b8",
+      "trip_sha": "b331771d1627e12863df9470704a6254947d81c9e82d332ef3736aa869abde4c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed44_d73004",
+      "result_sha": "b48bea040a18578f4cda781ee231cd785ce290b0918d5656d8f17b57ce313fcb",
+      "trip_sha": "5aeec76f428a431df9b65f61c97f542ead1bd3ba722fd4b68272b9f8de48c815"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed44_d73005",
+      "result_sha": "03a0498e4cf67025abe17a6f7cdabf1132362c21c551fbad8600fbe7d118c4c8",
+      "trip_sha": "d05e19b14dd6a7057b894c5cb2f93643962ec55c5d8a1c6c5059530fd3d6b158"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed55_d73001",
+      "result_sha": "665bf5fbf034144688a90b84d9ed5a259caa4510cfa756ba2e676f14015d8fe8",
+      "trip_sha": "eb92acaddb87ec6b00f7a338e0fd2288791a0815f00a3fe87df25700ae7afac5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed55_d73002",
+      "result_sha": "32f796a8d121b6f1746d78213d78ed28190cb9d06a7fdfbb7e87359fd16fd74c",
+      "trip_sha": "aad5eef36495014fb788000c50d3d3e5c0757ef40c45c80c188b6f81d0372a6c"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed55_d73003",
+      "result_sha": "e1f2e751c27db3e93c721c71b20655726b2450096ec13235f05ddc26ff8a7d1a",
+      "trip_sha": "f0a4ff65092f2874562b6f905e2580914c645cc06e6e45171e2775b0703b367f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed55_d73004",
+      "result_sha": "8d8a0a3d72c400e5946b7330d1d6bbca8799e31c44977800078badad22038c6b",
+      "trip_sha": "1104d895ceb931e14c97a1dd7f54cbf68a791412a562c7f883e87a305cc6c13b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_PPO-QN_seed55_d73005",
+      "result_sha": "b8cccfdd80dcf583007e8352cda91b265d59f1b4316320f4ba42ca60fc315ae8",
+      "trip_sha": "505cbace8748f8446ef404f915fba8e5210d6003c814f6beaf1c64a765175be7"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_FT_seed0_d73001",
+      "result_sha": "a189f9e72a252ad40a9edc11f55716401dbee116242710318894070b3568efe2",
+      "trip_sha": "6c454a2ebaad3fbc6ada170d9e4a9f39e1628b8240448217e689ea92f980e350"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_FT_seed0_d73002",
+      "result_sha": "9ae96c46879751067ee2950a89cff97ed76ce19a963c6bd72b8aec3d7e5a2b08",
+      "trip_sha": "d88802ef32f666bac71c92602d036a4f3a1cd06c1e091578a748fbeff0e9a1b5"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_FT_seed0_d73003",
+      "result_sha": "b5bc39855e707a5f9e0792c64e99e468bc315a0630ece6ab3a90e1767b9fb176",
+      "trip_sha": "d2f11922b6c6fbf4f5ae4bc2493ea931848e0aeba37cdfcfef13763d789a4176"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_FT_seed0_d73004",
+      "result_sha": "c1ed73f4a5e1a36b52a6bd13c333914c023d1fea35d64edc6c8669b7741c400f",
+      "trip_sha": "c26b14f9ed171b09386aa9f491ce0d2da96721b1a57c3f6d1a5b2f189d40fdae"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_FT_seed0_d73005",
+      "result_sha": "dff2defaaace8a80fe0246843c62873571f6ea688e9908754568acdf33a7942a",
+      "trip_sha": "035e68c5d810cbe065360cb6838518825f04fae1367725c453d9cea281112df6"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_MP_seed0_d73001",
+      "result_sha": "5a1f364a166210b29bd7d71f48638ccc2520073649ab03b39417fb4ed2e29416",
+      "trip_sha": "a20fc47bf18f22dc31c48dcfd4e23834231eeff6df1bca28730a66e6279794bf"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_MP_seed0_d73002",
+      "result_sha": "b67b8ef977d895a3a9527157c6d7d25dd5e6726ba5b938f358a11133184d3609",
+      "trip_sha": "6f7504594d21723512b738b0f7b7914a50a36f7b672779767f01d50299d10aef"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_MP_seed0_d73003",
+      "result_sha": "0f102c998a44eb7d017010848096292d1f807d398e64cd54050b3dda7f43fcec",
+      "trip_sha": "daf689d36cad5f4e1449ac645f033f45be3bc98ebfa4f1be233b3f0d81a0175a"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_MP_seed0_d73004",
+      "result_sha": "256360ff136501c6d79b4adfa1e04b2ca43a555baed3abbd4d78555bf8b36df4",
+      "trip_sha": "7f32d64be68a8352ecf5f616a215a207e160739cbd50186e90b3028062230f50"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 4,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale4_MP_seed0_d73005",
+      "result_sha": "92f6cc66054b7b281ca0b9bf67a4161f7630cdbb7d2e987e57a085cfb70fad48",
+      "trip_sha": "34cf4aa2e9b52c984ca6eb116e5f3ad59bab28c26dcab6fd10b8a4bb8d613134"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed11_d73001",
+      "result_sha": "e42a4add6766205ce970beedc0389f92ca2cf41871441129a0d51cc0a8da318e",
+      "trip_sha": "0e503b96467c709a81d1a469a21fb111a3bc2400a40006b120b5c262817182b0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed11_d73002",
+      "result_sha": "0e5b63ab19c4318538d3945d1e0630bec13c1170df2fc63a686dcdaaff47f433",
+      "trip_sha": "272f7d5a415063e627b40fdfaee1c6e03e7681a3ed92d2c2f76c0c0d9303814b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed11_d73003",
+      "result_sha": "a52b679e2abfba80b008f9adff04c61b9eae916cd42695a82389db832690d4da",
+      "trip_sha": "0c26dfda37de6a4aa59c8cc92634f10547b884f4f5c04b0ac8e46e4fb16bb671"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed11_d73004",
+      "result_sha": "fcde0533f249b6f475e0b68e0c8031c5f9f3138d52d25928afa6d5e8eb3fa01d",
+      "trip_sha": "65eb48f5cccff39531f8ea38f534c28f4c73e9285683f9988d3c460ccd4c339b"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed11_d73005",
+      "result_sha": "585e48b60600614cd0369f7dc3e30ba251f27171d4db4d5d878a21912dbb9c17",
+      "trip_sha": "02a7065ad9624affb82f88bb78f86f4ee986db86564c3f5edbc6d355caa7f383"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed22_d73001",
+      "result_sha": "4cdfb09a65a05f74e0ec77967c7610492388330c6b7331e7d4a7e7ce133f6c71",
+      "trip_sha": "91df4f121232552d8ce6d956de20b0d1216ba413eeb111a86665c7e6d322f1a1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed22_d73002",
+      "result_sha": "4dac45b8ca75228ff4a38c26ff2ffa43b8d35ed7bafb0910505264c641b38a1b",
+      "trip_sha": "e9ce161840ffef59a81ce77b2af010e8e0ea34b45d2ada6f898da1b3ab2470b4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed22_d73003",
+      "result_sha": "4ff1d4e96c60c06054773aaff673d28df55d19971c74d9e604d659283bc1cbdb",
+      "trip_sha": "525fdf52473ecf63b99396f6c8f51fe074d3aa643dafcbb8ebd7df237c0276ce"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed22_d73004",
+      "result_sha": "d2b16462b4200abfd82f643d7cbcc50fd239c6744c395f2b07732a58d57e225d",
+      "trip_sha": "d579c659fcc621c388a5f480e657a6d24dd1ebd034b7d30b439ec40d8b487758"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed22_d73005",
+      "result_sha": "c863a35b1ce24f96d00e380d2e6e86c0d21f35c357a86379626f910590be909c",
+      "trip_sha": "d7ef39e4ea87684b24a37b9401277167ea6b732bb6087ea431b3db46269afaaa"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed33_d73001",
+      "result_sha": "9346ebc1fb6c66dde150ac2320764b279f7eadb2b91fa8a87b2c91008bc5bf47",
+      "trip_sha": "2e3f65c544acdd6380eaeb4a49a12a9e3e5d5052f1c5049331361a9c6cb949e2"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed33_d73002",
+      "result_sha": "155df18717a3fad6375ddb24a9dd08f936418cac9659c142d7815ad75bcd08b8",
+      "trip_sha": "23a9f4f0d7da31a3dff9a282520f582382d7955c88c230ed7a1580425e42abf8"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed33_d73003",
+      "result_sha": "0cdde66af336b67aba1dfddae235684d85ee65e93c4f5ecbce31f8720dc2fa47",
+      "trip_sha": "36bef9261b9c4482c81caed479b5f262498b03a5d06d70cf3232d70e670ebaa2"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed33_d73004",
+      "result_sha": "74f3c3bae299652bb899a7e6f264df89828c3b3c1d994e50746424e768d4e755",
+      "trip_sha": "98b00c33b74f4b1d787dc08bc874db175be7e4c791015bc701337337cf1a3f4e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed33_d73005",
+      "result_sha": "60f67414cbcf373c913e1e18ca28e1e41d4169e347df9935e4341d4bc10dd0a1",
+      "trip_sha": "41d5a10ef896ff7120cb08cae14e2279c0fecb28b87d30205cdf00c3cba4c342"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed44_d73001",
+      "result_sha": "1b9dc8f14092673de25e4ad338c35253b2b38e9e535c2bc938ed5964248f439d",
+      "trip_sha": "5b847ff9851091b6d2035749c2a1393f529bb2e6bfe0ad28c8e83ed1a31e16e1"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed44_d73002",
+      "result_sha": "778b7b2d2f7d72f41c463cefb8bb32bb458e57b84e7293f1c6e17c1062defe97",
+      "trip_sha": "b7ba72e4411dd97488c8907330fd95cf738b47f36619b6dc8e365d68bee18231"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed44_d73003",
+      "result_sha": "4180fb50b77b2b9e388e6954e4dc1d3104ea2a4dc3252b7563710cdc6a51b715",
+      "trip_sha": "aa6758b3b702f13a9ee17f9d888ba5a5f6d64999334804623acf92b041201943"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed44_d73004",
+      "result_sha": "8aef0a7ffefd9e04bd98a826c0bad64c01e37a59a41afdb07014e535cc585ac3",
+      "trip_sha": "d981b2598d5422d4534a9ac54e6dba51f78b0be99add2c8cd3b4833f854629b7"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed44_d73005",
+      "result_sha": "0ff4de216b34df41308197b3b04120f9ec9a80c802e65e8fbb90a02ece16ab3f",
+      "trip_sha": "07d4e2086299b557786a4ad9ca223b9c241349288a92cd69047c095d62b54e85"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed55_d73001",
+      "result_sha": "07c06ee13b6371b395afabdbb8672db05cb86982c8323033d24fce4c7cf44845",
+      "trip_sha": "30efe4c5fbceed45ead12d7c38c491f2f3600facdf53483002b86fcf64dacb5a"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed55_d73002",
+      "result_sha": "67961bcadd4dd00a94112f2ae4a03e17409d6052357072ff3933b0c4a11f75ef",
+      "trip_sha": "8dd88573b9393c5366eb3726d3d796c86a1fe9043d8f8ed0ce96c041c73de2f9"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed55_d73003",
+      "result_sha": "22af3617a62bb408b950ae4d6bf82f86d49ad7414eeafa1e9b6ceeba0b1f13fa",
+      "trip_sha": "5523ec87609e14ab437bac7d7a08950d5a999ee020604e642ffa74983b86d220"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed55_d73004",
+      "result_sha": "892de4cf7532f08ebe9c7b1db7efeed33e034575be72c005a23cb9cb2235bc8e",
+      "trip_sha": "04a46313760a03ae9a6ecdecc32329ad0191f61740ec076f0d03e52d7c7adebd"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_PPO-QN_seed55_d73005",
+      "result_sha": "4aa8e6847467e5dab3591e95055ac238207f8e27160ff3164bded7bbb7730d9e",
+      "trip_sha": "95304663e188cd0be91a104d0e0a267efb0a386590f417a5099fa832cdcf1e59"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_FT_seed0_d73001",
+      "result_sha": "42d5d7122882b20dee578df0377bedc8168c049e36080aef2eebaf8f55122cb8",
+      "trip_sha": "0a73f517297561cfe23b06c850c8c2db0da6e85e2dafe43b2bc1afe3089a54db"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_FT_seed0_d73002",
+      "result_sha": "ea2ecbb1cb91f5377f9cce3a081b1698edd1cb6ca7ffe60755b10538754925a9",
+      "trip_sha": "d3c242ffbabedc2e14dbe93682ce346d586bdc3f76ceb5b9f40f9538d23fb6c3"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_FT_seed0_d73003",
+      "result_sha": "75d65c559dee43c29c7aab05dc168ec9952f9e215163fbea8f77b26478e28e34",
+      "trip_sha": "6d999aee4dc872a1949248d58efc6e25b9b529ef9da454fe402e02e302cc3295"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_FT_seed0_d73004",
+      "result_sha": "4de90ac0df5d546bc3ae3e24c53d5610bdb86ae9511f28a2810612a3d511391d",
+      "trip_sha": "d8e9066ad4cc797c503c218dda09a27627d855cd266778596453e005a7a35515"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_FT_seed0_d73005",
+      "result_sha": "51ed6969b023dce91db36e715e13cb5994d677510a06fd878f2685aff5266b98",
+      "trip_sha": "8426d8b0ec42020d76b355e6d5451750eb48aa925d8eae52a5580e0829146e99"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_MP_seed0_d73001",
+      "result_sha": "924de5cbbb92257a4882be0161ecfcca00c3f93a250b42f927c01e25fa2fa354",
+      "trip_sha": "e2c91d3d8a7a5ec739aeec0ed1feb1973e30ebac136f8251f77130b7376cd03a"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_MP_seed0_d73002",
+      "result_sha": "3832b3be7365672fc118f6f7dba765653b2e3150499d6fbb4b2d913d86076799",
+      "trip_sha": "e9e11bb814b873e71007229c8c4c153a7c75bee1a23d9d725e479defcf009823"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_MP_seed0_d73003",
+      "result_sha": "563bb4cb9f32ae88d7c33b7a83cc81d5ff3197d3b1780e26f6a695681fc41012",
+      "trip_sha": "93b2a371a974b35aa63c77c60b63d145c79292d334927f9362cb48fdf8a521d9"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_MP_seed0_d73004",
+      "result_sha": "6c603629042f6ff76b961b8ce284e82a8684df5c3105f390521a2cae7d5bfeea",
+      "trip_sha": "41ee4e7b26028a9ae878fb52054e7307e827a517ebf74d8258435f0b4944162d"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 5,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale5_MP_seed0_d73005",
+      "result_sha": "5511286d98e59331a5793f40332518bb7fd418681fd233335e5e1cb9d192528c",
+      "trip_sha": "c05cc3c3b48cf09b2ff96eb67c728a53e7178c76191a2dfb43da297f33eeda56"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed11_d73001",
+      "result_sha": "ecd1c667524272025b473e20ffca540a88f3216c4d1a91d77875231738a0493d",
+      "trip_sha": "48723e6561009d221692202ef778bba735e58feccec658aaf0fbfe784d6e8030"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed11_d73002",
+      "result_sha": "d8e6d86efe718a3de627e5e7f46e894746d2da0c86d944ea9902e094a6ec0889",
+      "trip_sha": "cd38fdb64108474a2e326b2256d82652456632318f4c6a3d23fb0cef9d943aa4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed11_d73003",
+      "result_sha": "0279ac0f1f80d80101cab0bae00d14943c749ca23dfc7f8c7319e428bf5deaf4",
+      "trip_sha": "eb50632375fc87ede0107b1ee4a81aaae88ccccbdd6cf2baa1c8d365fa7a3e98"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed11_d73004",
+      "result_sha": "c4c6bf90839ec81af0f3fcfdd98c86750f644b37bb92b2d86151991e36b52666",
+      "trip_sha": "dc0fedb03db4f1a2bc7d5a8022eb140c6153becc2f37dfa3ccfbdadce6d2b1c0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 11,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed11_d73005",
+      "result_sha": "ca9b31c96d049bb46aeb8af75753d90bcd0f1337c65889405157024d46208e55",
+      "trip_sha": "89b5a86f137a3f32a7fe7a32882529279b3da1db1e1579bbfe4baac2e0efdb82"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed22_d73001",
+      "result_sha": "2be16f8579bd5b2c2fdebdfd222efe506a2f52dd6028b93b95b97b0c20240ca1",
+      "trip_sha": "2bc41942d13898a977856688c61d4280fa89972beeace53e3ef7abae80b2da7e"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed22_d73002",
+      "result_sha": "f74f606b21cf88b0023d987450369120371af35622433fa4b7f623f4a49a165e",
+      "trip_sha": "4b3b5693096f7c26a0b84baf338726c46cecf0b64203291ebed40d6fa0a80ce5"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed22_d73003",
+      "result_sha": "66e253859695b47a9dc2016756872d7df406dc0bbca05a561162c93bac66aaea",
+      "trip_sha": "d472d0ac967773e07d2a81b34b81f6589eb11bd96674031d6ba5d5b02b0dbd93"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed22_d73004",
+      "result_sha": "a38f4b84494bb50c5e3e87eaff694c3bfd9fcf92b7dac21c9ec43b3244bd39c6",
+      "trip_sha": "95759481dcacc1279c91777c84cbbb18fc91766817aab801e30c5adabda3fcc6"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 22,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed22_d73005",
+      "result_sha": "d005d910a9363f5b30ce58c9f6bb9cdc6891a1c782c20707ffb5ae6ee750ddf4",
+      "trip_sha": "75e403ae165d3c0c6f36742741ab52850e7078f54151eb678347c73607c4c66f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed33_d73001",
+      "result_sha": "f35df64493b35b0ad4b7e749412435fab38a308e664bfaf1a2d6f482f1ee8f00",
+      "trip_sha": "ac12f6fee4658222dd2673e829b4419bc2ab8534a77b85b66ad213b4495c2c86"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed33_d73002",
+      "result_sha": "c9487522ca553fa8ae50b6b1a148456af37c41f981d796bfc1d04ca4d56b36b2",
+      "trip_sha": "94b2188af64b85a7422cb3e6ab92fd70ac437563e932f103d1e5ffacd20d8098"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed33_d73003",
+      "result_sha": "f614d54e0cf3e41e4fe3f9ba03907150bfae8e0a39fabdbf9ab17db1d0c5bb47",
+      "trip_sha": "80676723ac0c4e5223319e71dadbe048b57363c73da9e587830aef12e5672b17"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed33_d73004",
+      "result_sha": "39f858a0a0d247cedf8275889791bdffa14a8c3ab8cf3a4254dd0b64e7c30c8d",
+      "trip_sha": "258bda14adc35ae85247ca32aa03b6a8597f338ff68a1d4486ea24923389d27f"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 33,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed33_d73005",
+      "result_sha": "ca6e8b43d8c1e1432ce2f206e42198ede94ed59dc37f5f37aee460edb8085713",
+      "trip_sha": "b1875c4a00b0c17db2fd0e8f2a87be915d1363b4f9c912da667769679a92b9e7"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed44_d73001",
+      "result_sha": "de3e9566fc14eaadefbc04421df5444a7dfc98d63dc0821b6d3edd54d2abb05b",
+      "trip_sha": "f48113e671282e40941bfb09432a63cd1e7e50ece0aaf6c164f077520659f8d0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed44_d73002",
+      "result_sha": "1a78e95b93b923a488793ded1797f1195ae721ae0ddba2b85e3838a59a36608b",
+      "trip_sha": "00b7cd83b8761cc32e7a81ec65cf74777f751fbb8b8eaf9fcdf32016f2a958c4"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed44_d73003",
+      "result_sha": "b555e06f9a0f14ba44cf3731f2f5be9849937006a11eccba4791dab32f9a61c4",
+      "trip_sha": "9b8a2b65b3e5576326a44db4910fcd27a3b757e7784508f90e26457183ad5604"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed44_d73004",
+      "result_sha": "a5d6490c1fc01b49284d190114987d222abffbd4721cfd746bfaf77a92d7bca7",
+      "trip_sha": "506cc00ad908d0b4cccc63405d63c049fb82e53f5c125ee2a7adcda87ef39158"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 44,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed44_d73005",
+      "result_sha": "2f438c1d4add08bf08008f5b689c99d4d9cd71b9ad9cf0eadf63d798b788bfc8",
+      "trip_sha": "823ff735eacc055980dde45e828b9d70e0b62298e79efb7e18576ab7ff41c584"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed55_d73001",
+      "result_sha": "f64075b9a7b074e109c0997e56fe3a5a95effe0481e666e316262535741e1ff0",
+      "trip_sha": "009fea731d0ec7034d9285097e130f5e079b3b69101cd92b304b3726b0999963"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed55_d73002",
+      "result_sha": "61c278a373adca320baa505f602c00ae14ec7e2ab276e62df455fc6ebfe03c1e",
+      "trip_sha": "fa7d0e03eedd9ae0c34ec9913f6b3f239de9306fd9153a17152ecba9c0d2d2eb"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed55_d73003",
+      "result_sha": "0220dbcdba299980ed88a0cda2046df0d4b91c3e17ab7b96a1a2325ec8fc5791",
+      "trip_sha": "e8f3152295a9ea4e8ce5ca5b89ed6c4fb98949d25cc3fc1ab19dfceb2472dcf0"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed55_d73004",
+      "result_sha": "356570bea9e8a200f54138058e8e2aaadbffc7a9fd824c94fbde1704528aa3a0",
+      "trip_sha": "df3ef2a030cea0b5ebbb0cd40084afb6310ec775d5ec383e7de2ec3c3d4e5ce3"
+    },
+    {
+      "case": {
+        "method": "PPO-QN",
+        "seed": 55,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_PPO-QN_seed55_d73005",
+      "result_sha": "f0c1d0e09a23394447e4d17ed91386cdf8aff778da33108678065a6361ec9d48",
+      "trip_sha": "54c43ccc7fdd6c2c0a0c4cd7d7dcc3a79e495cab622cf554cc4f01d46721164c"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_FT_seed0_d73001",
+      "result_sha": "1207929231308daaf5d85a9c25c0f74ec468214598eb1a6669c5a783db00545b",
+      "trip_sha": "06414fe41717769251e56270d542e69265c842187bce6177a953969b54f7e620"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_FT_seed0_d73002",
+      "result_sha": "8b262c624c56983c29a6aa81553f5c387a8474c9fd0ae2a7162dcbb72e53b533",
+      "trip_sha": "823121e574f40956e0cf52a8f513864265aa766e60fed58f7107662f5cfd2250"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_FT_seed0_d73003",
+      "result_sha": "0e20059803337f904f9e788e4137326f9b89fb3ac60c2a4485095ed74127f0d7",
+      "trip_sha": "6c31cde6f03088257a523a2c33ee7a9a71c4d0b06dfe4a126ae49edecfb9f98d"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_FT_seed0_d73004",
+      "result_sha": "95b0bf590a922d16c4fb0f1e4e8cf01e1c42b273d04febe1864ff812809debc2",
+      "trip_sha": "bfcb9d5b98663f70c34199a2553b37d48ceb9467453eec06758e7846ddd8c248"
+    },
+    {
+      "case": {
+        "method": "FT",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_FT_seed0_d73005",
+      "result_sha": "88c5d4d1abace7dc24ecec2df8ea9ef700c8513312534919437ade8c742a3530",
+      "trip_sha": "be172bd86b78e5d6c009a1191ec0c972ac934f47ac9000598bd51458eb8d72df"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73001,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_MP_seed0_d73001",
+      "result_sha": "c286a7b9cf8fce7ebf940a1386cfdf1100ac0fc81161e941762e9685c7077cab",
+      "trip_sha": "c8bfe11cc3ed5474d290aa0a6713d4d60d9a1992c8ea5c8d819e6d0201306e8f"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73002,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_MP_seed0_d73002",
+      "result_sha": "45d76e5ec27116483e726de770027b25930af1205520b90879d56beaad973c09",
+      "trip_sha": "9e997e58d4e4cd101a2fcd71c7db21c13b09ae46fe10f28da93fe5bd5d2e996f"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73003,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_MP_seed0_d73003",
+      "result_sha": "301fbd29db1ddf7c7ec671d6e618b5e9014f9e634d5b45d568dc872055bb0836",
+      "trip_sha": "43f9e6433fe3e24476e678e4ff31b111d5b6d3d3223ba4f018ce8515f7e064c5"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73004,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_MP_seed0_d73004",
+      "result_sha": "0da58f2aec95ae0f10b26e3dc20018729323b71397398e705213d6e9e7227969",
+      "trip_sha": "f8c08f9372ee590a80350e338107ed9f529e411d635e0075e222d0c255275501"
+    },
+    {
+      "case": {
+        "method": "MP",
+        "seed": 0,
+        "demand": 73005,
+        "scale": 6,
+        "footprint": 3
+      },
+      "source": "04_Experiments/multi_agent_design/v2_sensitivity_SUPPLEMENTARY_POSTHOC_v1/evaluation/density_beta00_scale6_MP_seed0_d73005",
+      "result_sha": "cab876fcdb99222ca855d6c934e85719889ad7c1d96940e13d0a37e945932c05",
+      "trip_sha": "ff77c90784998bc0cb0f34343cf22c863609e6a50be448f81f8f6cb530bc100d"
+    }
+  ],
+  "inputs": {
+    "03_SUMO_Network/demand_splits_v1/test/moscow_test_demand_seed73001.rou.xml": "9b904b9bd3714046cd6e1898d214ab67c66b9241149c61d142ca250fac88bc60",
+    "03_SUMO_Network/demand_splits_v1/test/moscow_test_demand_seed73002.rou.xml": "4213d931db4900bd724604b379015e63393d47d82353cedc90ef673f56046f4e",
+    "03_SUMO_Network/demand_splits_v1/test/moscow_test_demand_seed73003.rou.xml": "46d8e02151fd700c5e5c1646d4dd5eda5b5a464ed6947637bff3a050028e9754",
+    "03_SUMO_Network/demand_splits_v1/test/moscow_test_demand_seed73004.rou.xml": "45bf55d787d3168679b45df052e1206350f98fa6f199e5d3dd34a42a3e142244",
+    "03_SUMO_Network/demand_splits_v1/test/moscow_test_demand_seed73005.rou.xml": "c664d73cc1feef752df6d0efa6bbf7acbbba40bd99b2599f518dbe2d59c90bdc",
+    "04_Experiments/multi_agent_design/pressure_audit/green_phase_movements.csv": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed11/model.zip": "3109c8aa0ea675a7fb75f03ef7836728b9b6bdda7e9b9e26178773d972d28887",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed22/model.zip": "218a568c5b92313104018df2511c869311c5dee61df510bc4cff0104cc62496a",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed33/model.zip": "668e5278aec7d06b20173ee3fea521142126a1c2efc4313b3eaee3ae6eb0cb80",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed44/model.zip": "13c710ced3f4091440b3d6e801de72613c5330e15d2ca1d3d6334b9d3717e140",
+    "04_Experiments/multi_agent_design/v2_formal_train_v1/ppo_qn_v2_seed55/model.zip": "e0dee38ec0316a715246485a23df44dfd0677ffb8647a46fa3ce9c7a30b76a7f",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed11/model.pt": "f50c75cd2843974968a7d6e55961877d17a675d01b3c5d4c424dab01794b884a",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed22/model.pt": "e6a851ccfe23dd7e8f78c59c8dad456713adbf5e187eb3a598b2f2b13f08bb12",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed33/model.pt": "f2fdccd1fbbf09e1e09afe91f74a7e70bef65e4bf8d1aa903dcdb4403f9e5174",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed44/model.pt": "4017a543b232594555b02591dfe87697c2833d8d7b328d94f19a321661628eb9",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/DQN-QN_seed55/model.pt": "e5f036360d2c253f25f3b296b4fc049dd1dea660031c45256f78b1ef7249d279",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed11/model.npz": "b2e1dfa6ab04f3b38ec04baca7a124da389d5105303021d4b77ffc5344350568",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed22/model.npz": "ec07626484a66fe954c6a02225999357194edfccec78d022e93311af819c4722",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed33/model.npz": "4ac08a78c035c6adfef3cc33531c92a103106fd73b11315985ee4cb209c6e9bb",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed44/model.npz": "667effaaba68d3fb400aa15ae09ed74ae5f0e0d375a9e765a9c6d1d5de4186f4",
+    "04_Experiments/multi_agent_design/v2_rl_baselines_SUPPLEMENTARY_POSTHOC_v1/models/Q-learning-QN_seed55/model.npz": "ef03991a89ec09ec0814de23221cacfe867cd68f554b03e0bce8fb4c15067557",
+    "2026-10-28-02-48-30/osm.net.xml.gz": "9b2a88db8097df770b312bc6777c96e6d32fcafc9b234d5dd5b5667197b9509a",
+    "tests/action_mask_rules.py": "904a9db573cb6f7d5407c51679cfa96f0c3ac8b1007c37502454987180fbce20",
+    "tests/baseline_controllers.py": "a0e863d232cf745492fd2fa6c023e041dfd5789f30b28044ab0cf48dc7278e10",
+    "tests/multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+    "tests/phase_manager.py": "b1353159f300929e1580a4093294b02b11ff8a1f113e2267dc2fe6e993524716",
+    "tests/step_5_34_rl_baselines.py": "8721ecea4751feeef30668577dbafcbd2dbf8728e1ada829ebe45a9e498757eb",
+    "tests/step_5_35_sensitivity.py": "1dc452870b9398e1560104fecc017567f9863ed5a369ed0f7d7651948b5dc6d4",
+    "tests/step_5_36_scalability.py": "d648ed5db89adbb0a8cea61130985cf55294fc77792670364e5789777f58edae",
+    "tests/step_5_37_statistics.py": "d952ba3d5467dced2a52c57680956ec749cd60af7863f598cef9315825273457",
+    "tests/teacher_revision_common.py": "c9ff0b7b193f362e02a87d5d059be332e78616d4a6bc254b9fd5e14632f58dea",
+    "tests/v2_downstream_core.py": "8ce986c20e54c360d229712e19942b247bdf54be465bee5b77b75373c8672443",
+    "tests/v2_downstream_env.py": "cc7063b82c20fa820e77143f6996d792bbba7c690ce585bcf9eda846d548d8b5",
+    "tests/v2_external_test_freeze.py": "88e935104c418f6051959919f37f33f62a802a4fc2b212bccbb68b61eb3b2898",
+    "tests/v2_external_test_grid.py": "0b3d1c774ee7fe7f629eb2ae8c0c30f748757c88bcb1362cd67cfaa5000e816a",
+    "tests/v2_formal_freeze.py": "4d08197a2bb408d0d767fa363b155b712548091c1440c4dbdd63d30fee44313f"
+  }
+}

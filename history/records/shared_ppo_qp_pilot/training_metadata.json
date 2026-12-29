@@ -1,0 +1,46 @@
+{
+  "variant": "PPO-QP",
+  "model_path": ".\\04_Experiments\\multi_agent_design\\shared_ppo_qp_pilot\\shared_ppo_qp_smoke.zip",
+  "train_seed": 42,
+  "total_timesteps": 6144,
+  "episode_seconds": 3600,
+  "decision_interval": 5,
+  "demand_scale": 4.0,
+  "agents": [
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "observation_dim": 18,
+  "include_neighbor_obs": false,
+  "pressure_beta": 0.1,
+  "reward": "-Qnorm - beta * abs(sum(n_up/C_up - n_down/C_down))/M",
+  "pressure_capacity_proxy": "max(1, lane_length_m / 7.5)",
+  "unique_movement_counts": {
+    "A2": 7,
+    "A3": 7,
+    "A4": 7
+  },
+  "policy_parameters": 10947,
+  "policy_kwargs": {
+    "net_arch": {
+      "pi": [
+        64,
+        64
+      ],
+      "vf": [
+        64,
+        64
+      ]
+    },
+    "activation_fn": "Tanh"
+  },
+  "learning_rate": 0.0003,
+  "n_steps": 256,
+  "batch_size": 64,
+  "n_epochs": 10,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "note": "Diagnostic-only pilot. beta is provisional, not optimized on a final held-out test."
+}

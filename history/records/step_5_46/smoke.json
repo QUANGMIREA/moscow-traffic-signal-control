@@ -1,0 +1,10 @@
+{
+  "excluded": true,
+  "horizon": 100,
+  "attempts": [
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_46/staging/smoke_3TLS_FT_s0_d84002_x4_rep3_isjncaa0",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_46/staging/smoke_3TLS_D_s11_d84002_x5_rep2_wl1njie2",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_46/staging/smoke_7TLS_MP_s0_d84001_x5_rep2_3ekpnkvv",
+    "04_Experiments/multi_agent_design/v4_teacher_revision_v1/step_5_46/staging/smoke_7TLS_PPO-Q_s11_d84005_x5_rep2_qbbd7w5q"
+  ]
+}

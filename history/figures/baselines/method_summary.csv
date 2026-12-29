@@ -1,0 +1,7 @@
+﻿method,n_runs,eligible,eligible_percent,teleports_total,teleports_per_run,unfinished_total,unfinished_per_run,lower_bound_mean_s
+FT_10_10,5,4,80.0,5,1.0,0,0.0,204.22140266666668
+MP_H0p20,5,5,100.0,0,0.0,0,0.0,193.889236
+PPO-Q,25,24,96.0,17,0.68,0,0.0,198.26560266666667
+PPO-QN,25,24,96.0,6,0.24,0,0.0,197.300436
+PPO-QP,25,23,92.0,59,2.36,256,10.24,211.621536
+PPO-QPN,25,23,92.0,23,0.92,0,0.0,199.90296933333335

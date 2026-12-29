@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE",
+  "plan_sha": "bb330f892a29d52f4425fd50d0229b224ef0da9aa703af4dd66a517793f6d7c3",
+  "replays": 180,
+  "paired_cases": 150,
+  "typical_cases": [
+    "3TLS_PPO-QN_s44_d84003_x5_rep0",
+    "7TLS_PPO-QN_s22_d84005_x5_rep0",
+    "3TLS_MP_s0_d84002_x5_rep0",
+    "7TLS_MP_s0_d84004_x5_rep0"
+  ],
+  "historical_metric_mismatches": 0,
+  "outputs": {
+    "case_diagnostics.csv": "9f5f17345c5c939ce7df83fb74c02672638bf204bbd126dfd1b083d7682bcb6f",
+    "decision_trace.csv.gz": "656918d59a8ed9a9ddfc33d273194820015daa35f67d930e04d486cbac9c0885",
+    "disagreement_summary.csv": "a9f0cda7d2eb41a8a07394e654c6031245e65e42fc160be8ab8682e6ea6d6bf1",
+    "green_hold_histogram.csv": "f7a4dd788e70eb48437603bddec8b84d5139b6a279c727545e53396f551df60b",
+    "lagged_queue_occupancy.csv": "0c03247a226afcfea168f9db562704d21c4aa3e9b8b6f3d6e0ef0a28ccc07ccb",
+    "lane_trace.csv.gz": "37a046067863deddcf14fad15912153c36d5ae47958e16a1d337de523a89bd5e",
+    "MP_vs_PPO_analysis_RU.md": "3b7810b77aa16f5645469f9d715bcecc4a3a70249dcd9c34ca072353fbc26cea",
+    "paired_replays.csv": "2c959afa9049b8e373859e18446dd531b650fe025b6b7b9afbd5b647d2dc17d7",
+    "phase_behavior_summary.csv": "1deb1e0d5df530c049c7ee11ec44f23793c232e5fa7bf225860a57620e360e67",
+    "pressure_action_RU.png": "31d2500e62618c2bb36f016db5e9518753fc3b3a36f56d615f2a671acedc078c",
+    "pressure_action_RU.svg": "596095e5531f549c97d8e6d72dca1cc500991830e63d61dadbcdb5d92f4aef40",
+    "queue_trajectory_RU.png": "9c11bd464c22a9937facc64c010c5d2f3b3f29d0e66a934e3b8fd368e6008635",
+    "queue_trajectory_RU.svg": "a8ad6f88bad1357d92f983809227d6adffedb2be133f1b355a14193b752ffb56",
+    "teleport_events.csv": "15e4478d01c88de7740dbc8cb4d67e594e92f1c3b0365e175a0d6f10815d6ea5"
+  }
+}

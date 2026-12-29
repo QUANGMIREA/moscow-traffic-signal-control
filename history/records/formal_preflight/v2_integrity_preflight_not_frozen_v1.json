@@ -1,0 +1,119 @@
+{
+  "status": "V2_SOURCE_DEMAND_PREFLIGHT_ONLY_NOT_FORMAL_PROTOCOL_FREEZE",
+  "created_utc": "2026-10-29T19:14:44.478341+00:00",
+  "project_scope": "3 TLS controllers, 2 physical intersections",
+  "factorial_arms": [
+    "PPO-Q",
+    "PPO-QN",
+    "PPO-QP",
+    "PPO-QPN"
+  ],
+  "common_observation": "36D = 18D V1 local + 4D immediate downstream + 14D neighbor/padding",
+  "demand_files_verified": {
+    "51001": {
+      "sha256": "912024c6453a894f9afcddc057d0137387e4ba0587eae1e51959b93316a84ea7",
+      "role": "train"
+    },
+    "51002": {
+      "sha256": "fb783e8e514eeca1929aa8764708a76f1cc4e28528fcf0b9a301defc6fe52e44",
+      "role": "train"
+    },
+    "51003": {
+      "sha256": "83e515b96380e756ba0d4dadcfae2ce0257986d6d7f07299c011c5696ca022f0",
+      "role": "train"
+    },
+    "51004": {
+      "sha256": "7da121d1563ba9ac8020167fc363a47b3f0b8553fccae70f6ed5869b0e64abd5",
+      "role": "train"
+    },
+    "51005": {
+      "sha256": "79354c7971e0bab8245ad23e14f4bbeeaa227a252b8790fdadcc8133d6c91e9b",
+      "role": "train"
+    },
+    "51006": {
+      "sha256": "a5f07e01c3b3f7ab56ccaa67be89f750138e380f995798e09f788825af689225",
+      "role": "train"
+    },
+    "51007": {
+      "sha256": "8813dacc3f9d708065169940ddf5c218cf5c4e276e0cf55730eccdb5af99a0f2",
+      "role": "reserved_dev"
+    },
+    "51008": {
+      "sha256": "f60ae8a179cd15cd931879d54cc27de791a5bb37c9e43dca34d77930450977d5",
+      "role": "reserved_dev"
+    }
+  },
+  "demand_manifest_sha256": "31f938f6f299bc09fa9f2d900594557056b6099aff2eb59840e7c7af93835c45",
+  "movement_topology": {
+    "sha256": "8b123cda1528b814c9ed6b18de142bb3af75166be9a9fee2549c902880eee9ea",
+    "movements_per_agent": {
+      "A2": 7,
+      "A3": 7,
+      "A4": 7
+    },
+    "unique_outgoing_lanes_per_agent": {
+      "A2": 5,
+      "A3": 4,
+      "A4": 4
+    }
+  },
+  "sources_sha256": {
+    "v2_downstream_core.py": "8ce986c20e54c360d229712e19942b247bdf54be465bee5b77b75373c8672443",
+    "v2_downstream_env.py": "cc7063b82c20fa820e77143f6996d792bbba7c690ce585bcf9eda846d548d8b5",
+    "v2_maskable_experiment.py": "16666d298b66eaa589106b1efcb729e41a775ff5210c70dad4155f93e90a245c",
+    "v2_development_eval.py": "85e758a53ede3c9789112d723b41273a8980d1bf8709135f869e3c75afad7f9a",
+    "test_v2_offline_integration.py": "a08c514f2cb9f575f1feec119e5e824669c47846ff5fb3221f7c9551529c1868",
+    "multi_tls_parallel_env.py": "1f6b321f83ba9a8c94a524d7b3089353fae6128ed2dbc5a4eb5958c6008a447f",
+    "shared_masked_vec_env.py": "f1299431e284e84647228c7ba5ede231afe2fe460948b9163dbe55f4a0731a1d",
+    "action_mask_rules.py": "904a9db573cb6f7d5407c51679cfa96f0c3ac8b1007c37502454987180fbce20",
+    "build_policy_independent_cohorts.py": "ca8a1633edd23e5bc423644f102e94617a265e5e5a1683e496e66b39c0d29869"
+  },
+  "runtime": {
+    "python": "3.11.5",
+    "executable": ".\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_no_user_site": null,
+    "user_site_visible": true,
+    "packages": {
+      "numpy": "2.4.6",
+      "opencv-python": "4.8.1.78",
+      "opencv-python-headless": null,
+      "opencv-contrib-python": null,
+      "stable-baselines3": "2.9.2",
+      "sb3-contrib": "2.9.2",
+      "torch": "2.10.0",
+      "gymnasium": "1.4.0",
+      "pettingzoo": "1.27.0",
+      "traci": "1.28.0"
+    },
+    "cv2_numpy_abi_warning_seen_in_windows_smoke": true,
+    "cv2_fix_applied": false
+  },
+  "candidate_design_not_frozen": {
+    "training_seed_candidates": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "variant_count": 4,
+    "candidate_model_count": 20,
+    "agent_transitions_per_model_exploratory": 57600,
+    "pressure_beta": 0.1,
+    "pressure_beta_status": "EXPLORATORY_POST_HOC_DESIGN_VALUE_NOT_SELECTED_BY_V1",
+    "reserved_development_demand_seeds": [
+      51007,
+      51008
+    ],
+    "formal_validation_plan": "UNDECIDED; 620xx already inspected in V1",
+    "heldout_test_seeds": "73001..73005 NOT OPENED"
+  },
+  "scientific_status": {
+    "v1_common_beta_selection": "NO_BETA_ELIGIBLE_STOP_AND_DOCUMENT",
+    "v2_smoke_pass": "USER_REPORTED_NOT_AUTOMATICALLY_PROVEN_BY_THIS_PREFLIGHT",
+    "v2_checkpoint_training": "NOT_STARTING_OR_CHECKING",
+    "formal_protocol_freeze": false,
+    "heldout_test_opened": false
+  }
+}
