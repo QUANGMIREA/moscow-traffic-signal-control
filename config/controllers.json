@@ -1,0 +1,292 @@
+{
+  "PPO-Q": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": false,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "PPO-QN": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "PPO-QP": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": false,
+    "reward": {
+      "beta": 0.1,
+      "pressure": "signed"
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "Q-learning-QN": {
+    "algorithm": "Q-learning-QN",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "DQN-QN": {
+    "algorithm": "DQN-QN",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "SIGNED-0.03": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.03,
+      "pressure": "signed"
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "SIGNED-0.05": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.05,
+      "pressure": "signed"
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "PPO-QPN": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.1,
+      "pressure": "signed"
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "SIGNED-0.20": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.2,
+      "pressure": "signed"
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "SIGNED-0.30": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.3,
+      "pressure": "signed"
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "ABS-0.05": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.05
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "ABS-0.10": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.1
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "ABS-0.20": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.2
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "SP-OCC": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "penalty": "occ",
+      "lambda": 0.1,
+      "k_occ": 0.5
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "SP-QUEUE": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "penalty": "queue",
+      "lambda": 0.1,
+      "k_queue": 0.6
+    },
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "C": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "multi",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "D": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {
+      "beta": 0.3,
+      "pressure": "signed"
+    },
+    "distribution": "multi",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "S7-Q": {
+    "algorithm": "PPO",
+    "footprint": 7,
+    "neighbor": false,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 134400,
+    "environment": "corrected_v6_step48"
+  },
+  "S7-QN": {
+    "algorithm": "PPO",
+    "footprint": 7,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 134400,
+    "environment": "corrected_v6_step48"
+  },
+  "min10": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48",
+    "min_green": 10,
+    "lambda_switch": 0.0
+  },
+  "min15": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48",
+    "min_green": 15,
+    "lambda_switch": 0.0
+  },
+  "min20": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48",
+    "min_green": 20,
+    "lambda_switch": 0.0
+  },
+  "penalty": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48",
+    "min_green": 10,
+    "lambda_switch": 0.05
+  },
+  "MP": {
+    "algorithm": "MP",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "FT": {
+    "algorithm": "FT",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "lambda_0.02": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48",
+    "min_green": 10,
+    "lambda_switch": 0.02
+  },
+  "lambda_0.05": {
+    "algorithm": "PPO",
+    "footprint": 3,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48",
+    "min_green": 10,
+    "lambda_switch": 0.05
+  }
+}

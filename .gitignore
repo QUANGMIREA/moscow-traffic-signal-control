@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.ruff_cache/
+.pytest_cache/
+runs/
+*.log
+*.tmp
+*.zip
+*.pt
+*.npz
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

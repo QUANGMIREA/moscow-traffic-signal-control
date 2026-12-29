@@ -1,0 +1,5 @@
+* text=auto eol=lf
+data/** -text
+config/** -text
+results/** -text
+*.gz binary
