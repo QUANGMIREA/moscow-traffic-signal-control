@@ -17,6 +17,8 @@ from monitoring import Collector
 from vector_environment import SharedMaskedSUMOVecEnv
 
 need = c.need
+from benchmark import Benchmark
+from policies import load_policy
 from switching import instrument, schedule
 
 
@@ -343,8 +345,9 @@ def evaluate(cfg, directory):
             predict = lambda *_: [controller.action(env, a) for a in agents]
         else:
             cap = {}
+            topology = network.topology()
             predict = lambda *_: [
-                network.mp_action(env, a, network.topology(), cap) for a in agents
+                network.mp_action(env, a, topology, cap) for a in agents
             ]
     else:
         env = observations.build(
@@ -360,7 +363,9 @@ def evaluate(cfg, directory):
         agents = tuple(env.possible_agents)
         setup = None
         checkpoint = c.checked_path(case["checkpoint"])
-        if algo == "PPO":
+        if cfg.get("published"):
+            predict = load_policy(checkpoint, algo, case["seed"], 33 + n)
+        elif algo == "PPO":
             model = MaskablePPO.load(str(checkpoint), device="cpu")
             need(
                 model.observation_space.shape == (15 + n + 18,),
@@ -373,24 +378,47 @@ def evaluate(cfg, directory):
             model = value_agents.make(algo, case["seed"])
             model.load(checkpoint)
             predict = lambda o, m: value_agents.choose(model.predict(o, m), m)
-    phase_trace = instrument(env, r, tracks, directory)
+    timer = Benchmark() if cfg.get("benchmark") else None
+    description = {"controller": algo, "name": directory.name}
+    phase_trace = None if timer else instrument(env, r, tracks, directory)
+    if timer and native:
+        env._pressure = lambda agent: 0.0
+
+        env.step = type(env).step.__get__(env)
+
     counts, queue, decision_times = Counter(), [], []
     started = time.perf_counter()
     try:
+        if timer:
+            timer.before_reset(description, env, agents, directory)
         obs, _ = env.reset(seed=2028)
         if setup:
             setup(env)
+        if timer:
+            timer.setup(description, env, agents, directory)
         for t in range(840):
-            m = np.stack([env.action_masks(a) for a in agents])
-            batch = None if native else np.stack([obs[a] for a in agents])
-            t0 = time.perf_counter_ns()
-            acts = np.asarray(predict(batch, m), int)
-            decision_times.append(time.perf_counter_ns() - t0)
-            need(
-                acts.shape == (n,) and m[np.arange(n), acts].all(),
-                "Evaluation action violation",
-            )
-            transition = env.step(dict(zip(agents, map(int, acts))))
+            if timer:
+                acts, transition, elapsed = timer.cycle(
+                    t,
+                    env,
+                    agents,
+                    obs,
+                    lambda o, m, *_: predict(o, m),
+                    native,
+                    description,
+                )
+                decision_times.append(elapsed)
+            else:
+                m = np.stack([env.action_masks(a) for a in agents])
+                batch = None if native else np.stack([obs[a] for a in agents])
+                t0 = time.perf_counter_ns()
+                acts = np.asarray(predict(batch, m), int)
+                decision_times.append(time.perf_counter_ns() - t0)
+                need(
+                    acts.shape == (n,) and m[np.arange(n), acts].all(),
+                    "Evaluation action violation",
+                )
+                transition = env.step(dict(zip(agents, map(int, acts))))
             obs, _, terminated, truncated, infos = transition
             need(
                 not any(terminated.values())
@@ -402,7 +430,11 @@ def evaluate(cfg, directory):
             if t == 719:
                 arrivals3600 = counts["arrived"]
         remaining = int(traci.simulation.getMinExpectedNumber())
+        if timer:
+            timer.capture_memory()
     finally:
+        if timer:
+            timer.restore()
         env.close()
     counts = {k: counts[k] for k in ("arrived", "departed", "teleports")} | {
         "remaining": remaining
@@ -467,6 +499,6 @@ def evaluate(cfg, directory):
             else None,
             **{k: summary[k] for k in fields},
             **occupancy,
-            **phase_trace.summary(),
+            **(timer.save(False) if timer else phase_trace.summary()),
         },
     )

@@ -288,5 +288,23 @@
     "environment": "corrected_v6_step48",
     "min_green": 10,
     "lambda_switch": 0.05
+  },
+  "S7-FT": {
+    "algorithm": "FT",
+    "footprint": 7,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
+  },
+  "S7-MP": {
+    "algorithm": "MP",
+    "footprint": 7,
+    "neighbor": true,
+    "reward": {},
+    "distribution": "nominal",
+    "training_transitions": 57600,
+    "environment": "corrected_v6_step48"
   }
 }

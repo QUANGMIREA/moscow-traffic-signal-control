@@ -3,3 +3,5 @@ data/** -text
 config/** -text
 results/** -text
 *.gz binary
+weights/** -text
+*.npz binary

@@ -1,0 +1,4 @@
+method,current,archived,lower_bound_s,arrived,teleports,unfinished,deterministic_match
+A,eval_PPO_3TLS_02430d6b6dfaa4_s11_d96001_x4_r1_3TLS,PPO_3TLS_02430d6b6dfaa4_s11_d96001_x4_t57600_3TLS,0.0,0,0,0,True
+MP,eval_MP_d96001_x4_r1_3TLS,MP_d96001_x4_t0_3TLS,0.0,0,0,0,True
+S7-QN,eval_PPO_7TLS_d7fc7441c4df81_s11_d96001_x4_r1_7TLS,PPO_7TLS_d7fc7441c4df81_s11_d96001_x4_t134400_7TLS,0.0,0,0,0,True

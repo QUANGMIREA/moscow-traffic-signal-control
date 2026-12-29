@@ -1,0 +1,87 @@
+{
+  "rule": "For each signal, rank thresholds first by passing both gates: 1\u00e2\u20ac\u201c30% activation on scales 5 and 6 pooled, and higher mean concurrent alternate congestion signal among the active agent-decisions. Within eligible thresholds minimize deviation from a 10% high-load activation target, then prefer larger alternate-signal lift and higher threshold. If none qualifies use the same dev-only ranking without gates and flag fallback.",
+  "signals": {
+    "occ": {
+      "selected": {
+        "kappa": 0.5,
+        "high_load_activation": 0.1064484126984127,
+        "alt_signal_lift": 0.17388347552962757,
+        "qualifies": true
+      },
+      "candidates": [
+        {
+          "kappa": 0.4,
+          "high_load_activation": 0.18859126984126984,
+          "alt_signal_lift": 0.12006031531281658,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.5,
+          "high_load_activation": 0.1064484126984127,
+          "alt_signal_lift": 0.17388347552962757,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.6,
+          "high_load_activation": 0.09097222222222222,
+          "alt_signal_lift": 0.19607530186170977,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.7,
+          "high_load_activation": 0.0,
+          "alt_signal_lift": 0.0,
+          "qualifies": false
+        },
+        {
+          "kappa": 0.8,
+          "high_load_activation": 0.0,
+          "alt_signal_lift": 0.0,
+          "qualifies": false
+        }
+      ],
+      "fallback": false
+    },
+    "queue": {
+      "selected": {
+        "kappa": 0.6,
+        "high_load_activation": 0.09712301587301587,
+        "alt_signal_lift": 0.15378507715893375,
+        "qualifies": true
+      },
+      "candidates": [
+        {
+          "kappa": 0.2,
+          "high_load_activation": 0.2530753968253968,
+          "alt_signal_lift": 0.11343671873623062,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.3,
+          "high_load_activation": 0.1570436507936508,
+          "alt_signal_lift": 0.1371845711372816,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.4,
+          "high_load_activation": 0.1570436507936508,
+          "alt_signal_lift": 0.1371845711372816,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.5,
+          "high_load_activation": 0.09712301587301587,
+          "alt_signal_lift": 0.15378507715893375,
+          "qualifies": true
+        },
+        {
+          "kappa": 0.6,
+          "high_load_activation": 0.09712301587301587,
+          "alt_signal_lift": 0.15378507715893375,
+          "qualifies": true
+        }
+      ],
+      "fallback": false
+    }
+  }
+}
